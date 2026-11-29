@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sat, 28 Nov 2026 20:44:11 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:51:32 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Isar Aerospace moves forward with Canadian launch site</title>
+<link>https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/</link>
+<guid isPermaLink="true">https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/</guid>
+<pubDate>Sun, 29 Nov 2026 01:04:48 +0000</pubDate>
+<description>Isar Aerospace is moving ahead with development of a launch site in Canada as European officials push for additional launch sites within and outside Europe.</description>
+</item>
 <item>
 <title>White House seeks $5 billion for Golden Dome in stopgap spending bill</title>
 <link>https://spacenews.com/white-house-seeks-5-billion-for-golden-dome-in-stopgap-spending-bill/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/satellite-maker-endurosat-books-two-dedicated-new-glenn-launches/</guid>
 <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
 <description>EnduroSat has booked two dedicated New Glenn launches starting in 2029 for the Bulgarian satellite maker’s customers as the industry prepares for the end of SpaceX’s Falcon 9 rideshare program.</description>
-</item>
-<item>
-<title>First international astronaut arrives at Tiangong on Shenzhou-24</title>
-<link>https://spacenews.com/first-international-astronaut-arrives-at-tiangong-on-shenzhou-24/</link>
-<guid isPermaLink="true">https://spacenews.com/first-international-astronaut-arrives-at-tiangong-on-shenzhou-24/</guid>
-<pubDate>Wed, 25 Nov 2026 10:54:48 +0000</pubDate>
-<description>HELSINKI — A Pakistani astronaut arrived at China’s Tiangong space station Wednesday, the first foreign national to fly on a Chinese spacecraft and visit the orbital outpost.</description>
 </item>
 </channel>
 </rss>
