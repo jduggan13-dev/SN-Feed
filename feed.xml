@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sun, 29 Nov 2026 18:30:24 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 01:05:14 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Falcon 9 launches Cygnus cargo spacecraft to space station</title>
+<link>https://spacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/</link>
+<guid isPermaLink="true">https://spacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/</guid>
+<pubDate>Sun, 29 Nov 2026 20:19:18 +0000</pubDate>
+<description>A Falcon 9 launched a Northrop Grumman Cygnus cargo spacecraft to the International Space Station as Northrop’s efforts to resume its own launches of Cygnus face more delays.</description>
+</item>
 <item>
 <title>Isar Aerospace moves forward with Canadian launch site</title>
 <link>https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/european-companies-seek-supporting-roles-on-orbital-data-center-projects/</guid>
 <pubDate>Wed, 25 Nov 2026 11:41:07 +0000</pubDate>
 <description>As American and Chinese companies advance plans to develop orbital data centers, European firms are looking for ways to support those efforts rather than compete directly.</description>
-</item>
-<item>
-<title>Satellite maker EnduroSat books two dedicated New Glenn launches</title>
-<link>https://spacenews.com/satellite-maker-endurosat-books-two-dedicated-new-glenn-launches/</link>
-<guid isPermaLink="true">https://spacenews.com/satellite-maker-endurosat-books-two-dedicated-new-glenn-launches/</guid>
-<pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
-<description>EnduroSat has booked two dedicated New Glenn launches starting in 2029 for the Bulgarian satellite maker’s customers as the industry prepares for the end of SpaceX’s Falcon 9 rideshare program.</description>
 </item>
 </channel>
 </rss>
