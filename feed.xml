@@ -4,10 +4,66 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Mon, 30 Nov 2026 11:01:30 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:00:31 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Palantir’s $300 million Poland deal expands military AI footprint</title>
+<link>https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/</link>
+<guid isPermaLink="true">https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/</guid>
+<pubDate>Mon, 30 Nov 2026 23:04:07 +0000</pubDate>
+<description>Proliferation of satellite imagery and other intelligence sources is fueling demand for automated analysis.</description>
+</item>
+<item>
+<title>China launches new highly retrograde spy spacecraft, sends four satellites into orbit from new pad</title>
+<link>https://spacenews.com/china-launches-new-highly-retrograde-spy-spacecraft-sends-four-satellites-into-orbit-from-new-pad/</link>
+<guid isPermaLink="true">https://spacenews.com/china-launches-new-highly-retrograde-spy-spacecraft-sends-four-satellites-into-orbit-from-new-pad/</guid>
+<pubDate>Mon, 30 Nov 2026 22:14:34 +0000</pubDate>
+<description>HELSINKI — China added a fourth satellite to an unusual retrograde reconnaissance constellation and flew a Long March 6C from a new launch pad at Taiyuan.</description>
+</item>
+<item>
+<title>Aerospacelab rebrands as Ectro, opens new satellite ‘megafactory’ in Belgium to fulfill IRIS² contract</title>
+<link>https://spacenews.com/aerospacelab-opens-new-satellite-megafactory-in-belgium-to-fulfill-iris%c2%b2-contract/</link>
+<guid isPermaLink="true">https://spacenews.com/aerospacelab-opens-new-satellite-megafactory-in-belgium-to-fulfill-iris%c2%b2-contract/</guid>
+<pubDate>Mon, 30 Nov 2026 20:07:18 +0000</pubDate>
+<description>Correction: This article has been updated to reflect that Aerospacelab has rebranded as Ectro.</description>
+</item>
+<item>
+<title>Isar Aerospace announces plans for reusable heavy-lift launch vehicle</title>
+<link>https://spacenews.com/isar-aerospace-announces-plans-for-reusable-heavy-lift-launch-vehicle/</link>
+<guid isPermaLink="true">https://spacenews.com/isar-aerospace-announces-plans-for-reusable-heavy-lift-launch-vehicle/</guid>
+<pubDate>Mon, 30 Nov 2026 16:26:00 +0000</pubDate>
+<description>Isar Aerospace, whose Spectrum small launch vehicle reached orbit for the first time in September, has rolled out plans to develop a much larger rocket.</description>
+</item>
+<item>
+<title>OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight</title>
+<link>https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/</link>
+<guid isPermaLink="true">https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/</guid>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+<description>The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]</description>
+</item>
+<item>
+<title>NASA troubleshoots Voyager 1 communications glitch during mission milestone</title>
+<link>https://spacenews.com/nasa-troubleshoots-voyager-1-communications-glitch-during-mission-milestone/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-troubleshoots-voyager-1-communications-glitch-during-mission-milestone/</guid>
+<pubDate>Mon, 30 Nov 2026 12:48:34 +0000</pubDate>
+<description>NASA is continuing to investigate an issue with its Voyager 1 spacecraft keeping it from sending data, an issue that overshadowed a recent milestone for the spacecraft.</description>
+</item>
+<item>
+<title>Kepler raises $430 million to expand optical data relay constellation</title>
+<link>https://spacenews.com/kepler-raises-430-million-to-expand-optical-data-relay-constellation/</link>
+<guid isPermaLink="true">https://spacenews.com/kepler-raises-430-million-to-expand-optical-data-relay-constellation/</guid>
+<pubDate>Mon, 30 Nov 2026 12:01:00 +0000</pubDate>
+<description>Kepler Communications has raised $430 million to upgrade and expand its optical data relay constellation, the Canadian satellite operator announced Nov. 30.</description>
+</item>
+<item>
+<title>Europe’s launch crunch means every kilo counts</title>
+<link>https://spacenews.com/europes-launch-crunch-means-every-kilo-counts/</link>
+<guid isPermaLink="true">https://spacenews.com/europes-launch-crunch-means-every-kilo-counts/</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<description>Arianespace, the French launch services provider, launched 36 broadband satellites into orbit for Amazon this month. Amazon has now booked 24 Ariane 6 flights, six more than it had on order at the start of September. Eutelsat has booked another two to renew its OneWeb fleet. European rocket builders will welcome this sort of business. But with launch opportunities already in short supply, satellite manufacturers have good reason to make the most of each flight. One way is to make their spacecraft lighter: on a flight carrying 36 satellites, saving five kilos on each would free up 180 kilos of the rocket’s weight allowance. The operator could use that capacity to carry more equipment, provided there was room for it.</description>
+</item>
 <item>
 <title>Falcon 9 launches Cygnus cargo spacecraft to space station</title>
 <link>https://spacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/</link>
@@ -161,62 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/fcc-authorizes-spacex-to-deploy-one-million-orbital-data-centers/</guid>
 <pubDate>Wed, 25 Nov 2026 18:48:38 +0000</pubDate>
 <description>The Federal Communications Commission cleared SpaceX to deploy one million orbital data centers Nov. 25, rejecting calls to block a constellation of unprecedented size over interference, orbital safety and environmental concerns.</description>
-</item>
-<item>
-<title>Hera glimpses the results of DART asteroid impact</title>
-<link>https://spacenews.com/hera-glimpses-the-results-of-dart-asteroid-impact/</link>
-<guid isPermaLink="true">https://spacenews.com/hera-glimpses-the-results-of-dart-asteroid-impact/</guid>
-<pubDate>Wed, 25 Nov 2026 18:05:00 +0000</pubDate>
-<description>A NASA spacecraft that deliberately collided with a small asteroid four years ago produced a giant crater and caused the asteroid to tumble.</description>
-</item>
-<item>
-<title>NASA exploring EarthDaily data to complement Landsat</title>
-<link>https://spacenews.com/nasa-exploring-earthdaily-data-to-complement-landsat/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-exploring-earthdaily-data-to-complement-landsat/</guid>
-<pubDate>Wed, 25 Nov 2026 17:25:56 +0000</pubDate>
-<description>WASHINGTON — EarthDaily’s recent contract to validate the quality and compatibility of its data with NASA’s Landsat imaging constellation could offer the civil space agency a complementary commercial source for Earth observation and analytics.</description>
-</item>
-<item>
-<title>China’s first commercial lunar missions take shape</title>
-<link>https://spacenews.com/chinas-first-commercial-lunar-missions-take-shape/</link>
-<guid isPermaLink="true">https://spacenews.com/chinas-first-commercial-lunar-missions-take-shape/</guid>
-<pubDate>Wed, 25 Nov 2026 15:17:26 +0000</pubDate>
-<description>HELSINKI — Two Chinese commercial companies are developing lunar spacecraft, signalling the start of a new phase in the country’s moon exploration efforts.</description>
-</item>
-<item>
-<title>Is faster and cheaper really better for NASA science?</title>
-<link>https://spacenews.com/is-faster-and-cheaper-really-better-for-nasa-science/</link>
-<guid isPermaLink="true">https://spacenews.com/is-faster-and-cheaper-really-better-for-nasa-science/</guid>
-<pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
-<description>Since NASA Administrator Dan Goldin introduced the concept of “faster, better, cheaper” to the agency in the 1990s, a debate has raged: Can smaller missions, which are faster and less expensive to develop but carry a higher risk of failure, be as effective as larger flagship missions, which have been prone to major cost and schedule overruns?</description>
-</item>
-<item>
-<title>Quantum Space goes public</title>
-<link>https://spacenews.com/quantum-space-goes-public/</link>
-<guid isPermaLink="true">https://spacenews.com/quantum-space-goes-public/</guid>
-<pubDate>Wed, 25 Nov 2026 13:05:12 +0000</pubDate>
-<description>Quantum Space, a company developing highly maneuverable spacecraft and led by a former NASA administrator, started trading publicly Nov. 24 after completing a merger.</description>
-</item>
-<item>
-<title>Small nations don’t need a Space Force. They need the right space organization.</title>
-<link>https://spacenews.com/small-nations-dont-need-a-space-force-they-need-the-right-space-organization/</link>
-<guid isPermaLink="true">https://spacenews.com/small-nations-dont-need-a-space-force-they-need-the-right-space-organization/</guid>
-<pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-<description>The establishment of the United States Space Force, China’s Aerospace Force and France’s Space Command has prompted political and military leaders to consider creating similar organizations. For small and medium-sized states, that temptation is a trap. Recognizing space as a warfighting domain compels smaller states to develop military space organizations — but not as national symbols. The main limitations are the strategic position of these small states and their budgets to build and sustain such organizations. For small and medium-sized states, creating a military space organization involves an opportunity cost. Resources could alternatively be allocated to building more combat units or acquiring additional tanks, aircraft and ships. On the other hand, a smaller military space organization may be a force multiplier to help the mission.</description>
-</item>
-<item>
-<title>White House seeks an additional $2 billion for Artemis in 2027</title>
-<link>https://spacenews.com/white-house-seeks-an-additional-2-billion-for-artemis-in-2027/</link>
-<guid isPermaLink="true">https://spacenews.com/white-house-seeks-an-additional-2-billion-for-artemis-in-2027/</guid>
-<pubDate>Wed, 25 Nov 2026 11:51:55 +0000</pubDate>
-<description>The White House is asking Congress to provide up to $2 billion in additional funding for NASA’s Artemis program, but with few details about how the money should be spent.</description>
-</item>
-<item>
-<title>European companies seek supporting roles on orbital data center projects</title>
-<link>https://spacenews.com/european-companies-seek-supporting-roles-on-orbital-data-center-projects/</link>
-<guid isPermaLink="true">https://spacenews.com/european-companies-seek-supporting-roles-on-orbital-data-center-projects/</guid>
-<pubDate>Wed, 25 Nov 2026 11:41:07 +0000</pubDate>
-<description>As American and Chinese companies advance plans to develop orbital data centers, European firms are looking for ways to support those efforts rather than compete directly.</description>
 </item>
 </channel>
 </rss>
