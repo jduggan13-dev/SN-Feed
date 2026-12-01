@@ -4,10 +4,31 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 01 Dec 2026 01:00:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:35:27 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists</title>
+<link>https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/</link>
+<guid isPermaLink="true">https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/</guid>
+<pubDate>Tue, 01 Dec 2026 15:45:53 +0000</pubDate>
+<description>A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […]</description>
+</item>
+<item>
+<title>York Space building satellites ahead of orders</title>
+<link>https://spacenews.com/york-space-building-satellites-ahead-of-orders/</link>
+<guid isPermaLink="true">https://spacenews.com/york-space-building-satellites-ahead-of-orders/</guid>
+<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+<description>Satellite maker has 10 spacecraft ready for payload integration and another 10 in production as it seeks new customers</description>
+</item>
+<item>
+<title>Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering</title>
+<link>https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/</link>
+<guid isPermaLink="true">https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/</guid>
+<pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+<description>LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […]</description>
+</item>
 <item>
 <title>Palantir’s $300 million Poland deal expands military AI footprint</title>
 <link>https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/</link>
@@ -196,27 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/cosmo-bee-to-flight-test-honeybee-hall-thruster-with-d-orbit-in-2027/</guid>
 <pubDate>Thu, 26 Nov 2026 01:32:30 +0000</pubDate>
 <description>Daejeon, Republic of Korea – October 14, 2026: South Korean space electric propulsion startup Cosmo Bee plans to conduct an in-orbit flight test of its 10 mN-class Honeybee Hall thruster […] The post Cosmo Bee to flight-test Honeybee Hall thruster with D-Orbit in 2027 appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>SpaceNukes Opens Los Alamos Manufacture and Materials Facility to Build Its Next-Generation Space Reactor</title>
-<link>https://spacenews.com/spacenukes-opens-los-alamos-manufacture-and-materials-facility-to-build-its-next-generation-space-reactor/</link>
-<guid isPermaLink="true">https://spacenews.com/spacenukes-opens-los-alamos-manufacture-and-materials-facility-to-build-its-next-generation-space-reactor/</guid>
-<pubDate>Thu, 26 Nov 2026 01:32:30 +0000</pubDate>
-<description>LOS ALAMOS, N.M., Nov. 16, 2026 — Space Nuclear Power Corp. (SpaceNukes) opened its Manufacture and Materials Development Facility at 150 Central Park Square in Los Alamos on Nov. 13. […] The post SpaceNukes Opens Los Alamos Manufacture and Materials Facility to Build Its Next-Generation Space Reactor appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>NASA nuclear propulsion demo mission to make limited use of nuclear propulsion</title>
-<link>https://spacenews.com/nasa-nuclear-propulsion-demo-mission-to-make-limited-use-of-nuclear-propulsion/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-nuclear-propulsion-demo-mission-to-make-limited-use-of-nuclear-propulsion/</guid>
-<pubDate>Wed, 25 Nov 2026 23:06:25 +0000</pubDate>
-<description>A NASA mission billed as the first in-space demonstration of nuclear propulsion will be propelled by nuclear power for only the “initial” part of its journey to Mars.</description>
-</item>
-<item>
-<title>FCC authorizes SpaceX to deploy one million orbital data centers</title>
-<link>https://spacenews.com/fcc-authorizes-spacex-to-deploy-one-million-orbital-data-centers/</link>
-<guid isPermaLink="true">https://spacenews.com/fcc-authorizes-spacex-to-deploy-one-million-orbital-data-centers/</guid>
-<pubDate>Wed, 25 Nov 2026 18:48:38 +0000</pubDate>
-<description>The Federal Communications Commission cleared SpaceX to deploy one million orbital data centers Nov. 25, rejecting calls to block a constellation of unprecedented size over interference, orbital safety and environmental concerns.</description>
 </item>
 </channel>
 </rss>
