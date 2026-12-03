@@ -4,10 +4,59 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Wed, 02 Dec 2026 15:25:15 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 17:48:23 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>The threats to space and the space industry in 2027</title>
+<link>https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</link>
+<guid isPermaLink="true">https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</guid>
+<pubDate>Thu, 03 Dec 2026 16:44:38 +0000</pubDate>
+<description>In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […]</description>
+</item>
+<item>
+<title>Astranis adds former space officials as it pursues larger government contracts</title>
+<link>https://spacenews.com/astranis-adds-former-space-officials-as-it-pursues-larger-government-contracts/</link>
+<guid isPermaLink="true">https://spacenews.com/astranis-adds-former-space-officials-as-it-pursues-larger-government-contracts/</guid>
+<pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+<description>Former Aerospace CEO Steve Isakowitz and former NRO deputy director Sue Mashiko join the company's advisory board</description>
+</item>
+<item>
+<title>Satellite startup Parallax targets market for sovereign space systems</title>
+<link>https://spacenews.com/satellite-startup-parallax-targets-market-for-sovereign-space-systems/</link>
+<guid isPermaLink="true">https://spacenews.com/satellite-startup-parallax-targets-market-for-sovereign-space-systems/</guid>
+<pubDate>Thu, 03 Dec 2026 14:42:45 +0000</pubDate>
+<description>Company founded by industry veterans reveals four satellites launched on SpaceX missions</description>
+</item>
+<item>
+<title>Amazon orders 120 New Glenn launches</title>
+<link>https://spacenews.com/amazon-orders-120-new-glenn-launches/</link>
+<guid isPermaLink="true">https://spacenews.com/amazon-orders-120-new-glenn-launches/</guid>
+<pubDate>Thu, 03 Dec 2026 12:08:03 +0000</pubDate>
+<description>In what may be the largest commercial launch order in history, Amazon is buying 120 additional New Glenn launches from Blue Origin for its next-generation satellites.</description>
+</item>
+<item>
+<title>China conducts Kinetica-1 sea launch, KZ-11 lofts orbital testbed spacecraft</title>
+<link>https://spacenews.com/china-conducts-kinetica-1-sea-launch-kz-11-lofts-orbital-testbed-spacecraft/</link>
+<guid isPermaLink="true">https://spacenews.com/china-conducts-kinetica-1-sea-launch-kz-11-lofts-orbital-testbed-spacecraft/</guid>
+<pubDate>Thu, 03 Dec 2026 12:04:33 +0000</pubDate>
+<description>HELSINKI — Chinese commercial companies carried out two launches, sending into orbit PNT enhancement satellites and a two-spacecraft orbital testbed.</description>
+</item>
+<item>
+<title>Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy</title>
+<link>https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/</link>
+<guid isPermaLink="true">https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/</guid>
+<pubDate>Thu, 03 Dec 2026 02:00:00 +0000</pubDate>
+<description>IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […]</description>
+</item>
+<item>
+<title>U.S. to build space operations complex in Qatar</title>
+<link>https://spacenews.com/u-s-to-build-space-operations-complex-in-qatar/</link>
+<guid isPermaLink="true">https://spacenews.com/u-s-to-build-space-operations-complex-in-qatar/</guid>
+<pubDate>Wed, 02 Dec 2026 22:54:24 +0000</pubDate>
+<description>Army Corps seeks engineering services under a contract worth up to $150 million</description>
+</item>
 <item>
 <title>Planet signs launch deal with Exolaunch</title>
 <link>https://spacenews.com/planet-signs-launch-deal-with-exolaunch/</link>
@@ -168,55 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/</guid>
 <pubDate>Mon, 30 Nov 2026 23:04:07 +0000</pubDate>
 <description>Proliferation of satellite imagery and other intelligence sources is fueling demand for automated analysis.</description>
-</item>
-<item>
-<title>China launches new highly retrograde spy spacecraft, sends four satellites into orbit from new pad</title>
-<link>https://spacenews.com/china-launches-new-highly-retrograde-spy-spacecraft-sends-four-satellites-into-orbit-from-new-pad/</link>
-<guid isPermaLink="true">https://spacenews.com/china-launches-new-highly-retrograde-spy-spacecraft-sends-four-satellites-into-orbit-from-new-pad/</guid>
-<pubDate>Mon, 30 Nov 2026 22:14:34 +0000</pubDate>
-<description>HELSINKI — China added a fourth satellite to an unusual retrograde reconnaissance constellation and flew a Long March 6C from a new launch pad at Taiyuan.</description>
-</item>
-<item>
-<title>Aerospacelab rebrands as Ectro, opens new satellite ‘megafactory’ in Belgium to fulfill IRIS² contract</title>
-<link>https://spacenews.com/aerospacelab-opens-new-satellite-megafactory-in-belgium-to-fulfill-iris%c2%b2-contract/</link>
-<guid isPermaLink="true">https://spacenews.com/aerospacelab-opens-new-satellite-megafactory-in-belgium-to-fulfill-iris%c2%b2-contract/</guid>
-<pubDate>Mon, 30 Nov 2026 20:07:18 +0000</pubDate>
-<description>Correction: This article has been updated to reflect that Aerospacelab has rebranded as Ectro.</description>
-</item>
-<item>
-<title>Isar Aerospace announces plans for reusable heavy-lift launch vehicle</title>
-<link>https://spacenews.com/isar-aerospace-announces-plans-for-reusable-heavy-lift-launch-vehicle/</link>
-<guid isPermaLink="true">https://spacenews.com/isar-aerospace-announces-plans-for-reusable-heavy-lift-launch-vehicle/</guid>
-<pubDate>Mon, 30 Nov 2026 16:26:00 +0000</pubDate>
-<description>Isar Aerospace, whose Spectrum small launch vehicle reached orbit for the first time in September, has rolled out plans to develop a much larger rocket.</description>
-</item>
-<item>
-<title>OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight</title>
-<link>https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/</link>
-<guid isPermaLink="true">https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/</guid>
-<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-<description>The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]</description>
-</item>
-<item>
-<title>NASA troubleshoots Voyager 1 communications glitch during mission milestone</title>
-<link>https://spacenews.com/nasa-troubleshoots-voyager-1-communications-glitch-during-mission-milestone/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-troubleshoots-voyager-1-communications-glitch-during-mission-milestone/</guid>
-<pubDate>Mon, 30 Nov 2026 12:48:34 +0000</pubDate>
-<description>NASA is continuing to investigate an issue with its Voyager 1 spacecraft keeping it from sending data, an issue that overshadowed a recent milestone for the spacecraft.</description>
-</item>
-<item>
-<title>Kepler raises $430 million to expand optical data relay constellation</title>
-<link>https://spacenews.com/kepler-raises-430-million-to-expand-optical-data-relay-constellation/</link>
-<guid isPermaLink="true">https://spacenews.com/kepler-raises-430-million-to-expand-optical-data-relay-constellation/</guid>
-<pubDate>Mon, 30 Nov 2026 12:01:00 +0000</pubDate>
-<description>Kepler Communications has raised $430 million to upgrade and expand its optical data relay constellation, the Canadian satellite operator announced Nov. 30.</description>
-</item>
-<item>
-<title>Europe’s launch crunch means every kilo counts</title>
-<link>https://spacenews.com/europes-launch-crunch-means-every-kilo-counts/</link>
-<guid isPermaLink="true">https://spacenews.com/europes-launch-crunch-means-every-kilo-counts/</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<description>Arianespace, the French launch services provider, launched 36 broadband satellites into orbit for Amazon this month. Amazon has now booked 24 Ariane 6 flights, six more than it had on order at the start of September. Eutelsat has booked another two to renew its OneWeb fleet. European rocket builders will welcome this sort of business. But with launch opportunities already in short supply, satellite manufacturers have good reason to make the most of each flight. One way is to make their spacecraft lighter: on a flight carrying 36 satellites, saving five kilos on each would free up 180 kilos of the rocket’s weight allowance. The operator could use that capacity to carry more equipment, provided there was room for it.</description>
 </item>
 </channel>
 </rss>
