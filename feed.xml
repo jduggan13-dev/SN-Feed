@@ -4,10 +4,31 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 03 Dec 2026 17:48:23 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 09:28:11 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ESA to propose redirecting exploration funds for human spaceflight and lunar missions</title>
+<link>https://spacenews.com/esa-to-propose-redirecting-exploration-funds-for-human-spaceflight-and-lunar-missions/</link>
+<guid isPermaLink="true">https://spacenews.com/esa-to-propose-redirecting-exploration-funds-for-human-spaceflight-and-lunar-missions/</guid>
+<pubDate>Fri, 04 Dec 2026 01:48:03 +0000</pubDate>
+<description>ESA will ask member states this month to approve the transfer of 260 million euros ($281 million) in exploration funding to start work on new human spaceflight and lunar initiatives.</description>
+</item>
+<item>
+<title>Space Force acquisition reforms face next test in 2028 budget</title>
+<link>https://spacenews.com/space-force-acquisition-reforms-face-next-test-in-2028-budget/</link>
+<guid isPermaLink="true">https://spacenews.com/space-force-acquisition-reforms-face-next-test-in-2028-budget/</guid>
+<pubDate>Thu, 03 Dec 2026 23:14:51 +0000</pubDate>
+<description>GAO questions whether new portfolio acquisition executives will have enough authority</description>
+</item>
+<item>
+<title>Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware</title>
+<link>https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</link>
+<guid isPermaLink="true">https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</guid>
+<pubDate>Thu, 03 Dec 2026 18:19:00 +0000</pubDate>
+<description>SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […]</description>
+</item>
 <item>
 <title>The threats to space and the space industry in 2027</title>
 <link>https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</link>
@@ -196,27 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/</guid>
 <pubDate>Tue, 01 Dec 2026 15:45:53 +0000</pubDate>
 <description>A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […]</description>
-</item>
-<item>
-<title>York Space building satellites ahead of orders</title>
-<link>https://spacenews.com/york-space-building-satellites-ahead-of-orders/</link>
-<guid isPermaLink="true">https://spacenews.com/york-space-building-satellites-ahead-of-orders/</guid>
-<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
-<description>Satellite maker has 10 spacecraft ready for payload integration and another 10 in production as it seeks new customers</description>
-</item>
-<item>
-<title>Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering</title>
-<link>https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/</link>
-<guid isPermaLink="true">https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/</guid>
-<pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
-<description>LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […]</description>
-</item>
-<item>
-<title>Palantir’s $300 million Poland deal expands military AI footprint</title>
-<link>https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/</link>
-<guid isPermaLink="true">https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/</guid>
-<pubDate>Mon, 30 Nov 2026 23:04:07 +0000</pubDate>
-<description>Proliferation of satellite imagery and other intelligence sources is fueling demand for automated analysis.</description>
 </item>
 </channel>
 </rss>
