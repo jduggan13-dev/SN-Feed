@@ -4,10 +4,45 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Fri, 04 Dec 2026 09:28:11 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 18:42:21 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Space Force satellite exercise tests pursuit of evasive spacecraft</title>
+<link>https://spacenews.com/space-force-satellite-exercise-tests-pursuit-of-evasive-spacecraft/</link>
+<guid isPermaLink="true">https://spacenews.com/space-force-satellite-exercise-tests-pursuit-of-evasive-spacecraft/</guid>
+<pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+<description>Rocket Lab and True Anomaly carry out demanding orbital maneuvers as part of the Victus Haze mission</description>
+</item>
+<item>
+<title>Norway plans to establish military-controlled area at Andøya Spaceport</title>
+<link>https://spacenews.com/norway-plans-to-establish-military-controlled-area-at-andoya-spaceport/</link>
+<guid isPermaLink="true">https://spacenews.com/norway-plans-to-establish-military-controlled-area-at-andoya-spaceport/</guid>
+<pubDate>Fri, 04 Dec 2026 17:20:24 +0000</pubDate>
+<description>JOHANNESBURG – Norway plans to establish a military-controlled area at Andøya Spaceport as the government moves ahead with plans to expand the launch facility.</description>
+</item>
+<item>
+<title>Anduril, Leonardo DRS and Snowflake selected for Space Force software project</title>
+<link>https://spacenews.com/anduril-leonardo-drs-and-snowflake-selected-for-space-force-software-project/</link>
+<guid isPermaLink="true">https://spacenews.com/anduril-leonardo-drs-and-snowflake-selected-for-space-force-software-project/</guid>
+<pubDate>Fri, 04 Dec 2026 15:16:33 +0000</pubDate>
+<description>The Defense Innovation Unit’s Project Hydra aims to connect military space operations centers without replacing existing ground systems</description>
+</item>
+<item>
+<title>NASA human spaceflight head to retire</title>
+<link>https://spacenews.com/nasa-human-spaceflight-head-to-retire/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-human-spaceflight-head-to-retire/</guid>
+<pubDate>Fri, 04 Dec 2026 13:16:53 +0000</pubDate>
+<description>The leader of NASA’s human spaceflight directorate will retire from the agency at the end of the year.</description>
+</item>
+<item>
+<title>Approve Starmind in stages: a million-satellite constellation needs a debris plan first</title>
+<link>https://spacenews.com/approve-starmind-in-stages-a-million-satellite-constellation-needs-a-debris-plan-first/</link>
+<guid isPermaLink="true">https://spacenews.com/approve-starmind-in-stages-a-million-satellite-constellation-needs-a-debris-plan-first/</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+<description>The Federal Communications Commission has done something no regulator has done before. It approved SpaceX’s request to launch up to 1 million satellites to serve as data centers in orbit in a constellation called Starmind. About 17,000 satellites are in orbit today , and roughly 11,000 of them belong to Starlink.</description>
+</item>
 <item>
 <title>ESA to propose redirecting exploration funds for human spaceflight and lunar missions</title>
 <link>https://spacenews.com/esa-to-propose-redirecting-exploration-funds-for-human-spaceflight-and-lunar-missions/</link>
@@ -182,41 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/advancing-indias-private-launch-sector/</guid>
 <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
 <description>Skyroot Aerospace won the Emerging Space Company award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Launching a next-generation observatory that brought together a global team of space agencies and institutions across the scientific community</title>
-<link>https://spacenews.com/launching-a-next-generation-observatory-that-brought-together-a-global-team-of-space-agencies-and-institutions-across-the-scientific-community/</link>
-<guid isPermaLink="true">https://spacenews.com/launching-a-next-generation-observatory-that-brought-together-a-global-team-of-space-agencies-and-institutions-across-the-scientific-community/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>The Nancy Grace Roman Space Telescope won the International Collaboration Award at SpaceNews' 2026 Icon Awards</description>
-</item>
-<item>
-<title>Overseeing the growing integration of commercial capabilities at NASA and NRO</title>
-<link>https://spacenews.com/overseeing-the-growing-integration-of-commercial-capabilities-at-nasa-and-nro/</link>
-<guid isPermaLink="true">https://spacenews.com/overseeing-the-growing-integration-of-commercial-capabilities-at-nasa-and-nro/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>Chris Scolese won the Lifetime Achievement Award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Nvidia unveils supercomputer designed with SpaceX for orbital data centers</title>
-<link>https://spacenews.com/nvidia-unveils-supercomputer-designed-with-spacex-for-orbital-data-centers/</link>
-<guid isPermaLink="true">https://spacenews.com/nvidia-unveils-supercomputer-designed-with-spacex-for-orbital-data-centers/</guid>
-<pubDate>Tue, 01 Dec 2026 21:30:00 +0000</pubDate>
-<description>The chipmaker is adapting its data center hardware for satellites, with the first launches planned for 2027</description>
-</item>
-<item>
-<title>NASA requests proposals for lunar base nuclear reactor</title>
-<link>https://spacenews.com/nasa-requests-proposals-for-lunar-base-nuclear-reactor/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-requests-proposals-for-lunar-base-nuclear-reactor/</guid>
-<pubDate>Tue, 01 Dec 2026 20:46:45 +0000</pubDate>
-<description>NASA is seeking proposals to develop a small nuclear reactor that would power its planned lunar base.</description>
-</item>
-<item>
-<title>What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists</title>
-<link>https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/</link>
-<guid isPermaLink="true">https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/</guid>
-<pubDate>Tue, 01 Dec 2026 15:45:53 +0000</pubDate>
-<description>A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […]</description>
 </item>
 </channel>
 </rss>
