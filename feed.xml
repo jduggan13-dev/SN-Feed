@@ -4,10 +4,38 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Fri, 04 Dec 2026 18:42:21 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 01:31:36 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Varda completes third reentry in one month</title>
+<link>https://spacenews.com/varda-completes-third-reentry-in-one-month/</link>
+<guid isPermaLink="true">https://spacenews.com/varda-completes-third-reentry-in-one-month/</guid>
+<pubDate>Sat, 05 Dec 2026 00:43:28 +0000</pubDate>
+<description>Varda Space Industries successfully reentered its ninth capsule Dec. 4, completing three reentries in one month.</description>
+</item>
+<item>
+<title>Goddard cuts created risks for mission success and safety, review finds</title>
+<link>https://spacenews.com/goddard-cuts-created-risks-for-mission-success-and-safety-review-finds/</link>
+<guid isPermaLink="true">https://spacenews.com/goddard-cuts-created-risks-for-mission-success-and-safety-review-finds/</guid>
+<pubDate>Fri, 04 Dec 2026 23:54:12 +0000</pubDate>
+<description>Workforce reductions and facility closures have jeopardized the ability of NASA’s Goddard Space Flight Center to carry out key missions and do so safely, an independent report concluded.</description>
+</item>
+<item>
+<title>L3Harris replaces space business chief after less than four months</title>
+<link>https://spacenews.com/l3harris-replaces-space-business-chief-after-less-than-four-months/</link>
+<guid isPermaLink="true">https://spacenews.com/l3harris-replaces-space-business-chief-after-less-than-four-months/</guid>
+<pubDate>Fri, 04 Dec 2026 23:51:37 +0000</pubDate>
+<description>Dave Zack succeeds Lauren Barnes, who took over the business in August</description>
+</item>
+<item>
+<title>Chinese satellite offers clues to Beijing’s space weapons ambitions</title>
+<link>https://spacenews.com/chinese-satellite-offers-clues-to-beijings-space-weapons-ambitions/</link>
+<guid isPermaLink="true">https://spacenews.com/chinese-satellite-offers-clues-to-beijings-space-weapons-ambitions/</guid>
+<pubDate>Fri, 04 Dec 2026 23:31:02 +0000</pubDate>
+<description>China may have tested the type of weapon the U.S. is developing for Golden Dome</description>
+</item>
 <item>
 <title>Space Force satellite exercise tests pursuit of evasive spacecraft</title>
 <link>https://spacenews.com/space-force-satellite-exercise-tests-pursuit-of-evasive-spacecraft/</link>
@@ -189,34 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/bringing-artificial-intelligence-into-orbit/</guid>
 <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
 <description>Alex Greenberg from Loft Orbital won the Space AI Breakthrough award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Bringing one of the world’s most valuable companies to public markets</title>
-<link>https://spacenews.com/bringing-one-of-the-worlds-most-valuable-companies-to-public-markets/</link>
-<guid isPermaLink="true">https://spacenews.com/bringing-one-of-the-worlds-most-valuable-companies-to-public-markets/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>The SpaceX IPO won the Deal of the Year award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Bringing high-throughput, software-defined connectivity to operational systems</title>
-<link>https://spacenews.com/bringing-high-throughput-software-defined-connectivity-to-operational-systems/</link>
-<guid isPermaLink="true">https://spacenews.com/bringing-high-throughput-software-defined-connectivity-to-operational-systems/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>Shey Sabripour won the Individual Achievement award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Developing a commercial alternative to GPS</title>
-<link>https://spacenews.com/developing-a-commercial-alternative-to-gps/</link>
-<guid isPermaLink="true">https://spacenews.com/developing-a-commercial-alternative-to-gps/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>Xona Space Systems won the Innovative Technology award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Advancing India’s private launch sector</title>
-<link>https://spacenews.com/advancing-indias-private-launch-sector/</link>
-<guid isPermaLink="true">https://spacenews.com/advancing-indias-private-launch-sector/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>Skyroot Aerospace won the Emerging Space Company award at SpaceNews' 2026 Icon Awards.</description>
 </item>
 </channel>
 </rss>
