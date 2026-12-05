@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sat, 05 Dec 2026 10:10:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 19:03:59 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tianwen-2 collects first samples from tiny asteroid Kamo’oalewa</title>
+<link>https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/</link>
+<guid isPermaLink="true">https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/</guid>
+<pubDate>Sat, 05 Dec 2026 10:50:23 +0000</pubDate>
+<description>HELSINKI — China’s Tianwen-2 spacecraft has successfully collected its first samples from the near-Earth asteroid Kamo’oalewa, with further sampling attempts planned before returning to Earth.</description>
+</item>
 <item>
 <title>Varda completes third reentry in one month</title>
 <link>https://spacenews.com/varda-completes-third-reentry-in-one-month/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/deploying-earth-observation-satellites-with-16-centimeter-resolution/</guid>
 <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
 <description>Iceye won the Commercial Space Achievement award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Bringing artificial intelligence into orbit</title>
-<link>https://spacenews.com/bringing-artificial-intelligence-into-orbit/</link>
-<guid isPermaLink="true">https://spacenews.com/bringing-artificial-intelligence-into-orbit/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>Alex Greenberg from Loft Orbital won the Space AI Breakthrough award at SpaceNews' 2026 Icon Awards.</description>
 </item>
 </channel>
 </rss>
