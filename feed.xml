@@ -4,10 +4,24 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sun, 06 Dec 2026 09:52:28 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:30:54 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Space Force chief urges faster weapons buying amid budget uncertainty</title>
+<link>https://spacenews.com/space-force-chief-urges-faster-weapons-buying-amid-budget-uncertainty/</link>
+<guid isPermaLink="true">https://spacenews.com/space-force-chief-urges-faster-weapons-buying-amid-budget-uncertainty/</guid>
+<pubDate>Sun, 06 Dec 2026 15:41:38 +0000</pubDate>
+<description>Schiess says acquisition reforms will do little without timely appropriations</description>
+</item>
+<item>
+<title>Astronomers push back against orbital data center constellations</title>
+<link>https://spacenews.com/astronomers-push-back-against-orbital-data-center-constellations/</link>
+<guid isPermaLink="true">https://spacenews.com/astronomers-push-back-against-orbital-data-center-constellations/</guid>
+<pubDate>Sun, 06 Dec 2026 13:43:44 +0000</pubDate>
+<description>Astronomers have sharply criticized SpaceX’s plans to deploy a constellation of up to 1 million orbital data center satellites, but there may be little they can do to block it</description>
+</item>
 <item>
 <title>Tianwen-2 collects first samples from tiny asteroid Kamo’oalewa</title>
 <link>https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/</link>
@@ -203,20 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/sending-humans-around-the-moon-for-the-first-time-in-more-than-half-a-century/</guid>
 <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
 <description>The Artemis 2 team won the Civil Space Achievement award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Tracking Earth’s heat changes from orbit</title>
-<link>https://spacenews.com/tracking-earths-heat-changes-from-orbit/</link>
-<guid isPermaLink="true">https://spacenews.com/tracking-earths-heat-changes-from-orbit/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>Hydrosat won the Sustainability and Environmental Impact award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Deploying Earth observation satellites with 16-centimeter resolution</title>
-<link>https://spacenews.com/deploying-earth-observation-satellites-with-16-centimeter-resolution/</link>
-<guid isPermaLink="true">https://spacenews.com/deploying-earth-observation-satellites-with-16-centimeter-resolution/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>Iceye won the Commercial Space Achievement award at SpaceNews' 2026 Icon Awards.</description>
 </item>
 </channel>
 </rss>
