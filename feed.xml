@@ -4,10 +4,52 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Mon, 07 Dec 2026 09:30:53 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 23:34:15 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Analysts expect SpaceX and Tesla merger talks to resurface, eventually</title>
+<link>https://spacenews.com/analysts-expect-spacex-and-tesla-merger-talks-to-resurface-eventually/</link>
+<guid isPermaLink="true">https://spacenews.com/analysts-expect-spacex-and-tesla-merger-talks-to-resurface-eventually/</guid>
+<pubDate>Mon, 07 Dec 2026 23:18:23 +0000</pubDate>
+<description>ATLANTA – SpaceX and Tesla have discontinued discussions and dissolved a board-level special committee that was evaluating a merger between the two Elon Musk-led corporate giants, SpaceX announced in a Dec. 7 press release .</description>
+</item>
+<item>
+<title>NASA releases first Roman Space Telescope images</title>
+<link>https://spacenews.com/nasa-releases-first-roman-space-telescope-images/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-releases-first-roman-space-telescope-images/</guid>
+<pubDate>Mon, 07 Dec 2026 21:44:39 +0000</pubDate>
+<description>NASA released the first images from the Nancy Grace Roman Space Telescope Dec. 7, confirming the observatory was exceeding expectations.</description>
+</item>
+<item>
+<title>Eutelsat begins OneWeb replenishment with Falcon 9 launch</title>
+<link>https://spacenews.com/eutelsat-begins-oneweb-replenishment-with-falcon-9-launch/</link>
+<guid isPermaLink="true">https://spacenews.com/eutelsat-begins-oneweb-replenishment-with-falcon-9-launch/</guid>
+<pubDate>Mon, 07 Dec 2026 17:43:49 +0000</pubDate>
+<description>The launch deployed the first 32 of 669 replacement satellites that bridge the gap between OneWeb Gen-1 and IRIS².</description>
+</item>
+<item>
+<title>Zeno signs contract for radioisotopes to fuel space nuclear systems</title>
+<link>https://spacenews.com/zeno-signs-contract-for-radioisotopes-to-fuel-space-nuclear-systems/</link>
+<guid isPermaLink="true">https://spacenews.com/zeno-signs-contract-for-radioisotopes-to-fuel-space-nuclear-systems/</guid>
+<pubDate>Mon, 07 Dec 2026 16:32:49 +0000</pubDate>
+<description>Zeno Power has signed a multimillion-dollar contract to secure access to a radioisotope for use in its space nuclear batteries.</description>
+</item>
+<item>
+<title>Orbital data centers won’t scale until space has a service industry</title>
+<link>https://spacenews.com/orbital-data-centers-wont-scale-until-space-has-a-service-industry/</link>
+<guid isPermaLink="true">https://spacenews.com/orbital-data-centers-wont-scale-until-space-has-a-service-industry/</guid>
+<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+<description>Orbital data centers have been touted as the solution to constrained terrestrial energy grids and land use rights, but if it is, it will not be through the standard architecture that has dominated the space industry since its inception. Describing the scaling problem as “how many GPUs can fit into a rocket fairing” both misunderstands the path forward, while also highlighting the critical constraint. The challenge isn’t simply how much computing power we can launch into orbit but whether we can build the infrastructure needed to support, maintain and expand it once it’s there.</description>
+</item>
+<item>
+<title>Blue Origin raises more than $10 billion in first outside funding round</title>
+<link>https://spacenews.com/blue-origin-raises-more-than-10-billion-in-first-outside-funding-round/</link>
+<guid isPermaLink="true">https://spacenews.com/blue-origin-raises-more-than-10-billion-in-first-outside-funding-round/</guid>
+<pubDate>Mon, 07 Dec 2026 12:05:54 +0000</pubDate>
+<description>Blue Origin has taken the first outside investment in the company’s history, raising more than $10 billion in a round that values the company at $140 billion.</description>
+</item>
 <item>
 <title>Top U.S. Pacific commander confirms China fired a weapon from orbit</title>
 <link>https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/</link>
@@ -175,48 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/planet-signs-launch-deal-with-exolaunch/</guid>
 <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
 <description>Earth observation company Planet has signed a launch agreement with Exolaunch that includes flying satellites on a Japanese rocket.</description>
-</item>
-<item>
-<title>Basalt Space: Why we’re here.</title>
-<link>https://spacenews.com/basalt-space-why-were-here/</link>
-<guid isPermaLink="true">https://spacenews.com/basalt-space-why-were-here/</guid>
-<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-<description>Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […]</description>
-</item>
-<item>
-<title>Chinese experimental satellites demonstrate close formation in Starlink-heavy orbit</title>
-<link>https://spacenews.com/chinese-experimental-satellites-demonstrate-close-formation-in-starlink-heavy-orbit/</link>
-<guid isPermaLink="true">https://spacenews.com/chinese-experimental-satellites-demonstrate-close-formation-in-starlink-heavy-orbit/</guid>
-<pubDate>Wed, 02 Dec 2026 12:36:04 +0000</pubDate>
-<description>HELSINKI — Two experimental Chinese satellites have spent several weeks flying in close formation in low Earth orbit, in a corridor shared with around 150 Starlink satellites.</description>
-</item>
-<item>
-<title>Missile defense moves into space: a new arms race risk for South Asia</title>
-<link>https://spacenews.com/missile-defense-moves-into-space-a-new-arms-race-risk-for-south-asia/</link>
-<guid isPermaLink="true">https://spacenews.com/missile-defense-moves-into-space-a-new-arms-race-risk-for-south-asia/</guid>
-<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-<description>Missile defense is no longer a contest of interceptors alone. It increasingly relies on satellites that detect launches, track warheads during flight and pass targeting data to interceptors on the ground or in orbit. The change is significant because nuclear deterrence is based on a degree of confidence in a safe second strike. If a state can detect an adversary’s launches earlier and more accurately track them, it will be able to slowly undermine that confidence, regardless of its intentions. The consequences may be particularly severe in South Asia, where India and Pakistan are nuclear armed states, with limited warning periods and persistent strategic mistrust.</description>
-</item>
-<item>
-<title>Thales Alenia and Cisco partner on European orbital data center concept</title>
-<link>https://spacenews.com/thales-alenia-and-cisco-partner-on-european-orbital-data-center-concept/</link>
-<guid isPermaLink="true">https://spacenews.com/thales-alenia-and-cisco-partner-on-european-orbital-data-center-concept/</guid>
-<pubDate>Wed, 02 Dec 2026 11:06:46 +0000</pubDate>
-<description>Thales Alenia Space is partnering with Cisco to design a European orbital data center system that could enter service in the early 2030s.</description>
-</item>
-<item>
-<title>Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit</title>
-<link>https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/</link>
-<guid isPermaLink="true">https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/</guid>
-<pubDate>Wed, 02 Dec 2026 04:08:48 +0000</pubDate>
-<description>TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […]</description>
-</item>
-<item>
-<title>Launching a rapid-response military space mission in under 17 hours</title>
-<link>https://spacenews.com/launching-a-rapid-response-military-space-mission-in-under-17-hours/</link>
-<guid isPermaLink="true">https://spacenews.com/launching-a-rapid-response-military-space-mission-in-under-17-hours/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>The Victus Haze mission won the Military Space Achievement award at SpaceNews' 2026 Icon Awards.</description>
 </item>
 </channel>
 </rss>
