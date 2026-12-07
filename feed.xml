@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sun, 06 Dec 2026 18:30:54 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:56:33 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Top U.S. Pacific commander confirms China fired a weapon from orbit</title>
+<link>https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/</link>
+<guid isPermaLink="true">https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/</guid>
+<pubDate>Sun, 06 Dec 2026 21:19:52 +0000</pubDate>
+<description>Adm. Samuel Paparo: ‘The veil on space-based weapons has been removed’</description>
+</item>
 <item>
 <title>Space Force chief urges faster weapons buying amid budget uncertainty</title>
 <link>https://spacenews.com/space-force-chief-urges-faster-weapons-buying-amid-budget-uncertainty/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/launching-a-rapid-response-military-space-mission-in-under-17-hours/</guid>
 <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
 <description>The Victus Haze mission won the Military Space Achievement award at SpaceNews' 2026 Icon Awards.</description>
-</item>
-<item>
-<title>Sending humans around the moon for the first time in more than half a century</title>
-<link>https://spacenews.com/sending-humans-around-the-moon-for-the-first-time-in-more-than-half-a-century/</link>
-<guid isPermaLink="true">https://spacenews.com/sending-humans-around-the-moon-for-the-first-time-in-more-than-half-a-century/</guid>
-<pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
-<description>The Artemis 2 team won the Civil Space Achievement award at SpaceNews' 2026 Icon Awards.</description>
 </item>
 </channel>
 </rss>
