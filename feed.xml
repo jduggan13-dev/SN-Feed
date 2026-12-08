@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Mon, 07 Dec 2026 23:34:15 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 09:47:36 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Sophia Space taps former NASA administrator as board chairman</title>
+<link>https://spacenews.com/sophia-space-taps-former-nasa-administrator-as-board-chairman/</link>
+<guid isPermaLink="true">https://spacenews.com/sophia-space-taps-former-nasa-administrator-as-board-chairman/</guid>
+<pubDate>Tue, 08 Dec 2026 05:01:00 +0000</pubDate>
+<description>ORLANDO — Former NASA Administrator Daniel Goldin will chair the board of Sophia Space, the on-orbit computing infrastructure firm announced Dec. 8.</description>
+</item>
 <item>
 <title>Analysts expect SpaceX and Tesla merger talks to resurface, eventually</title>
 <link>https://spacenews.com/analysts-expect-spacex-and-tesla-merger-talks-to-resurface-eventually/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/u-s-to-build-space-operations-complex-in-qatar/</guid>
 <pubDate>Wed, 02 Dec 2026 22:54:24 +0000</pubDate>
 <description>Army Corps seeks engineering services under a contract worth up to $150 million</description>
-</item>
-<item>
-<title>Planet signs launch deal with Exolaunch</title>
-<link>https://spacenews.com/planet-signs-launch-deal-with-exolaunch/</link>
-<guid isPermaLink="true">https://spacenews.com/planet-signs-launch-deal-with-exolaunch/</guid>
-<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-<description>Earth observation company Planet has signed a launch agreement with Exolaunch that includes flying satellites on a Japanese rocket.</description>
 </item>
 </channel>
 </rss>
