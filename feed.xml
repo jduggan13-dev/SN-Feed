@@ -4,10 +4,66 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 08 Dec 2026 09:47:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 21:43:54 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Mars Odyssey mission ends</title>
+<link>https://spacenews.com/mars-odyssey-mission-ends/</link>
+<guid isPermaLink="true">https://spacenews.com/mars-odyssey-mission-ends/</guid>
+<pubDate>Tue, 08 Dec 2026 19:30:40 +0000</pubDate>
+<description>NASA has shut down a 25-year-old Mars orbiter after the failure of a reaction wheel caused the spacecraft to use up its remaining propellant.</description>
+</item>
+<item>
+<title>Satellite imagery reveals interior of China’s spaceplane payload bay</title>
+<link>https://spacenews.com/satellite-imagery-reveals-interior-of-chinas-spaceplane-payload-bay/</link>
+<guid isPermaLink="true">https://spacenews.com/satellite-imagery-reveals-interior-of-chinas-spaceplane-payload-bay/</guid>
+<pubDate>Tue, 08 Dec 2026 19:14:06 +0000</pubDate>
+<description>HELSINKI — Commercial imagery released by Vantor shows the open payload bay of China’s experimental reusable spaceplane in orbit showcasing its non-earth imaging capabilities.</description>
+</item>
+<item>
+<title>Vantor reveals new software tool for orbital analysis</title>
+<link>https://spacenews.com/vantor-reveals-new-software-tool-for-orbital-analysis/</link>
+<guid isPermaLink="true">https://spacenews.com/vantor-reveals-new-software-tool-for-orbital-analysis/</guid>
+<pubDate>Tue, 08 Dec 2026 18:06:50 +0000</pubDate>
+<description>ORLANDO — New software from space intelligence company Vantor could help governments and commercial operators better monitor and characterize how space objects of interest behave over time.</description>
+</item>
+<item>
+<title>Honeywell adds OneWeb satellite service in bid for U.S. military aviation market</title>
+<link>https://spacenews.com/honeywell-adds-oneweb-satellite-service-in-bid-for-u-s-military-aviation-market/</link>
+<guid isPermaLink="true">https://spacenews.com/honeywell-adds-oneweb-satellite-service-in-bid-for-u-s-military-aviation-market/</guid>
+<pubDate>Tue, 08 Dec 2026 17:48:33 +0000</pubDate>
+<description>Agreement with Eutelsat expands government aircraft connectivity options in a market where SpaceX’s Starshield has gained a commanding position</description>
+</item>
+<item>
+<title>Space industry group urges stronger AI security safeguards</title>
+<link>https://spacenews.com/space-industry-group-urges-stronger-ai-security-safeguards/</link>
+<guid isPermaLink="true">https://spacenews.com/space-industry-group-urges-stronger-ai-security-safeguards/</guid>
+<pubDate>Tue, 08 Dec 2026 17:10:19 +0000</pubDate>
+<description>Space ISAC recommendations call for continuous testing of autonomous systems used in critical satellite operations</description>
+</item>
+<item>
+<title>Craft Prospect builds the foundations of Smart, Secure, Space</title>
+<link>https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/</link>
+<guid isPermaLink="true">https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/</guid>
+<pubDate>Tue, 08 Dec 2026 16:09:19 +0000</pubDate>
+<description>The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […]</description>
+</item>
+<item>
+<title>Space-based interceptors must be part of America’s homeland shield</title>
+<link>https://spacenews.com/space-based-interceptors-must-be-part-of-americas-homeland-shield/</link>
+<guid isPermaLink="true">https://spacenews.com/space-based-interceptors-must-be-part-of-americas-homeland-shield/</guid>
+<pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+<description>America faces a growing missile threat that our legacy defenses were not designed to counter, in either scale or sophistication. The Defense Intelligence Agency (DIA) estimates that China already possesses roughly 400 intercontinental ballistic missiles (ICBMs), rising to about 700 by 2035, while North Korea’s inventory could grow fivefold to 50. In 2021, China demonstrated a fractional orbital bombardment capability so concerning that the chairman of the Joint Chiefs of Staff compared it to a Sputnik moment. Today, the DIA estimates China possesses approximately 600 boosted hypersonic weapons and projects that number could reach 4,000 by 2035. These developments underscore how rapidly the threat to the American homeland is evolving — and the urgency of protecting our cities and critical infrastructure against emerging weapons. These are not distant, theoretical dangers: they represent a rapidly expanding array of threats designed to overwhelm or circumvent traditional defenses.</description>
+</item>
+<item>
+<title>A launch pad, not a finish line: what next after Pakistan’s first human spaceflight?</title>
+<link>https://spacenews.com/a-launch-pad-not-a-finish-line-what-next-after-pakistans-first-human-spaceflight/</link>
+<guid isPermaLink="true">https://spacenews.com/a-launch-pad-not-a-finish-line-what-next-after-pakistans-first-human-spaceflight/</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>A Chinese return capsule came down at the Dongfeng landing site in Inner Mongolia at 2:21 am Pakistan time on Nov. 30. Recovery crews helped Wing Commander Muhammad Zeeshan Ali out a few hours before sunrise. Five days earlier, he had become the first official astronaut of Pakistan and the first foreigner to board China’s Tiangong space station. Before the launch, Wing Commander Ali said the mission “is not a finish line; it is a launch pad.” Now it is up to Pakistan’s policymakers to decide whether it becomes one.</description>
+</item>
 <item>
 <title>Sophia Space taps former NASA administrator as board chairman</title>
 <link>https://spacenews.com/sophia-space-taps-former-nasa-administrator-as-board-chairman/</link>
@@ -161,62 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/space-force-acquisition-reforms-face-next-test-in-2028-budget/</guid>
 <pubDate>Thu, 03 Dec 2026 23:14:51 +0000</pubDate>
 <description>GAO questions whether new portfolio acquisition executives will have enough authority</description>
-</item>
-<item>
-<title>Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware</title>
-<link>https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</link>
-<guid isPermaLink="true">https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/</guid>
-<pubDate>Thu, 03 Dec 2026 18:19:00 +0000</pubDate>
-<description>SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […]</description>
-</item>
-<item>
-<title>The threats to space and the space industry in 2027</title>
-<link>https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</link>
-<guid isPermaLink="true">https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/</guid>
-<pubDate>Thu, 03 Dec 2026 16:44:38 +0000</pubDate>
-<description>In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […]</description>
-</item>
-<item>
-<title>Astranis adds former space officials as it pursues larger government contracts</title>
-<link>https://spacenews.com/astranis-adds-former-space-officials-as-it-pursues-larger-government-contracts/</link>
-<guid isPermaLink="true">https://spacenews.com/astranis-adds-former-space-officials-as-it-pursues-larger-government-contracts/</guid>
-<pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
-<description>Former Aerospace CEO Steve Isakowitz and former NRO deputy director Sue Mashiko join the company's advisory board</description>
-</item>
-<item>
-<title>Satellite startup Parallax targets market for sovereign space systems</title>
-<link>https://spacenews.com/satellite-startup-parallax-targets-market-for-sovereign-space-systems/</link>
-<guid isPermaLink="true">https://spacenews.com/satellite-startup-parallax-targets-market-for-sovereign-space-systems/</guid>
-<pubDate>Thu, 03 Dec 2026 14:42:45 +0000</pubDate>
-<description>Company founded by industry veterans reveals four satellites launched on SpaceX missions</description>
-</item>
-<item>
-<title>Amazon orders 120 New Glenn launches</title>
-<link>https://spacenews.com/amazon-orders-120-new-glenn-launches/</link>
-<guid isPermaLink="true">https://spacenews.com/amazon-orders-120-new-glenn-launches/</guid>
-<pubDate>Thu, 03 Dec 2026 12:08:03 +0000</pubDate>
-<description>In what may be the largest commercial launch order in history, Amazon is buying 120 additional New Glenn launches from Blue Origin for its next-generation satellites.</description>
-</item>
-<item>
-<title>China conducts Kinetica-1 sea launch, KZ-11 lofts orbital testbed spacecraft</title>
-<link>https://spacenews.com/china-conducts-kinetica-1-sea-launch-kz-11-lofts-orbital-testbed-spacecraft/</link>
-<guid isPermaLink="true">https://spacenews.com/china-conducts-kinetica-1-sea-launch-kz-11-lofts-orbital-testbed-spacecraft/</guid>
-<pubDate>Thu, 03 Dec 2026 12:04:33 +0000</pubDate>
-<description>HELSINKI — Chinese commercial companies carried out two launches, sending into orbit PNT enhancement satellites and a two-spacecraft orbital testbed.</description>
-</item>
-<item>
-<title>Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy</title>
-<link>https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/</link>
-<guid isPermaLink="true">https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/</guid>
-<pubDate>Thu, 03 Dec 2026 02:00:00 +0000</pubDate>
-<description>IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […]</description>
-</item>
-<item>
-<title>U.S. to build space operations complex in Qatar</title>
-<link>https://spacenews.com/u-s-to-build-space-operations-complex-in-qatar/</link>
-<guid isPermaLink="true">https://spacenews.com/u-s-to-build-space-operations-complex-in-qatar/</guid>
-<pubDate>Wed, 02 Dec 2026 22:54:24 +0000</pubDate>
-<description>Army Corps seeks engineering services under a contract worth up to $150 million</description>
 </item>
 </channel>
 </rss>
