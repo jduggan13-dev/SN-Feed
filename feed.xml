@@ -4,10 +4,108 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Wed, 09 Dec 2026 06:25:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:01:37 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Space Force to take more active role in expanding rocket supply</title>
+<link>https://spacenews.com/space-force-to-take-more-active-role-in-expanding-rocket-supply/</link>
+<guid isPermaLink="true">https://spacenews.com/space-force-to-take-more-active-role-in-expanding-rocket-supply/</guid>
+<pubDate>Wed, 09 Dec 2026 20:19:43 +0000</pubDate>
+<description>Setbacks among SpaceX’s competitors threaten to constrain the military’s satellite buildup</description>
+</item>
+<item>
+<title>Equatys buys 160 direct-to-device satellites from Viasat for $2.6 billion</title>
+<link>https://spacenews.com/equatys-buys-160-direct-to-device-satellites-from-viasat-for-2-6-billion/</link>
+<guid isPermaLink="true">https://spacenews.com/equatys-buys-160-direct-to-device-satellites-from-viasat-for-2-6-billion/</guid>
+<pubDate>Wed, 09 Dec 2026 20:17:42 +0000</pubDate>
+<description>ATLANTA – Equatys, the joint venture of Viasat and Space42, purchased an initial tranche of 160 satellites from Viasat, a move the companies say paves the way for direct-to-device service in 2029.</description>
+</item>
+<item>
+<title>NASA selects two companies to develop satellites for space science constellation</title>
+<link>https://spacenews.com/nasa-selects-two-companies-to-develop-satellites-for-space-science-constellation/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-selects-two-companies-to-develop-satellites-for-space-science-constellation/</guid>
+<pubDate>Wed, 09 Dec 2026 19:48:54 +0000</pubDate>
+<description>NASA awarded contracts to two companies that will effectively compete to fly a prototype of a space science constellation.</description>
+</item>
+<item>
+<title>Finding the gaps in space situational awareness</title>
+<link>https://spacenews.com/finding-the-gaps-in-space-situational-awareness/</link>
+<guid isPermaLink="true">https://spacenews.com/finding-the-gaps-in-space-situational-awareness/</guid>
+<pubDate>Wed, 09 Dec 2026 18:01:26 +0000</pubDate>
+<description>In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […]</description>
+</item>
+<item>
+<title>Astrolight established an optical link between a satellite and a suitcase-sized ground terminal</title>
+<link>https://spacenews.com/astrolight-established-an-optical-link-between-a-satellite-and-a-suitcase-sized-ground-terminal/</link>
+<guid isPermaLink="true">https://spacenews.com/astrolight-established-an-optical-link-between-a-satellite-and-a-suitcase-sized-ground-terminal/</guid>
+<pubDate>Wed, 09 Dec 2026 17:42:20 +0000</pubDate>
+<description>The Lithuanian space company Astrolight has successfully established a link between a satellite in orbit and its portable, suitcase-sized POLARIS laser terminal, demonstrating a potential alternative to conventional optical ground stations. The company is positioning POLARIS as a significantly smaller and more affordable alternative to that infrastructure.</description>
+</item>
+<item>
+<title>Space Command’s ‘Project Pericles’ aims to integrate space weapons into war plans</title>
+<link>https://spacenews.com/space-commands-project-pericles-aims-to-integrate-space-weapons-into-war-plans/</link>
+<guid isPermaLink="true">https://spacenews.com/space-commands-project-pericles-aims-to-integrate-space-weapons-into-war-plans/</guid>
+<pubDate>Wed, 09 Dec 2026 16:56:12 +0000</pubDate>
+<description>ORLANDO — U.S. Space Command has been crafting a plan for how to employ space weapons during a conflict, its leader said Dec. 9, a move that comes months after the United States acknowledged it has space control capabilities in orbit.</description>
+</item>
+<item>
+<title>Evolving spectrum warfare demands even closer military-commercial ties</title>
+<link>https://spacenews.com/evolving-spectrum-warfare-demands-even-closer-military-commercial-ties/</link>
+<guid isPermaLink="true">https://spacenews.com/evolving-spectrum-warfare-demands-even-closer-military-commercial-ties/</guid>
+<pubDate>Wed, 09 Dec 2026 15:48:50 +0000</pubDate>
+<description>Rapidly evolving electromagnetic spectrum threats are adding urgency to efforts to accelerate U.S. military and industry collaboration, representatives of both sides said Dec. 8 at the Spacepower conference here.</description>
+</item>
+<item>
+<title>Astroscale nears delivery of Space Force refueler as military explores orbital logistics</title>
+<link>https://spacenews.com/astroscale-nears-delivery-of-space-force-refueler-as-military-explores-orbital-logistics/</link>
+<guid isPermaLink="true">https://spacenews.com/astroscale-nears-delivery-of-space-force-refueler-as-military-explores-orbital-logistics/</guid>
+<pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
+<description>The Provisioner spacecraft is entering environmental testing ahead of a refueling mission expected in 2027.</description>
+</item>
+<item>
+<title>AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale</title>
+<link>https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/</link>
+<guid isPermaLink="true">https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/</guid>
+<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+<description>The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […]</description>
+</item>
+<item>
+<title>NASA and Italy sign agreement on lunar habitat</title>
+<link>https://spacenews.com/nasa-and-italy-sign-agreement-on-lunar-habitat/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-and-italy-sign-agreement-on-lunar-habitat/</guid>
+<pubDate>Wed, 09 Dec 2026 13:05:21 +0000</pubDate>
+<description>The Italian space agency ASI has agreed to develop a lunar habitation module for NASA’s planned lunar base in exchange for two seats on future Artemis missions.</description>
+</item>
+<item>
+<title>Eight lessons for Amit Kshatriya’s NASA Builds</title>
+<link>https://spacenews.com/eight-lessons-for-amit-kshatriyas-nasa-builds/</link>
+<guid isPermaLink="true">https://spacenews.com/eight-lessons-for-amit-kshatriyas-nasa-builds/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Before the Thanksgiving break, NASA Associate Administrator Amit Kshatriya sent the workforce a message framing the “NASA Builds” initiative , outlining what might be called NASA’s “Extreme Ownership” era.</description>
+</item>
+<item>
+<title>Rise Space buys assets of Space Perspective to make new attempt at stratospheric balloon flights</title>
+<link>https://spacenews.com/rise-space-buys-assets-of-space-perspective-to-make-new-attempt-at-stratospheric-balloon-flights/</link>
+<guid isPermaLink="true">https://spacenews.com/rise-space-buys-assets-of-space-perspective-to-make-new-attempt-at-stratospheric-balloon-flights/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>A new venture is making the latest effort to develop a crewed vehicle capable of taking people to the edge of space, leveraging the assets of a failed company.</description>
+</item>
+<item>
+<title>House and Senate committees agree on NASA authorization bill</title>
+<link>https://spacenews.com/house-and-senate-committees-agree-on-nasa-authorization-bill/</link>
+<guid isPermaLink="true">https://spacenews.com/house-and-senate-committees-agree-on-nasa-authorization-bill/</guid>
+<pubDate>Wed, 09 Dec 2026 12:13:12 +0000</pubDate>
+<description>Leaders of the two committees with oversight of NASA agreed on an authorization bill that would formally approve a lunar base and extend the life of the International Space Station.</description>
+</item>
+<item>
+<title>Congress puts conditions on Golden Dome’s space weapons</title>
+<link>https://spacenews.com/congress-puts-conditions-on-golden-domes-space-weapons/</link>
+<guid isPermaLink="true">https://spacenews.com/congress-puts-conditions-on-golden-domes-space-weapons/</guid>
+<pubDate>Wed, 09 Dec 2026 10:32:13 +0000</pubDate>
+<description>The 2027 NDAA requires a successful flight test before full-scale production of orbital interceptors and reverses the Pentagon’s planned cancellation of a missile-warning satellite program</description>
+</item>
 <item>
 <title>Space Force chief orders study of military logistics in orbit</title>
 <link>https://spacenews.com/space-force-chief-orders-study-of-military-logistics-in-orbit/</link>
@@ -119,104 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/blue-origin-raises-more-than-10-billion-in-first-outside-funding-round/</guid>
 <pubDate>Mon, 07 Dec 2026 12:05:54 +0000</pubDate>
 <description>Blue Origin has taken the first outside investment in the company’s history, raising more than $10 billion in a round that values the company at $140 billion.</description>
-</item>
-<item>
-<title>Top U.S. Pacific commander confirms China fired a weapon from orbit</title>
-<link>https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/</link>
-<guid isPermaLink="true">https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/</guid>
-<pubDate>Sun, 06 Dec 2026 21:19:52 +0000</pubDate>
-<description>Adm. Samuel Paparo: ‘The veil on space-based weapons has been removed’</description>
-</item>
-<item>
-<title>Space Force chief urges faster weapons buying amid budget uncertainty</title>
-<link>https://spacenews.com/space-force-chief-urges-faster-weapons-buying-amid-budget-uncertainty/</link>
-<guid isPermaLink="true">https://spacenews.com/space-force-chief-urges-faster-weapons-buying-amid-budget-uncertainty/</guid>
-<pubDate>Sun, 06 Dec 2026 15:41:38 +0000</pubDate>
-<description>Schiess says acquisition reforms will do little without timely appropriations</description>
-</item>
-<item>
-<title>Astronomers push back against orbital data center constellations</title>
-<link>https://spacenews.com/astronomers-push-back-against-orbital-data-center-constellations/</link>
-<guid isPermaLink="true">https://spacenews.com/astronomers-push-back-against-orbital-data-center-constellations/</guid>
-<pubDate>Sun, 06 Dec 2026 13:43:44 +0000</pubDate>
-<description>Astronomers have sharply criticized SpaceX’s plans to deploy a constellation of up to 1 million orbital data center satellites, but there may be little they can do to block it</description>
-</item>
-<item>
-<title>Tianwen-2 collects first samples from tiny asteroid Kamo’oalewa</title>
-<link>https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/</link>
-<guid isPermaLink="true">https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/</guid>
-<pubDate>Sat, 05 Dec 2026 10:50:23 +0000</pubDate>
-<description>HELSINKI — China’s Tianwen-2 spacecraft has successfully collected its first samples from the near-Earth asteroid Kamo’oalewa, with further sampling attempts planned before returning to Earth.</description>
-</item>
-<item>
-<title>Varda completes third reentry in one month</title>
-<link>https://spacenews.com/varda-completes-third-reentry-in-one-month/</link>
-<guid isPermaLink="true">https://spacenews.com/varda-completes-third-reentry-in-one-month/</guid>
-<pubDate>Sat, 05 Dec 2026 00:43:28 +0000</pubDate>
-<description>Varda Space Industries successfully reentered its ninth capsule Dec. 4, completing three reentries in one month.</description>
-</item>
-<item>
-<title>Goddard cuts created risks for mission success and safety, review finds</title>
-<link>https://spacenews.com/goddard-cuts-created-risks-for-mission-success-and-safety-review-finds/</link>
-<guid isPermaLink="true">https://spacenews.com/goddard-cuts-created-risks-for-mission-success-and-safety-review-finds/</guid>
-<pubDate>Fri, 04 Dec 2026 23:54:12 +0000</pubDate>
-<description>Workforce reductions and facility closures have jeopardized the ability of NASA’s Goddard Space Flight Center to carry out key missions and do so safely, an independent report concluded.</description>
-</item>
-<item>
-<title>L3Harris replaces space business chief after less than four months</title>
-<link>https://spacenews.com/l3harris-replaces-space-business-chief-after-less-than-four-months/</link>
-<guid isPermaLink="true">https://spacenews.com/l3harris-replaces-space-business-chief-after-less-than-four-months/</guid>
-<pubDate>Fri, 04 Dec 2026 23:51:37 +0000</pubDate>
-<description>Dave Zack succeeds Lauren Barnes, who took over the business in August</description>
-</item>
-<item>
-<title>Chinese satellite offers clues to Beijing’s space weapons ambitions</title>
-<link>https://spacenews.com/chinese-satellite-offers-clues-to-beijings-space-weapons-ambitions/</link>
-<guid isPermaLink="true">https://spacenews.com/chinese-satellite-offers-clues-to-beijings-space-weapons-ambitions/</guid>
-<pubDate>Fri, 04 Dec 2026 23:31:02 +0000</pubDate>
-<description>China may have tested the type of weapon the U.S. is developing for Golden Dome</description>
-</item>
-<item>
-<title>Space Force satellite exercise tests pursuit of evasive spacecraft</title>
-<link>https://spacenews.com/space-force-satellite-exercise-tests-pursuit-of-evasive-spacecraft/</link>
-<guid isPermaLink="true">https://spacenews.com/space-force-satellite-exercise-tests-pursuit-of-evasive-spacecraft/</guid>
-<pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-<description>Rocket Lab and True Anomaly carry out demanding orbital maneuvers as part of the Victus Haze mission</description>
-</item>
-<item>
-<title>Norway plans to establish military-controlled area at Andøya Spaceport</title>
-<link>https://spacenews.com/norway-plans-to-establish-military-controlled-area-at-andoya-spaceport/</link>
-<guid isPermaLink="true">https://spacenews.com/norway-plans-to-establish-military-controlled-area-at-andoya-spaceport/</guid>
-<pubDate>Fri, 04 Dec 2026 17:20:24 +0000</pubDate>
-<description>JOHANNESBURG – Norway plans to establish a military-controlled area at Andøya Spaceport as the government moves ahead with plans to expand the launch facility.</description>
-</item>
-<item>
-<title>Anduril, Leonardo DRS and Snowflake selected for Space Force software project</title>
-<link>https://spacenews.com/anduril-leonardo-drs-and-snowflake-selected-for-space-force-software-project/</link>
-<guid isPermaLink="true">https://spacenews.com/anduril-leonardo-drs-and-snowflake-selected-for-space-force-software-project/</guid>
-<pubDate>Fri, 04 Dec 2026 15:16:33 +0000</pubDate>
-<description>The Defense Innovation Unit’s Project Hydra aims to connect military space operations centers without replacing existing ground systems</description>
-</item>
-<item>
-<title>NASA human spaceflight head to retire</title>
-<link>https://spacenews.com/nasa-human-spaceflight-head-to-retire/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-human-spaceflight-head-to-retire/</guid>
-<pubDate>Fri, 04 Dec 2026 13:16:53 +0000</pubDate>
-<description>The leader of NASA’s human spaceflight directorate will retire from the agency at the end of the year.</description>
-</item>
-<item>
-<title>Approve Starmind in stages: a million-satellite constellation needs a debris plan first</title>
-<link>https://spacenews.com/approve-starmind-in-stages-a-million-satellite-constellation-needs-a-debris-plan-first/</link>
-<guid isPermaLink="true">https://spacenews.com/approve-starmind-in-stages-a-million-satellite-constellation-needs-a-debris-plan-first/</guid>
-<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-<description>The Federal Communications Commission has done something no regulator has done before. It approved SpaceX’s request to launch up to 1 million satellites to serve as data centers in orbit in a constellation called Starmind. About 17,000 satellites are in orbit today , and roughly 11,000 of them belong to Starlink.</description>
-</item>
-<item>
-<title>ESA to propose redirecting exploration funds for human spaceflight and lunar missions</title>
-<link>https://spacenews.com/esa-to-propose-redirecting-exploration-funds-for-human-spaceflight-and-lunar-missions/</link>
-<guid isPermaLink="true">https://spacenews.com/esa-to-propose-redirecting-exploration-funds-for-human-spaceflight-and-lunar-missions/</guid>
-<pubDate>Fri, 04 Dec 2026 01:48:03 +0000</pubDate>
-<description>ESA will ask member states this month to approve the transfer of 260 million euros ($281 million) in exploration funding to start work on new human spaceflight and lunar initiatives.</description>
 </item>
 </channel>
 </rss>
