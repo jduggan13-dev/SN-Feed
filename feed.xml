@@ -4,10 +4,73 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 10 Dec 2026 11:02:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:16:08 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lockheed Martin to test new missile-defense kill vehicle on Rocket Lab rocket</title>
+<link>https://spacenews.com/lockheed-martin-to-test-new-missile-defense-kill-vehicle-on-rocket-lab-rocket/</link>
+<guid isPermaLink="true">https://spacenews.com/lockheed-martin-to-test-new-missile-defense-kill-vehicle-on-rocket-lab-rocket/</guid>
+<pubDate>Fri, 11 Dec 2026 00:45:17 +0000</pubDate>
+<description>The demonstration is intended to test technologies for intercepting long-range ballistic missiles during the midcourse phase of flight</description>
+</item>
+<item>
+<title>Arianespace finalizing 22-launch deal for IRIS²</title>
+<link>https://spacenews.com/arianespace-finalizing-22-launch-deal-for-iris%c2%b2/</link>
+<guid isPermaLink="true">https://spacenews.com/arianespace-finalizing-22-launch-deal-for-iris%c2%b2/</guid>
+<pubDate>Thu, 10 Dec 2026 23:14:27 +0000</pubDate>
+<description>ATLANTA – The European Commission is finalizing an agreement with Arianespace for 22 launches in support of the IRIS² sovereign connectivity constellation, an agency official said.</description>
+</item>
+<item>
+<title>Space Command nominee assures senators U.S. controls SpaceX-built military network</title>
+<link>https://spacenews.com/space-command-nominee-assures-senators-u-s-controls-spacex-built-military-network/</link>
+<guid isPermaLink="true">https://spacenews.com/space-command-nominee-assures-senators-u-s-controls-spacex-built-military-network/</guid>
+<pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
+<description>Lt. Gen. David Miller said the government-owned Space Data Network has 240 communications satellites to date and will continue to expand</description>
+</item>
+<item>
+<title>Guetlein highlights Golden Dome scaling, integration imperatives</title>
+<link>https://spacenews.com/guetlein-highlights-golden-dome-scaling-integration-imperatives/</link>
+<guid isPermaLink="true">https://spacenews.com/guetlein-highlights-golden-dome-scaling-integration-imperatives/</guid>
+<pubDate>Thu, 10 Dec 2026 20:10:51 +0000</pubDate>
+<description>ORLANDO — Two key imperatives will test the Pentagon’s efforts to field an advanced missile defense shield over the next two years, according to Golden Dome Director Gen. Michael Guetlein: integrating military, commercial and allied assets into a single architecture and preparing that architecture to scale beyond the initial capability demonstration in 2028.</description>
+</item>
+<item>
+<title>Amazon buys 28 Relativity Space launches, with options for up to 70</title>
+<link>https://spacenews.com/amazon-buys-28-relativity-space-launches-with-options-for-up-to-70/</link>
+<guid isPermaLink="true">https://spacenews.com/amazon-buys-28-relativity-space-launches-with-options-for-up-to-70/</guid>
+<pubDate>Thu, 10 Dec 2026 18:09:26 +0000</pubDate>
+<description>ATLANTA – Amazon signed its second mega-launch deal in a week, announcing Dec. 10 its purchase of 28 firm launches using Relativity Space’s Terran R beginning in 2028, plus options that could expand the number to 70.</description>
+</item>
+<item>
+<title>MaiaSpace signs European Launcher Challenge contract with ESA</title>
+<link>https://spacenews.com/maiaspace-signs-european-launcher-challenge-contract-with-esa/</link>
+<guid isPermaLink="true">https://spacenews.com/maiaspace-signs-european-launcher-challenge-contract-with-esa/</guid>
+<pubDate>Thu, 10 Dec 2026 17:46:27 +0000</pubDate>
+<description>French launch startup MaiaSpace signed a contract with the European Space Agency for launches as part of the European Launcher Challenge program, more than three months after the other competitors.</description>
+</item>
+<item>
+<title>Space Force targets budget and procurement rules in next phase of reforms</title>
+<link>https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/</link>
+<guid isPermaLink="true">https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/</guid>
+<pubDate>Thu, 10 Dec 2026 15:36:06 +0000</pubDate>
+<description>Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress.</description>
+</item>
+<item>
+<title>A new test for Space Force acquisition</title>
+<link>https://spacenews.com/a-new-test-for-space-force-acquisition/</link>
+<guid isPermaLink="true">https://spacenews.com/a-new-test-for-space-force-acquisition/</guid>
+<pubDate>Thu, 10 Dec 2026 15:03:03 +0000</pubDate>
+<description>In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […]</description>
+</item>
+<item>
+<title>SpaceX predicts rapid increase in Starship launches</title>
+<link>https://spacenews.com/spacex-predicts-rapid-increase-in-starship-launches/</link>
+<guid isPermaLink="true">https://spacenews.com/spacex-predicts-rapid-increase-in-starship-launches/</guid>
+<pubDate>Thu, 10 Dec 2026 13:12:50 +0000</pubDate>
+<description>A SpaceX executive says the company will launch Starships “multiple” times per week by the end of next year as it starts full reuse and opens new launch pads.</description>
+</item>
 <item>
 <title>Space Force creates office to bolster rocket cargo delivery efforts</title>
 <link>https://spacenews.com/space-force-creates-office-to-bolster-rocket-cargo-delivery-efforts/</link>
@@ -154,69 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/mars-odyssey-mission-ends/</guid>
 <pubDate>Tue, 08 Dec 2026 19:30:40 +0000</pubDate>
 <description>NASA has shut down a 25-year-old Mars orbiter after the failure of a reaction wheel caused the spacecraft to use up its remaining propellant.</description>
-</item>
-<item>
-<title>Satellite imagery reveals interior of China’s spaceplane payload bay</title>
-<link>https://spacenews.com/satellite-imagery-reveals-interior-of-chinas-spaceplane-payload-bay/</link>
-<guid isPermaLink="true">https://spacenews.com/satellite-imagery-reveals-interior-of-chinas-spaceplane-payload-bay/</guid>
-<pubDate>Tue, 08 Dec 2026 19:14:06 +0000</pubDate>
-<description>HELSINKI — Commercial imagery released by Vantor shows the open payload bay of China’s experimental reusable spaceplane in orbit showcasing its non-earth imaging capabilities.</description>
-</item>
-<item>
-<title>Vantor reveals new software tool for orbital analysis</title>
-<link>https://spacenews.com/vantor-reveals-new-software-tool-for-orbital-analysis/</link>
-<guid isPermaLink="true">https://spacenews.com/vantor-reveals-new-software-tool-for-orbital-analysis/</guid>
-<pubDate>Tue, 08 Dec 2026 18:06:50 +0000</pubDate>
-<description>ORLANDO — New software from space intelligence company Vantor could help governments and commercial operators better monitor and characterize how space objects of interest behave over time.</description>
-</item>
-<item>
-<title>Honeywell adds OneWeb satellite service in bid for U.S. military aviation market</title>
-<link>https://spacenews.com/honeywell-adds-oneweb-satellite-service-in-bid-for-u-s-military-aviation-market/</link>
-<guid isPermaLink="true">https://spacenews.com/honeywell-adds-oneweb-satellite-service-in-bid-for-u-s-military-aviation-market/</guid>
-<pubDate>Tue, 08 Dec 2026 17:48:33 +0000</pubDate>
-<description>Agreement with Eutelsat expands government aircraft connectivity options in a market where SpaceX’s Starshield has gained a commanding position</description>
-</item>
-<item>
-<title>Space industry group urges stronger AI security safeguards</title>
-<link>https://spacenews.com/space-industry-group-urges-stronger-ai-security-safeguards/</link>
-<guid isPermaLink="true">https://spacenews.com/space-industry-group-urges-stronger-ai-security-safeguards/</guid>
-<pubDate>Tue, 08 Dec 2026 17:10:19 +0000</pubDate>
-<description>Space ISAC recommendations call for continuous testing of autonomous systems used in critical satellite operations</description>
-</item>
-<item>
-<title>Craft Prospect builds the foundations of Smart, Secure, Space</title>
-<link>https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/</link>
-<guid isPermaLink="true">https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/</guid>
-<pubDate>Tue, 08 Dec 2026 16:09:19 +0000</pubDate>
-<description>The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […]</description>
-</item>
-<item>
-<title>Space-based interceptors must be part of America’s homeland shield</title>
-<link>https://spacenews.com/space-based-interceptors-must-be-part-of-americas-homeland-shield/</link>
-<guid isPermaLink="true">https://spacenews.com/space-based-interceptors-must-be-part-of-americas-homeland-shield/</guid>
-<pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-<description>America faces a growing missile threat that our legacy defenses were not designed to counter, in either scale or sophistication. The Defense Intelligence Agency (DIA) estimates that China already possesses roughly 400 intercontinental ballistic missiles (ICBMs), rising to about 700 by 2035, while North Korea’s inventory could grow fivefold to 50. In 2021, China demonstrated a fractional orbital bombardment capability so concerning that the chairman of the Joint Chiefs of Staff compared it to a Sputnik moment. Today, the DIA estimates China possesses approximately 600 boosted hypersonic weapons and projects that number could reach 4,000 by 2035. These developments underscore how rapidly the threat to the American homeland is evolving — and the urgency of protecting our cities and critical infrastructure against emerging weapons. These are not distant, theoretical dangers: they represent a rapidly expanding array of threats designed to overwhelm or circumvent traditional defenses.</description>
-</item>
-<item>
-<title>A launch pad, not a finish line: what next after Pakistan’s first human spaceflight?</title>
-<link>https://spacenews.com/a-launch-pad-not-a-finish-line-what-next-after-pakistans-first-human-spaceflight/</link>
-<guid isPermaLink="true">https://spacenews.com/a-launch-pad-not-a-finish-line-what-next-after-pakistans-first-human-spaceflight/</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>A Chinese return capsule came down at the Dongfeng landing site in Inner Mongolia at 2:21 am Pakistan time on Nov. 30. Recovery crews helped Wing Commander Muhammad Zeeshan Ali out a few hours before sunrise. Five days earlier, he had become the first official astronaut of Pakistan and the first foreigner to board China’s Tiangong space station. Before the launch, Wing Commander Ali said the mission “is not a finish line; it is a launch pad.” Now it is up to Pakistan’s policymakers to decide whether it becomes one.</description>
-</item>
-<item>
-<title>Sophia Space taps former NASA administrator as board chairman</title>
-<link>https://spacenews.com/sophia-space-taps-former-nasa-administrator-as-board-chairman/</link>
-<guid isPermaLink="true">https://spacenews.com/sophia-space-taps-former-nasa-administrator-as-board-chairman/</guid>
-<pubDate>Tue, 08 Dec 2026 05:01:00 +0000</pubDate>
-<description>ORLANDO — Former NASA Administrator Daniel Goldin will chair the board of Sophia Space, the on-orbit computing infrastructure firm announced Dec. 8.</description>
-</item>
-<item>
-<title>Analysts expect SpaceX and Tesla merger talks to resurface, eventually</title>
-<link>https://spacenews.com/analysts-expect-spacex-and-tesla-merger-talks-to-resurface-eventually/</link>
-<guid isPermaLink="true">https://spacenews.com/analysts-expect-spacex-and-tesla-merger-talks-to-resurface-eventually/</guid>
-<pubDate>Mon, 07 Dec 2026 23:18:23 +0000</pubDate>
-<description>ATLANTA – SpaceX and Tesla have discontinued discussions and dissolved a board-level special committee that was evaluating a merger between the two Elon Musk-led corporate giants, SpaceX announced in a Dec. 7 press release .</description>
 </item>
 </channel>
 </rss>
