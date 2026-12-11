@@ -4,10 +4,59 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Fri, 11 Dec 2026 05:16:08 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:51:32 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Astroscale expands in France, exits Israel as debris removal market evolves</title>
+<link>https://spacenews.com/astroscale-expands-in-france-exits-israel-as-debris-removal-market-evolves/</link>
+<guid isPermaLink="true">https://spacenews.com/astroscale-expands-in-france-exits-israel-as-debris-removal-market-evolves/</guid>
+<pubDate>Fri, 11 Dec 2026 21:09:22 +0000</pubDate>
+<description>ATLANTA – Astroscale is opening a new cleanroom in France, sold its Israeli entity and has its eyes on Germany amid changes in government funding for debris removal and satellite servicing missions.</description>
+</item>
+<item>
+<title>Space policy workshop flags concerns with NASA oversight</title>
+<link>https://spacenews.com/space-policy-workshop-flags-concerns-with-nasa-oversight/</link>
+<guid isPermaLink="true">https://spacenews.com/space-policy-workshop-flags-concerns-with-nasa-oversight/</guid>
+<pubDate>Fri, 11 Dec 2026 19:12:50 +0000</pubDate>
+<description>BOULDER, Colorado — NASA needs to do more to determine how well America’s space investments translate into scientific discoveries, space policy experts said during a recent workshop here.</description>
+</item>
+<item>
+<title>Vantor projects 2027 ‘tipping point’ for non-Earth imaging demand</title>
+<link>https://spacenews.com/vantor-projects-2027-tipping-point-for-non-earth-imaging-demand/</link>
+<guid isPermaLink="true">https://spacenews.com/vantor-projects-2027-tipping-point-for-non-earth-imaging-demand/</guid>
+<pubDate>Fri, 11 Dec 2026 18:48:41 +0000</pubDate>
+<description>ORLANDO — Commercial imagery companies have spent decades capturing what’s happening on Earth, whether it is foreign military installations, shipyards or conflict areas. Now, they are finding a new revenue stream by turning their cameras toward space.</description>
+</item>
+<item>
+<title>More than a space program: the citizens’ mandate in pursuit of a European future</title>
+<link>https://spacenews.com/more-than-a-space-program-the-citizens-mandate-in-pursuit-of-a-european-future/</link>
+<guid isPermaLink="true">https://spacenews.com/more-than-a-space-program-the-citizens-mandate-in-pursuit-of-a-european-future/</guid>
+<pubDate>Fri, 11 Dec 2026 18:06:46 +0000</pubDate>
+<description>On Dec. 15 in Rome, Europe’s space ministers will meet for ESA’s Intermediate Ministerial Meeting (IMM). On paper, it is a midterm checkpoint on another space program. In reality it is not a meeting about space. It is a test of European identity. Is Europe still a continent that explores, or an increasingly less wealthy client that rents a seat in other people’s ambitions and future?</description>
+</item>
+<item>
+<title>Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans</title>
+<link>https://spacenews.com/rocket-lab-urges-fcc-to-approve-iridium-deal-details-satellite-upgrade-plans/</link>
+<guid isPermaLink="true">https://spacenews.com/rocket-lab-urges-fcc-to-approve-iridium-deal-details-satellite-upgrade-plans/</guid>
+<pubDate>Fri, 11 Dec 2026 15:00:12 +0000</pubDate>
+<description>In a letter to the FCC, Rocket Lab cites national security benefits of the acquisition and details plans to operate the Iridium network through a business called RL Space</description>
+</item>
+<item>
+<title>Voyager 1 resumes sending data</title>
+<link>https://spacenews.com/voyager-1-resumes-sending-data/</link>
+<guid isPermaLink="true">https://spacenews.com/voyager-1-resumes-sending-data/</guid>
+<pubDate>Fri, 11 Dec 2026 13:08:35 +0000</pubDate>
+<description>NASA has restored communications with the Voyager 1 spacecraft after an issue last month just as the spacecraft was passing a distance milestone.</description>
+</item>
+<item>
+<title>In the new space race, speed matters more than SWaP</title>
+<link>https://spacenews.com/in-the-new-space-race-speed-matters-more-than-swap/</link>
+<guid isPermaLink="true">https://spacenews.com/in-the-new-space-race-speed-matters-more-than-swap/</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+<description>Satellites are beautiful feats of engineering. They bring together different engineering disciplines to build systems that must survive launch and operate in the vacuum of space, with little opportunity for repair. Many accomplish their missions on roughly the power it takes to run a microwave.</description>
+</item>
 <item>
 <title>Lockheed Martin to test new missile-defense kill vehicle on Rocket Lab rocket</title>
 <link>https://spacenews.com/lockheed-martin-to-test-new-missile-defense-kill-vehicle-on-rocket-lab-rocket/</link>
@@ -168,55 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/</guid>
 <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
 <description>The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […]</description>
-</item>
-<item>
-<title>NASA and Italy sign agreement on lunar habitat</title>
-<link>https://spacenews.com/nasa-and-italy-sign-agreement-on-lunar-habitat/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-and-italy-sign-agreement-on-lunar-habitat/</guid>
-<pubDate>Wed, 09 Dec 2026 13:05:21 +0000</pubDate>
-<description>The Italian space agency ASI has agreed to develop a lunar habitation module for NASA’s planned lunar base in exchange for two seats on future Artemis missions.</description>
-</item>
-<item>
-<title>Eight lessons for Amit Kshatriya’s NASA Builds</title>
-<link>https://spacenews.com/eight-lessons-for-amit-kshatriyas-nasa-builds/</link>
-<guid isPermaLink="true">https://spacenews.com/eight-lessons-for-amit-kshatriyas-nasa-builds/</guid>
-<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-<description>Before the Thanksgiving break, NASA Associate Administrator Amit Kshatriya sent the workforce a message framing the “NASA Builds” initiative , outlining what might be called NASA’s “Extreme Ownership” era.</description>
-</item>
-<item>
-<title>Rise Space buys assets of Space Perspective to make new attempt at stratospheric balloon flights</title>
-<link>https://spacenews.com/rise-space-buys-assets-of-space-perspective-to-make-new-attempt-at-stratospheric-balloon-flights/</link>
-<guid isPermaLink="true">https://spacenews.com/rise-space-buys-assets-of-space-perspective-to-make-new-attempt-at-stratospheric-balloon-flights/</guid>
-<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-<description>A new venture is making the latest effort to develop a crewed vehicle capable of taking people to the edge of space, leveraging the assets of a failed company.</description>
-</item>
-<item>
-<title>House and Senate committees agree on NASA authorization bill</title>
-<link>https://spacenews.com/house-and-senate-committees-agree-on-nasa-authorization-bill/</link>
-<guid isPermaLink="true">https://spacenews.com/house-and-senate-committees-agree-on-nasa-authorization-bill/</guid>
-<pubDate>Wed, 09 Dec 2026 12:13:12 +0000</pubDate>
-<description>Leaders of the two committees with oversight of NASA agreed on an authorization bill that would formally approve a lunar base and extend the life of the International Space Station.</description>
-</item>
-<item>
-<title>Congress puts conditions on Golden Dome’s space weapons</title>
-<link>https://spacenews.com/congress-puts-conditions-on-golden-domes-space-weapons/</link>
-<guid isPermaLink="true">https://spacenews.com/congress-puts-conditions-on-golden-domes-space-weapons/</guid>
-<pubDate>Wed, 09 Dec 2026 10:32:13 +0000</pubDate>
-<description>The 2027 NDAA requires a successful flight test before full-scale production of orbital interceptors and reverses the Pentagon’s planned cancellation of a missile-warning satellite program</description>
-</item>
-<item>
-<title>Space Force chief orders study of military logistics in orbit</title>
-<link>https://spacenews.com/space-force-chief-orders-study-of-military-logistics-in-orbit/</link>
-<guid isPermaLink="true">https://spacenews.com/space-force-chief-orders-study-of-military-logistics-in-orbit/</guid>
-<pubDate>Tue, 08 Dec 2026 23:24:56 +0000</pubDate>
-<description>The effort could help define military demand for in-orbit refueling, repair and resupply services</description>
-</item>
-<item>
-<title>Mars Odyssey mission ends</title>
-<link>https://spacenews.com/mars-odyssey-mission-ends/</link>
-<guid isPermaLink="true">https://spacenews.com/mars-odyssey-mission-ends/</guid>
-<pubDate>Tue, 08 Dec 2026 19:30:40 +0000</pubDate>
-<description>NASA has shut down a 25-year-old Mars orbiter after the failure of a reaction wheel caused the spacecraft to use up its remaining propellant.</description>
 </item>
 </channel>
 </rss>
