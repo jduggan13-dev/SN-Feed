@@ -4,10 +4,24 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Fri, 11 Dec 2026 22:51:32 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:06:56 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>What comes next for the Space Development Agency</title>
+<link>https://spacenews.com/what-comes-next-for-the-space-development-agency/</link>
+<guid isPermaLink="true">https://spacenews.com/what-comes-next-for-the-space-development-agency/</guid>
+<pubDate>Sat, 12 Dec 2026 01:10:18 +0000</pubDate>
+<description>In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […]</description>
+</item>
+<item>
+<title>Leonardo to increase stake in Avio as Italian government weighs Iceye offer</title>
+<link>https://spacenews.com/leonardo-to-increase-stake-in-avio-as-italian-government-weighs-iceye-offer/</link>
+<guid isPermaLink="true">https://spacenews.com/leonardo-to-increase-stake-in-avio-as-italian-government-weighs-iceye-offer/</guid>
+<pubDate>Sat, 12 Dec 2026 00:58:03 +0000</pubDate>
+<description>Italian defense company Leonardo is increasing its stake in Avio as the Italian government considers whether to block or force changes to Iceye’s bid to acquire the launch company.</description>
+</item>
 <item>
 <title>Astroscale expands in France, exits Israel as debris removal market evolves</title>
 <link>https://spacenews.com/astroscale-expands-in-france-exits-israel-as-debris-removal-market-evolves/</link>
@@ -203,20 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/evolving-spectrum-warfare-demands-even-closer-military-commercial-ties/</guid>
 <pubDate>Wed, 09 Dec 2026 15:48:50 +0000</pubDate>
 <description>Rapidly evolving electromagnetic spectrum threats are adding urgency to efforts to accelerate U.S. military and industry collaboration, representatives of both sides said Dec. 8 at the Spacepower conference here.</description>
-</item>
-<item>
-<title>Astroscale nears delivery of Space Force refueler as military explores orbital logistics</title>
-<link>https://spacenews.com/astroscale-nears-delivery-of-space-force-refueler-as-military-explores-orbital-logistics/</link>
-<guid isPermaLink="true">https://spacenews.com/astroscale-nears-delivery-of-space-force-refueler-as-military-explores-orbital-logistics/</guid>
-<pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
-<description>The Provisioner spacecraft is entering environmental testing ahead of a refueling mission expected in 2027.</description>
-</item>
-<item>
-<title>AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale</title>
-<link>https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/</link>
-<guid isPermaLink="true">https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/</guid>
-<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
-<description>The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […]</description>
 </item>
 </channel>
 </rss>
