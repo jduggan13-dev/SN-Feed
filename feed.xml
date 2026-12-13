@@ -4,10 +4,31 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sat, 12 Dec 2026 12:06:56 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 05:01:26 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NASA and Northrop to develop SLS kick stage</title>
+<link>https://spacenews.com/nasa-and-northrop-to-develop-sls-kick-stage/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-and-northrop-to-develop-sls-kick-stage/</guid>
+<pubDate>Sat, 12 Dec 2026 21:46:34 +0000</pubDate>
+<description>NASA and Northrop Grumman will develop a kick stage for the Space Launch System to enable future Orion missions to enter a low orbit around the moon.</description>
+</item>
+<item>
+<title>Golden Dome funding request left out of shutdown deal</title>
+<link>https://spacenews.com/golden-dome-funding-request-left-out-of-shutdown-deal/</link>
+<guid isPermaLink="true">https://spacenews.com/golden-dome-funding-request-left-out-of-shutdown-deal/</guid>
+<pubDate>Sat, 12 Dec 2026 15:38:34 +0000</pubDate>
+<description>The stopgap bill keeps the Pentagon funded through March 19 but leaves major Space Force investments dependent on existing appropriations and an unresolved fiscal 2027 budget.</description>
+</item>
+<item>
+<title>Stopgap spending bill frees up Gateway funding for other exploration programs</title>
+<link>https://spacenews.com/stopgap-spending-bill-frees-up-gateway-funding-for-other-exploration-programs/</link>
+<guid isPermaLink="true">https://spacenews.com/stopgap-spending-bill-frees-up-gateway-funding-for-other-exploration-programs/</guid>
+<pubDate>Sat, 12 Dec 2026 14:43:41 +0000</pubDate>
+<description>A stopgap funding bill approved by Congress to keep the federal government operating does not give NASA any new funding but does free up money previously allocated for the Gateway.</description>
+</item>
 <item>
 <title>What comes next for the Space Development Agency</title>
 <link>https://spacenews.com/what-comes-next-for-the-space-development-agency/</link>
@@ -196,27 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/finding-the-gaps-in-space-situational-awareness/</guid>
 <pubDate>Wed, 09 Dec 2026 18:01:26 +0000</pubDate>
 <description>In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […]</description>
-</item>
-<item>
-<title>Astrolight established an optical link between a satellite and a suitcase-sized ground terminal</title>
-<link>https://spacenews.com/astrolight-established-an-optical-link-between-a-satellite-and-a-suitcase-sized-ground-terminal/</link>
-<guid isPermaLink="true">https://spacenews.com/astrolight-established-an-optical-link-between-a-satellite-and-a-suitcase-sized-ground-terminal/</guid>
-<pubDate>Wed, 09 Dec 2026 17:42:20 +0000</pubDate>
-<description>The Lithuanian space company Astrolight has successfully established a link between a satellite in orbit and its portable, suitcase-sized POLARIS laser terminal, demonstrating a potential alternative to conventional optical ground stations. The company is positioning POLARIS as a significantly smaller and more affordable alternative to that infrastructure.</description>
-</item>
-<item>
-<title>Space Command’s ‘Project Pericles’ aims to integrate space weapons into war plans</title>
-<link>https://spacenews.com/space-commands-project-pericles-aims-to-integrate-space-weapons-into-war-plans/</link>
-<guid isPermaLink="true">https://spacenews.com/space-commands-project-pericles-aims-to-integrate-space-weapons-into-war-plans/</guid>
-<pubDate>Wed, 09 Dec 2026 16:56:12 +0000</pubDate>
-<description>ORLANDO — U.S. Space Command has been crafting a plan for how to employ space weapons during a conflict, its leader said Dec. 9, a move that comes months after the United States acknowledged it has space control capabilities in orbit.</description>
-</item>
-<item>
-<title>Evolving spectrum warfare demands even closer military-commercial ties</title>
-<link>https://spacenews.com/evolving-spectrum-warfare-demands-even-closer-military-commercial-ties/</link>
-<guid isPermaLink="true">https://spacenews.com/evolving-spectrum-warfare-demands-even-closer-military-commercial-ties/</guid>
-<pubDate>Wed, 09 Dec 2026 15:48:50 +0000</pubDate>
-<description>Rapidly evolving electromagnetic spectrum threats are adding urgency to efforts to accelerate U.S. military and industry collaboration, representatives of both sides said Dec. 8 at the Spacepower conference here.</description>
 </item>
 </channel>
 </rss>
