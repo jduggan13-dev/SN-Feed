@@ -4,10 +4,87 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 15 Dec 2026 07:18:34 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 03:27:22 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NASA eyes program to give startups access to test facilities</title>
+<link>https://spacenews.com/nasa-eyes-program-to-give-startups-access-to-test-facilities/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-eyes-program-to-give-startups-access-to-test-facilities/</guid>
+<pubDate>Tue, 15 Dec 2026 22:33:01 +0000</pubDate>
+<description>WASHINGTON — NASA is considering a new program to give space startups and small businesses access to the agency’s test facilities as part of its NASA Builds initiative.</description>
+</item>
+<item>
+<title>iSEE raises $12 million for bodyguard satellites</title>
+<link>https://spacenews.com/isee-raises-12-million-for-bodyguard-satellites/</link>
+<guid isPermaLink="true">https://spacenews.com/isee-raises-12-million-for-bodyguard-satellites/</guid>
+<pubDate>Tue, 15 Dec 2026 20:45:50 +0000</pubDate>
+<description>ATLANTA – German-U.S. startup iSEE closed an 11 million euro ($11.8 million) seed round to advance its work on bodyguard and space domain awareness satellites.</description>
+</item>
+<item>
+<title>FCC approves Rocket Lab’s $8 billion acquisition of Iridium</title>
+<link>https://spacenews.com/fcc-approves-rocket-labs-8-billion-acquisition-of-iridium/</link>
+<guid isPermaLink="true">https://spacenews.com/fcc-approves-rocket-labs-8-billion-acquisition-of-iridium/</guid>
+<pubDate>Tue, 15 Dec 2026 19:41:55 +0000</pubDate>
+<description>Rocket Lab said it has received all required regulatory approvals and expects the acquisition to close Dec. 17, subject to customary closing conditions.</description>
+</item>
+<item>
+<title>ESA member states back human spaceflight, exploration plans</title>
+<link>https://spacenews.com/esa-member-states-back-human-spaceflight-exploration-plans/</link>
+<guid isPermaLink="true">https://spacenews.com/esa-member-states-back-human-spaceflight-exploration-plans/</guid>
+<pubDate>Tue, 15 Dec 2026 19:19:20 +0000</pubDate>
+<description>ESA ember states approved plans Dec. 15 to redirect 260 million euros to start work on a human spaceflight program and other initiatives, preparing for key decisions in two years.</description>
+</item>
+<item>
+<title>China matches annual launch record with Long March mission trio</title>
+<link>https://spacenews.com/china-matches-annual-launch-record-with-long-march-mission-trio/</link>
+<guid isPermaLink="true">https://spacenews.com/china-matches-annual-launch-record-with-long-march-mission-trio/</guid>
+<pubDate>Tue, 15 Dec 2026 17:45:23 +0000</pubDate>
+<description>China matches annual launch record with Long March mission trio</description>
+</item>
+<item>
+<title>Terma acquires Space Inventor, eyes European defense market</title>
+<link>https://spacenews.com/terma-acquires-space-inventor-eyes-european-defense-market/</link>
+<guid isPermaLink="true">https://spacenews.com/terma-acquires-space-inventor-eyes-european-defense-market/</guid>
+<pubDate>Tue, 15 Dec 2026 17:41:38 +0000</pubDate>
+<description>ATLANTA – Danish defense and technology company Terma has purchased small satellite builder Space Inventor in a deal exceeding 100 million euros ($107.6 million), aimed at bolstering the company’s stake in the growing European defense market.</description>
+</item>
+<item>
+<title>Air Force opens competition for satcom demonstration from medium Earth orbit</title>
+<link>https://spacenews.com/air-force-opens-competition-for-satcom-demonstration-from-medium-earth-orbit/</link>
+<guid isPermaLink="true">https://spacenews.com/air-force-opens-competition-for-satcom-demonstration-from-medium-earth-orbit/</guid>
+<pubDate>Tue, 15 Dec 2026 14:30:00 +0000</pubDate>
+<description>The goal is to demonstrate MEO-based narrowband communications now provided by the geostationary MUOS network</description>
+</item>
+<item>
+<title>As Whiting nears retirement, Space Command steps up planning for conflict in orbit</title>
+<link>https://spacenews.com/as-whiting-nears-retirement-space-command-steps-up-planning-for-conflict-in-orbit/</link>
+<guid isPermaLink="true">https://spacenews.com/as-whiting-nears-retirement-space-command-steps-up-planning-for-conflict-in-orbit/</guid>
+<pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+<description>Outgoing commander Gen. Stephen Whiting approved a multinational contingency plan and efforts to integrate commercial capabilities into military space planning</description>
+</item>
+<item>
+<title>SpaceX outlines plans for next Starship flight</title>
+<link>https://spacenews.com/spacex-outlines-plans-for-next-starship-flight/</link>
+<guid isPermaLink="true">https://spacenews.com/spacex-outlines-plans-for-next-starship-flight/</guid>
+<pubDate>Tue, 15 Dec 2026 12:19:18 +0000</pubDate>
+<description>SpaceX is gearing up for its next Starship launch, making minor changes to the mission to improve the chances of recovering both stages of the vehicle.</description>
+</item>
+<item>
+<title>Antares raises $465 million for space and terrestrial nuclear reactors</title>
+<link>https://spacenews.com/antares-raises-465-million-for-space-and-terrestrial-nuclear-reactors/</link>
+<guid isPermaLink="true">https://spacenews.com/antares-raises-465-million-for-space-and-terrestrial-nuclear-reactors/</guid>
+<pubDate>Tue, 15 Dec 2026 11:23:28 +0000</pubDate>
+<description>Nuclear power developer Antares has raised $465 million to support its work on nuclear reactors for space and terrestrial applications.</description>
+</item>
+<item>
+<title>Vantor to provide 3D terrain data for NGA, COCOMs</title>
+<link>https://spacenews.com/vantor-to-provide-3d-terrain-data-for-nga-cocoms/</link>
+<guid isPermaLink="true">https://spacenews.com/vantor-to-provide-3d-terrain-data-for-nga-cocoms/</guid>
+<pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
+<description>WASHINGTON — The National Geospatial-Intelligence Agency tapped space intelligence firm Vantor to provide 3D terrain data of areas of interest in the Caribbean, Asia and the Middle East, the company announced Dec. 15.</description>
+</item>
 <item>
 <title>One Stop Systems buys satellite computing firm NOVI Space for $32 million</title>
 <link>https://spacenews.com/one-stop-systems-buys-satellite-computing-firm-novi-space-for-32-million/</link>
@@ -140,83 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/space-policy-workshop-flags-concerns-with-nasa-oversight/</guid>
 <pubDate>Fri, 11 Dec 2026 19:12:50 +0000</pubDate>
 <description>BOULDER, Colorado — NASA needs to do more to determine how well America’s space investments translate into scientific discoveries, space policy experts said during a recent workshop here.</description>
-</item>
-<item>
-<title>Vantor projects 2027 ‘tipping point’ for non-Earth imaging demand</title>
-<link>https://spacenews.com/vantor-projects-2027-tipping-point-for-non-earth-imaging-demand/</link>
-<guid isPermaLink="true">https://spacenews.com/vantor-projects-2027-tipping-point-for-non-earth-imaging-demand/</guid>
-<pubDate>Fri, 11 Dec 2026 18:48:41 +0000</pubDate>
-<description>ORLANDO — Commercial imagery companies have spent decades capturing what’s happening on Earth, whether it is foreign military installations, shipyards or conflict areas. Now, they are finding a new revenue stream by turning their cameras toward space.</description>
-</item>
-<item>
-<title>More than a space program: the citizens’ mandate in pursuit of a European future</title>
-<link>https://spacenews.com/more-than-a-space-program-the-citizens-mandate-in-pursuit-of-a-european-future/</link>
-<guid isPermaLink="true">https://spacenews.com/more-than-a-space-program-the-citizens-mandate-in-pursuit-of-a-european-future/</guid>
-<pubDate>Fri, 11 Dec 2026 18:06:46 +0000</pubDate>
-<description>On Dec. 15 in Rome, Europe’s space ministers will meet for ESA’s Intermediate Ministerial Meeting (IMM). On paper, it is a midterm checkpoint on another space program. In reality it is not a meeting about space. It is a test of European identity. Is Europe still a continent that explores, or an increasingly less wealthy client that rents a seat in other people’s ambitions and future?</description>
-</item>
-<item>
-<title>Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans</title>
-<link>https://spacenews.com/rocket-lab-urges-fcc-to-approve-iridium-deal-details-satellite-upgrade-plans/</link>
-<guid isPermaLink="true">https://spacenews.com/rocket-lab-urges-fcc-to-approve-iridium-deal-details-satellite-upgrade-plans/</guid>
-<pubDate>Fri, 11 Dec 2026 15:00:12 +0000</pubDate>
-<description>In a letter to the FCC, Rocket Lab cites national security benefits of the acquisition and details plans to operate the Iridium network through a business called RL Space</description>
-</item>
-<item>
-<title>Voyager 1 resumes sending data</title>
-<link>https://spacenews.com/voyager-1-resumes-sending-data/</link>
-<guid isPermaLink="true">https://spacenews.com/voyager-1-resumes-sending-data/</guid>
-<pubDate>Fri, 11 Dec 2026 13:08:35 +0000</pubDate>
-<description>NASA has restored communications with the Voyager 1 spacecraft after an issue last month just as the spacecraft was passing a distance milestone.</description>
-</item>
-<item>
-<title>In the new space race, speed matters more than SWaP</title>
-<link>https://spacenews.com/in-the-new-space-race-speed-matters-more-than-swap/</link>
-<guid isPermaLink="true">https://spacenews.com/in-the-new-space-race-speed-matters-more-than-swap/</guid>
-<pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
-<description>Satellites are beautiful feats of engineering. They bring together different engineering disciplines to build systems that must survive launch and operate in the vacuum of space, with little opportunity for repair. Many accomplish their missions on roughly the power it takes to run a microwave.</description>
-</item>
-<item>
-<title>Lockheed Martin to test new missile-defense kill vehicle on Rocket Lab rocket</title>
-<link>https://spacenews.com/lockheed-martin-to-test-new-missile-defense-kill-vehicle-on-rocket-lab-rocket/</link>
-<guid isPermaLink="true">https://spacenews.com/lockheed-martin-to-test-new-missile-defense-kill-vehicle-on-rocket-lab-rocket/</guid>
-<pubDate>Fri, 11 Dec 2026 00:45:17 +0000</pubDate>
-<description>The demonstration is intended to test technologies for intercepting long-range ballistic missiles during the midcourse phase of flight</description>
-</item>
-<item>
-<title>Arianespace finalizing 22-launch deal for IRIS²</title>
-<link>https://spacenews.com/arianespace-finalizing-22-launch-deal-for-iris%c2%b2/</link>
-<guid isPermaLink="true">https://spacenews.com/arianespace-finalizing-22-launch-deal-for-iris%c2%b2/</guid>
-<pubDate>Thu, 10 Dec 2026 23:14:27 +0000</pubDate>
-<description>ATLANTA – The European Commission is finalizing an agreement with Arianespace for 22 launches in support of the IRIS² sovereign connectivity constellation, an agency official said.</description>
-</item>
-<item>
-<title>Space Command nominee assures senators U.S. controls SpaceX-built military network</title>
-<link>https://spacenews.com/space-command-nominee-assures-senators-u-s-controls-spacex-built-military-network/</link>
-<guid isPermaLink="true">https://spacenews.com/space-command-nominee-assures-senators-u-s-controls-spacex-built-military-network/</guid>
-<pubDate>Thu, 10 Dec 2026 22:30:00 +0000</pubDate>
-<description>Lt. Gen. David Miller said the government-owned Space Data Network has 240 communications satellites to date and will continue to expand</description>
-</item>
-<item>
-<title>Guetlein highlights Golden Dome scaling, integration imperatives</title>
-<link>https://spacenews.com/guetlein-highlights-golden-dome-scaling-integration-imperatives/</link>
-<guid isPermaLink="true">https://spacenews.com/guetlein-highlights-golden-dome-scaling-integration-imperatives/</guid>
-<pubDate>Thu, 10 Dec 2026 20:10:51 +0000</pubDate>
-<description>ORLANDO — Two key imperatives will test the Pentagon’s efforts to field an advanced missile defense shield over the next two years, according to Golden Dome Director Gen. Michael Guetlein: integrating military, commercial and allied assets into a single architecture and preparing that architecture to scale beyond the initial capability demonstration in 2028.</description>
-</item>
-<item>
-<title>Amazon buys 28 Relativity Space launches, with options for up to 70</title>
-<link>https://spacenews.com/amazon-buys-28-relativity-space-launches-with-options-for-up-to-70/</link>
-<guid isPermaLink="true">https://spacenews.com/amazon-buys-28-relativity-space-launches-with-options-for-up-to-70/</guid>
-<pubDate>Thu, 10 Dec 2026 18:09:26 +0000</pubDate>
-<description>ATLANTA – Amazon signed its second mega-launch deal in a week, announcing Dec. 10 its purchase of 28 firm launches using Relativity Space’s Terran R beginning in 2028, plus options that could expand the number to 70.</description>
-</item>
-<item>
-<title>MaiaSpace signs European Launcher Challenge contract with ESA</title>
-<link>https://spacenews.com/maiaspace-signs-european-launcher-challenge-contract-with-esa/</link>
-<guid isPermaLink="true">https://spacenews.com/maiaspace-signs-european-launcher-challenge-contract-with-esa/</guid>
-<pubDate>Thu, 10 Dec 2026 17:46:27 +0000</pubDate>
-<description>French launch startup MaiaSpace signed a contract with the European Space Agency for launches as part of the European Launcher Challenge program, more than three months after the other competitors.</description>
 </item>
 </channel>
 </rss>
