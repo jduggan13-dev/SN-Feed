@@ -4,10 +4,66 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 17 Dec 2026 09:35:28 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:16:12 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Vertical raises $15 million to scale AI for deeptech engineering</title>
+<link>https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</link>
+<guid isPermaLink="true">https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</guid>
+<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+<description>ATLANTA – Vertical, a startup creating engineering AI tools for space and other deeptech sectors, has raised $15 million from a team of investors that includes Founders Fund and Creandum.</description>
+</item>
+<item>
+<title>Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem</title>
+<link>https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</link>
+<guid isPermaLink="true">https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</guid>
+<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+<description>PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […]</description>
+</item>
+<item>
+<title>Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission</title>
+<link>https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</link>
+<guid isPermaLink="true">https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</guid>
+<pubDate>Thu, 17 Dec 2026 15:52:56 +0000</pubDate>
+<description>East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […]</description>
+</item>
+<item>
+<title>Former Airbus U.S. satellite business debuts as Republic Space</title>
+<link>https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</link>
+<guid isPermaLink="true">https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</guid>
+<pubDate>Thu, 17 Dec 2026 15:05:13 +0000</pubDate>
+<description>Cerberus completes acquisition, taps defense industry veterans to lead Republic Space</description>
+</item>
+<item>
+<title>Rocket Lab closes Iridium deal months ahead of schedule</title>
+<link>https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</link>
+<guid isPermaLink="true">https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</guid>
+<pubDate>Thu, 17 Dec 2026 14:23:37 +0000</pubDate>
+<description>Iridium will retain its name as Rocket Lab prepares to expand satellite navigation services and develop a new generation of communications satellites</description>
+</item>
+<item>
+<title>The second Sputnik moment: China’s space interceptor test and the case for Golden Dome</title>
+<link>https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</link>
+<guid isPermaLink="true">https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</guid>
+<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+<description>While we have been debating whether Golden Dome will start another arms race, Beijing has moved space-based missile defense from theoretical concept to orbital reality and is well past the laboratory stage. In October 2026, China conducted what may have been the world’s first test of a space-based interceptor, Shiyan-33, against a missile launched from Earth. The Chinese almost certainly began this effort years before Golden Dome was announced. Perhaps we ought to reconsider what the absence of an effective American missile defense could mean for strategic stability.</description>
+</item>
+<item>
+<title>MDA Space revises Canadarm3 contract to focus on lunar surface applications</title>
+<link>https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</link>
+<guid isPermaLink="true">https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</guid>
+<pubDate>Thu, 17 Dec 2026 12:37:31 +0000</pubDate>
+<description>MDA Space has revised its contract with the Canadian Space Agency to develop the Canadarm3 system, adapting technology intended for the Gateway for use on the lunar surface.</description>
+</item>
+<item>
+<title>York Space bets on military robots to boost satellite demand</title>
+<link>https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/</link>
+<guid isPermaLink="true">https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/</guid>
+<pubDate>Thu, 17 Dec 2026 11:30:00 +0000</pubDate>
+<description>The satellite manufacturer is testing technology for unmanned fleets as it works to convince investors it can expand beyond spacecraft</description>
+</item>
 <item>
 <title>House passes NASA authorization act</title>
 <link>https://spacenews.com/house-passes-nasa-authorization-act/</link>
@@ -161,62 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/antares-raises-465-million-for-space-and-terrestrial-nuclear-reactors/</guid>
 <pubDate>Tue, 15 Dec 2026 11:23:28 +0000</pubDate>
 <description>Nuclear power developer Antares has raised $465 million to support its work on nuclear reactors for space and terrestrial applications.</description>
-</item>
-<item>
-<title>Vantor to provide 3D terrain data for NGA, COCOMs</title>
-<link>https://spacenews.com/vantor-to-provide-3d-terrain-data-for-nga-cocoms/</link>
-<guid isPermaLink="true">https://spacenews.com/vantor-to-provide-3d-terrain-data-for-nga-cocoms/</guid>
-<pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
-<description>WASHINGTON — The National Geospatial-Intelligence Agency tapped space intelligence firm Vantor to provide 3D terrain data of areas of interest in the Caribbean, Asia and the Middle East, the company announced Dec. 15.</description>
-</item>
-<item>
-<title>One Stop Systems buys satellite computing firm NOVI Space for $32 million</title>
-<link>https://spacenews.com/one-stop-systems-buys-satellite-computing-firm-novi-space-for-32-million/</link>
-<guid isPermaLink="true">https://spacenews.com/one-stop-systems-buys-satellite-computing-firm-novi-space-for-32-million/</guid>
-<pubDate>Mon, 14 Dec 2026 21:58:23 +0000</pubDate>
-<description>The acquisition gives the defense computing firm OSS a foothold in the military space market</description>
-</item>
-<item>
-<title>Space Force considering inland sites for future launch range</title>
-<link>https://spacenews.com/space-force-considering-inland-sites-for-future-launch-range/</link>
-<guid isPermaLink="true">https://spacenews.com/space-force-considering-inland-sites-for-future-launch-range/</guid>
-<pubDate>Mon, 14 Dec 2026 21:15:09 +0000</pubDate>
-<description>WASHINGTON — Space Force officials are exploring whether an inland launch range could satisfy the service’s requirements for a third domestic spaceport.</description>
-</item>
-<item>
-<title>Electron launches imaging satellite for confidential customer</title>
-<link>https://spacenews.com/electron-launches-imaging-satellite-for-confidential-customer/</link>
-<guid isPermaLink="true">https://spacenews.com/electron-launches-imaging-satellite-for-confidential-customer/</guid>
-<pubDate>Mon, 14 Dec 2026 19:33:34 +0000</pubDate>
-<description>Rocket Lab launched an Electron Dec. 14 carrying a payload for a confidential commercial customer, most likely Earth imaging company BlackSky.</description>
-</item>
-<item>
-<title>CBO defends space interceptor cost model after Pentagon pushback</title>
-<link>https://spacenews.com/cbo-defends-space-interceptor-cost-model-after-pentagon-pushback/</link>
-<guid isPermaLink="true">https://spacenews.com/cbo-defends-space-interceptor-cost-model-after-pentagon-pushback/</guid>
-<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-<description>Space-based interceptor costs could fall with volume, but savings have limits, the agency tells lawmakers</description>
-</item>
-<item>
-<title>Planet expands European footprint with new military contract</title>
-<link>https://spacenews.com/planet-expands-european-footprint-with-new-military-contract/</link>
-<guid isPermaLink="true">https://spacenews.com/planet-expands-european-footprint-with-new-military-contract/</guid>
-<pubDate>Mon, 14 Dec 2026 17:01:28 +0000</pubDate>
-<description>WASHINGTON — Planet Labs’ recent 450 million euro ($483 million) contract from an undisclosed European government customer will expand its operational footprint in Europe, the company said in its third quarter earnings report.</description>
-</item>
-<item>
-<title>German Space Agency jumpstarts four-satellite responsive space mission</title>
-<link>https://spacenews.com/german-space-agency-jumpstarts-four-satellite-responsive-space-mission/</link>
-<guid isPermaLink="true">https://spacenews.com/german-space-agency-jumpstarts-four-satellite-responsive-space-mission/</guid>
-<pubDate>Mon, 14 Dec 2026 16:24:39 +0000</pubDate>
-<description>ATLANTA – The German Space Agency, DLR, is spearheading a national program to launch four domestically built satellites for rendezvous and proximity operations by 2028.</description>
-</item>
-<item>
-<title>Space Force to take a fresh look at missile-warning satellite acquisitions</title>
-<link>https://spacenews.com/space-force-to-take-a-fresh-look-at-missile-warning-satellite-acquisitions/</link>
-<guid isPermaLink="true">https://spacenews.com/space-force-to-take-a-fresh-look-at-missile-warning-satellite-acquisitions/</guid>
-<pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
-<description>Procurement chief says Space Force will reassess LEO and MEO missile-warning satellite programs</description>
 </item>
 </channel>
 </rss>
