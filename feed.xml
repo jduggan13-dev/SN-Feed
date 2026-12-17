@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 17 Dec 2026 02:59:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 09:35:28 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>House passes NASA authorization act</title>
+<link>https://spacenews.com/house-passes-nasa-authorization-act/</link>
+<guid isPermaLink="true">https://spacenews.com/house-passes-nasa-authorization-act/</guid>
+<pubDate>Thu, 17 Dec 2026 04:56:42 +0000</pubDate>
+<description>The House overwhelmingly approved a NASA authorization act that would formally back NASA’s lunar base plans and extend operations of the International Space Station for two years.</description>
+</item>
 <item>
 <title>ESA members to meet to discuss European space governance</title>
 <link>https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/space-force-to-take-a-fresh-look-at-missile-warning-satellite-acquisitions/</guid>
 <pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
 <description>Procurement chief says Space Force will reassess LEO and MEO missile-warning satellite programs</description>
-</item>
-<item>
-<title>Exclusive: Cailabs shortlists 5 US states for optical ground station factory</title>
-<link>https://spacenews.com/exclusive-cailabs-shortlists-5-us-states-for-optical-ground-station-factory/</link>
-<guid isPermaLink="true">https://spacenews.com/exclusive-cailabs-shortlists-5-us-states-for-optical-ground-station-factory/</guid>
-<pubDate>Mon, 14 Dec 2026 13:01:00 +0000</pubDate>
-<description>TAMPA, Fla. — French optical ground station provider Cailabs has shortlisted five U.S. states for its first manufacturing facility in the country, targeting the capacity to produce 20 more stations a year by early 2028 to meet growing demand for laser satcoms.</description>
 </item>
 </channel>
 </rss>
