@@ -4,65 +4,23 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 17 Dec 2026 20:56:37 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:15:21 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ESA emphasizes importance of space access despite omission from IMM agenda</title>
+<link>https://spacenews.com/esa-emphasizes-importance-of-space-access-despite-omission-from-imm-agenda/</link>
+<guid isPermaLink="true">https://spacenews.com/esa-emphasizes-importance-of-space-access-despite-omission-from-imm-agenda/</guid>
+<pubDate>Fri, 18 Dec 2026 00:02:25 +0000</pubDate>
+<description>While launch was not on the agenda of a key ESA meeting, officials said improving space access remains a priority for the agency as it prepares for new initiatives.</description>
+</item>
 <item>
 <title>Sn Media Kit</title>
 <link>https://spacenews.com/sn-media-kit/</link>
 <guid isPermaLink="true">https://spacenews.com/sn-media-kit/</guid>
 <pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
 <description>Sn Media Kit</description>
-</item>
-<item>
-<title>Germany Tasks Airbus Ohb With Building Geo Missile Warning Satellites</title>
-<link>https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/</link>
-<guid isPermaLink="true">https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>Germany Tasks Airbus Ohb With Building Geo Missile Warning Satellites</description>
-</item>
-<item>
-<title>The Space Industry’s Next Giant Leap Starts at Purdue</title>
-<link>https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</link>
-<guid isPermaLink="true">https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Noaa Confident It Can Avoid Weather Satellite Coverage Gap</title>
-<link>https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/</link>
-<guid isPermaLink="true">https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>Noaa Confident It Can Avoid Weather Satellite Coverage Gap</description>
-</item>
-<item>
-<title>Vertical raises $15 million to scale AI for deeptech engineering</title>
-<link>https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</link>
-<guid isPermaLink="true">https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>ATLANTA – Vertical, a startup creating engineering AI tools for space and other deeptech sectors, has raised $15 million from a team of investors that includes Founders Fund and Creandum.</description>
-</item>
-<item>
-<title>Former Airbus U.S. satellite business debuts as Republic Space</title>
-<link>https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</link>
-<guid isPermaLink="true">https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>Cerberus completes acquisition, taps defense industry veterans to lead Republic Space</description>
-</item>
-<item>
-<title>Rocket Lab Closes Iridium Deal Months Ahead Of Schedule</title>
-<link>https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</link>
-<guid isPermaLink="true">https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>Iridium will retain its name as Rocket Lab prepares to expand satellite navigation services and develop a new generation of communications satellites</description>
-</item>
-<item>
-<title>The second Sputnik moment: China’s space interceptor test and the case for Golden Dome</title>
-<link>https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</link>
-<guid isPermaLink="true">https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>While we have been debating whether Golden Dome will start another arms race, Beijing has moved space-based missile defense from theoretical concept to orbital reality and is well past the laboratory stage. In October 2026, China conducted what may have been the world’s first test of a space-based interceptor, Shiyan-33, against a missile launched from Earth. The Chinese almost certainly began this effort years before Golden Dome was announced. Perhaps we ought to reconsider what the absence of an effective American missile defense could mean for strategic stability.</description>
 </item>
 <item>
 <title>Advancing Indias Private Launch Sector</title>
@@ -93,13 +51,6 @@
 <description>Announcing The Finalists For The 2026 Spacenews Icon Awards</description>
 </item>
 <item>
-<title>Using Space To Fix The Weather Forecast With Rei Goffer</title>
-<link>https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</link>
-<guid isPermaLink="true">https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews .</description>
-</item>
-<item>
 <title>What Comes Next For The Space Development Agency</title>
 <link>https://spacenews.com/what-comes-next-for-the-space-development-agency/</link>
 <guid isPermaLink="true">https://spacenews.com/what-comes-next-for-the-space-development-agency/</guid>
@@ -114,88 +65,11 @@
 <description>In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .</description>
 </item>
 <item>
-<title>House Passes Nasa Authorization Act</title>
-<link>https://spacenews.com/house-passes-nasa-authorization-act/</link>
-<guid isPermaLink="true">https://spacenews.com/house-passes-nasa-authorization-act/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>The House overwhelmingly approved a NASA authorization act that would formally back NASA’s lunar base plans and extend operations of the International Space Station for two years.</description>
-</item>
-<item>
-<title>K2 Space picks General Atomics laser terminals for U.S. Space Force experiment</title>
-<link>https://spacenews.com/k2-space-picks-general-atomics-laser-terminals-for-u-s-space-force-experiment/</link>
-<guid isPermaLink="true">https://spacenews.com/k2-space-picks-general-atomics-laser-terminals-for-u-s-space-force-experiment/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>The Space Force is seeking a common communications standard to link satellites built by different manufacturers and operating in different orbits.</description>
-</item>
-<item>
 <title>Spacex Outlines Plans For Next Starship Flight</title>
 <link>https://spacenews.com/spacex-outlines-plans-for-next-starship-flight/</link>
 <guid isPermaLink="true">https://spacenews.com/spacex-outlines-plans-for-next-starship-flight/</guid>
 <pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
 <description>SpaceX is gearing up for its next Starship launch, making minor changes to the mission to improve the chances of recovering both stages of the vehicle.</description>
-</item>
-<item>
-<title>Public Interest Groups Call On Incoming Congress To Overturn Spacex Orbital Data Center Approval</title>
-<link>https://spacenews.com/public-interest-groups-call-on-incoming-congress-to-overturn-spacex-orbital-data-center-approval/</link>
-<guid isPermaLink="true">https://spacenews.com/public-interest-groups-call-on-incoming-congress-to-overturn-spacex-orbital-data-center-approval/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>Public interest groups have called on the incoming U.S. Congress to overturn SpaceX’s approval to deploy one million orbital data centers, which the FCC granted weeks after Democrats won control of both chambers.</description>
-</item>
-<item>
-<title>York Space Bets On Military Robots To Boost Satellite Demand</title>
-<link>https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/</link>
-<guid isPermaLink="true">https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>The satellite manufacturer is testing technology for unmanned fleets as it works to convince investors it can expand beyond spacecraft</description>
-</item>
-<item>
-<title>Reusable rockets highlighted at China’s Zhuhai Airshow, Beijing writes rules for reflight</title>
-<link>https://spacenews.com/reusable-rockets-highlighted-at-chinas-zhuhai-airshow-beijing-writes-rules-for-reflight/</link>
-<guid isPermaLink="true">https://spacenews.com/reusable-rockets-highlighted-at-chinas-zhuhai-airshow-beijing-writes-rules-for-reflight/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>HELSINKI — Reusable rockets were prominently displayed at China’s biggest aerospace exhibition, while China’s space agency released a framework for standardizing booster recovery and reuse.</description>
-</item>
-<item>
-<title>China matches annual launch record with Long March mission trio</title>
-<link>https://spacenews.com/china-matches-annual-launch-record-with-long-march-mission-trio/</link>
-<guid isPermaLink="true">https://spacenews.com/china-matches-annual-launch-record-with-long-march-mission-trio/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>China matches annual launch record with Long March mission trio</description>
-</item>
-<item>
-<title>Mda Space Revises Canadarm3 Contract To Focus On Lunar Surface Applications</title>
-<link>https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</link>
-<guid isPermaLink="true">https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>MDA Space has revised its contract with the Canadian Space Agency to develop the Canadarm3 system, adapting technology intended for the Gateway for use on the lunar surface.</description>
-</item>
-<item>
-<title>Spanish company pledges 50 million euros for prototype LEO broadband satellites</title>
-<link>https://spacenews.com/spanish-company-pledges-50-million-euros-for-prototype-leo-broadband-satellites/</link>
-<guid isPermaLink="true">https://spacenews.com/spanish-company-pledges-50-million-euros-for-prototype-leo-broadband-satellites/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>ATLANTA – Arquimea, a Spanish science and technology company, is funding the development of two prototype satellites for a broadband constellation that could ultimately number 288.</description>
-</item>
-<item>
-<title>ESA members to meet to discuss European space governance</title>
-<link>https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/</link>
-<guid isPermaLink="true">https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>Three of Europe’s largest space powers are calling for a meeting to address European space governance, including relations between the European Space Agency and the European Commission.</description>
-</item>
-<item>
-<title>Nasa Eyes Program To Give Startups Access To Test Facilities</title>
-<link>https://spacenews.com/nasa-eyes-program-to-give-startups-access-to-test-facilities/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-eyes-program-to-give-startups-access-to-test-facilities/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>WASHINGTON — NASA is considering a new program to give space startups and small businesses access to the agency’s test facilities as part of its NASA Builds initiative.</description>
-</item>
-<item>
-<title>ESA member states back human spaceflight, exploration plans</title>
-<link>https://spacenews.com/esa-member-states-back-human-spaceflight-exploration-plans/</link>
-<guid isPermaLink="true">https://spacenews.com/esa-member-states-back-human-spaceflight-exploration-plans/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
-<description>ESA ember states approved plans Dec. 15 to redirect 260 million euros to start work on a human spaceflight program and other initiatives, preparing for key decisions in two years.</description>
 </item>
 <item>
 <title>The Spread Of Space Militarization How Emerging Countries Are Building And Sustaining Space Capabilities</title>
@@ -212,11 +86,137 @@
 <description>More than a space program: the citizens’ mandate in pursuit of a European future</description>
 </item>
 <item>
-<title>Spirit Electronics Aligns With Forwardedge Asic To Strengthen Its Domestic Semiconductor Ecosystem</title>
+<title>Germany tasks Airbus, OHB with building GEO missile-warning satellites</title>
+<link>https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/</link>
+<guid isPermaLink="true">https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/</guid>
+<pubDate>Thu, 17 Dec 2026 20:05:27 +0000</pubDate>
+<description>ATLANTA – Germany’s Armed Forces signed a contract with Airbus Defence and Space to build a pair of heat-sensing early warning satellites that will usher the country into a small circle of nations capable of detecting missiles from orbit.</description>
+</item>
+<item>
+<title>NOAA ‘confident’ it can avoid weather satellite coverage gap</title>
+<link>https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/</link>
+<guid isPermaLink="true">https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/</guid>
+<pubDate>Thu, 17 Dec 2026 19:55:38 +0000</pubDate>
+<description>WASHINGTON — A top National Oceanic and Atmospheric Administration official sought to allay concerns about a potential gap in the agency’s weather satellite coverage during a Dec. 16 congressional hearing.</description>
+</item>
+<item>
+<title>Using space to fix the weather forecast with Rei Goffer</title>
+<link>https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</link>
+<guid isPermaLink="true">https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</guid>
+<pubDate>Thu, 17 Dec 2026 18:31:12 +0000</pubDate>
+<description>In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews .</description>
+</item>
+<item>
+<title>Vertical raises $15 million to scale AI for deeptech engineering</title>
+<link>https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</link>
+<guid isPermaLink="true">https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</guid>
+<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+<description>ATLANTA – Vertical, a startup creating engineering AI tools for space and other deeptech sectors, has raised $15 million from a team of investors that includes Founders Fund and Creandum.</description>
+</item>
+<item>
+<title>Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem</title>
 <link>https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</link>
 <guid isPermaLink="true">https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</guid>
-<pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
 <description>PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem appeared first on SpaceNews .</description>
+</item>
+<item>
+<title>Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission</title>
+<link>https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</link>
+<guid isPermaLink="true">https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</guid>
+<pubDate>Thu, 17 Dec 2026 15:52:56 +0000</pubDate>
+<description>East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […]</description>
+</item>
+<item>
+<title>Former Airbus U.S. satellite business debuts as Republic Space</title>
+<link>https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</link>
+<guid isPermaLink="true">https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</guid>
+<pubDate>Thu, 17 Dec 2026 15:05:13 +0000</pubDate>
+<description>Cerberus completes acquisition, taps defense industry veterans to lead Republic Space</description>
+</item>
+<item>
+<title>Rocket Lab closes Iridium deal months ahead of schedule</title>
+<link>https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</link>
+<guid isPermaLink="true">https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</guid>
+<pubDate>Thu, 17 Dec 2026 14:23:37 +0000</pubDate>
+<description>Iridium will retain its name as Rocket Lab prepares to expand satellite navigation services and develop a new generation of communications satellites</description>
+</item>
+<item>
+<title>The second Sputnik moment: China’s space interceptor test and the case for Golden Dome</title>
+<link>https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</link>
+<guid isPermaLink="true">https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</guid>
+<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+<description>While we have been debating whether Golden Dome will start another arms race, Beijing has moved space-based missile defense from theoretical concept to orbital reality and is well past the laboratory stage. In October 2026, China conducted what may have been the world’s first test of a space-based interceptor, Shiyan-33, against a missile launched from Earth. The Chinese almost certainly began this effort years before Golden Dome was announced. Perhaps we ought to reconsider what the absence of an effective American missile defense could mean for strategic stability.</description>
+</item>
+<item>
+<title>MDA Space revises Canadarm3 contract to focus on lunar surface applications</title>
+<link>https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</link>
+<guid isPermaLink="true">https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</guid>
+<pubDate>Thu, 17 Dec 2026 12:37:31 +0000</pubDate>
+<description>MDA Space has revised its contract with the Canadian Space Agency to develop the Canadarm3 system, adapting technology intended for the Gateway for use on the lunar surface.</description>
+</item>
+<item>
+<title>York Space bets on military robots to boost satellite demand</title>
+<link>https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/</link>
+<guid isPermaLink="true">https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/</guid>
+<pubDate>Thu, 17 Dec 2026 11:30:00 +0000</pubDate>
+<description>The satellite manufacturer is testing technology for unmanned fleets as it works to convince investors it can expand beyond spacecraft</description>
+</item>
+<item>
+<title>House passes NASA authorization act</title>
+<link>https://spacenews.com/house-passes-nasa-authorization-act/</link>
+<guid isPermaLink="true">https://spacenews.com/house-passes-nasa-authorization-act/</guid>
+<pubDate>Thu, 17 Dec 2026 04:56:42 +0000</pubDate>
+<description>The House overwhelmingly approved a NASA authorization act that would formally back NASA’s lunar base plans and extend operations of the International Space Station for two years.</description>
+</item>
+<item>
+<title>ESA members to meet to discuss European space governance</title>
+<link>https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/</link>
+<guid isPermaLink="true">https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/</guid>
+<pubDate>Thu, 17 Dec 2026 00:18:17 +0000</pubDate>
+<description>Three of Europe’s largest space powers are calling for a meeting to address European space governance, including relations between the European Space Agency and the European Commission.</description>
+</item>
+<item>
+<title>K2 Space picks General Atomics laser terminals for U.S. Space Force experiment</title>
+<link>https://spacenews.com/k2-space-picks-general-atomics-laser-terminals-for-u-s-space-force-experiment/</link>
+<guid isPermaLink="true">https://spacenews.com/k2-space-picks-general-atomics-laser-terminals-for-u-s-space-force-experiment/</guid>
+<pubDate>Wed, 16 Dec 2026 23:34:38 +0000</pubDate>
+<description>The Space Force is seeking a common communications standard to link satellites built by different manufacturers and operating in different orbits.</description>
+</item>
+<item>
+<title>Spanish company pledges 50 million euros for prototype LEO broadband satellites</title>
+<link>https://spacenews.com/spanish-company-pledges-50-million-euros-for-prototype-leo-broadband-satellites/</link>
+<guid isPermaLink="true">https://spacenews.com/spanish-company-pledges-50-million-euros-for-prototype-leo-broadband-satellites/</guid>
+<pubDate>Wed, 16 Dec 2026 21:12:30 +0000</pubDate>
+<description>ATLANTA – Arquimea, a Spanish science and technology company, is funding the development of two prototype satellites for a broadband constellation that could ultimately number 288.</description>
+</item>
+<item>
+<title>Joint Commercial Operations cell eyes ‘space guild’ to ease orbital analyst shortage</title>
+<link>https://spacenews.com/joint-commercial-operations-eyes-space-guild-to-ease-orbital-analyst-shortage/</link>
+<guid isPermaLink="true">https://spacenews.com/joint-commercial-operations-eyes-space-guild-to-ease-orbital-analyst-shortage/</guid>
+<pubDate>Wed, 16 Dec 2026 19:21:12 +0000</pubDate>
+<description>WASHINGTON — The Space Force is considering the establishment of a “space guild” to develop a cadre of orbital analysts to help address manpower challenges at the Joint Commercial Operations cell.</description>
+</item>
+<item>
+<title>MVPCU: The Game-Changing Centralized Power Conditioning Unit</title>
+<link>https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/</link>
+<guid isPermaLink="true">https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/</guid>
+<pubDate>Wed, 16 Dec 2026 19:02:39 +0000</pubDate>
+<description>Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […]</description>
+</item>
+<item>
+<title>Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities</title>
+<link>https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/</link>
+<guid isPermaLink="true">https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+<description>PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational […]</description>
+</item>
+<item>
+<title>The Space Industry’s Next Giant Leap Starts at Purdue</title>
+<link>https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</link>
+<guid isPermaLink="true">https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+<description>For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .</description>
 </item>
 </channel>
 </rss>
