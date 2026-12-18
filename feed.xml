@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Fri, 18 Dec 2026 18:37:57 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 22:37:44 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Japan adds counterspace capabilities to national defense strategy</title>
+<link>https://spacenews.com/japan-adds-counterspace-capabilities-to-national-defense-strategy/</link>
+<guid isPermaLink="true">https://spacenews.com/japan-adds-counterspace-capabilities-to-national-defense-strategy/</guid>
+<pubDate>Fri, 18 Dec 2026 19:01:56 +0000</pubDate>
+<description>ATLANTA – The Japanese government released a new national defense strategy Dec. 18 that calls for the ability to disrupt enemy use of space while protecting the country’s own satellites.</description>
+</item>
 <item>
 <title>Starlink, Starshield and the Space Data Network, explained</title>
 <link>https://spacenews.com/starlink-starshield-and-the-space-data-network-explained/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/house-passes-nasa-authorization-act/</guid>
 <pubDate>Thu, 17 Dec 2026 04:56:42 +0000</pubDate>
 <description>The House overwhelmingly approved a NASA authorization act that would formally back NASA’s lunar base plans and extend operations of the International Space Station for two years.</description>
-</item>
-<item>
-<title>ESA members to meet to discuss European space governance</title>
-<link>https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/</link>
-<guid isPermaLink="true">https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/</guid>
-<pubDate>Thu, 17 Dec 2026 00:18:17 +0000</pubDate>
-<description>Three of Europe’s largest space powers are calling for a meeting to address European space governance, including relations between the European Space Agency and the European Commission.</description>
 </item>
 </channel>
 </rss>
