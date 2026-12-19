@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sat, 19 Dec 2026 13:50:24 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:05:06 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>LeoLabs detects two potential debris events in LEO</title>
+<link>https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</link>
+<guid isPermaLink="true">https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</guid>
+<pubDate>Sat, 19 Dec 2026 14:14:37 +0000</pubDate>
+<description>Commercial space situational awareness sensors detected two possible debris events in low Earth orbit this month, one involving a Chinese spacecraft.</description>
+</item>
 <item>
 <title>Amazon Leo finishes 2026 launch schedule with Falcon 9 mission</title>
 <link>https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</guid>
 <pubDate>Thu, 17 Dec 2026 14:23:37 +0000</pubDate>
 <description>Iridium will retain its name as Rocket Lab prepares to expand satellite navigation services and develop a new generation of communications satellites</description>
-</item>
-<item>
-<title>The second Sputnik moment: China’s space interceptor test and the case for Golden Dome</title>
-<link>https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</link>
-<guid isPermaLink="true">https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</guid>
-<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-<description>While we have been debating whether Golden Dome will start another arms race, Beijing has moved space-based missile defense from theoretical concept to orbital reality and is well past the laboratory stage. In October 2026, China conducted what may have been the world’s first test of a space-based interceptor, Shiyan-33, against a missile launched from Earth. The Chinese almost certainly began this effort years before Golden Dome was announced. Perhaps we ought to reconsider what the absence of an effective American missile defense could mean for strategic stability.</description>
 </item>
 </channel>
 </rss>
