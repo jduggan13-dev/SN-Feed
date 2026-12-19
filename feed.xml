@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sat, 19 Dec 2026 07:26:56 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:50:24 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Amazon Leo finishes 2026 launch schedule with Falcon 9 mission</title>
+<link>https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</link>
+<guid isPermaLink="true">https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</guid>
+<pubDate>Sat, 19 Dec 2026 12:33:34 +0000</pubDate>
+<description>ATLANTA – Amazon Leo’s final launch of 2026 took place the morning of Dec. 19, expanding the broadband constellation to 456 satellites and capping a year pockmarked by rocket setbacks.</description>
+</item>
 <item>
 <title>Senate passes NASA authorization act</title>
 <link>https://spacenews.com/senate-passes-nasa-authorization-act-3/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/</guid>
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
 <description>While we have been debating whether Golden Dome will start another arms race, Beijing has moved space-based missile defense from theoretical concept to orbital reality and is well past the laboratory stage. In October 2026, China conducted what may have been the world’s first test of a space-based interceptor, Shiyan-33, against a missile launched from Earth. The Chinese almost certainly began this effort years before Golden Dome was announced. Perhaps we ought to reconsider what the absence of an effective American missile defense could mean for strategic stability.</description>
-</item>
-<item>
-<title>MDA Space revises Canadarm3 contract to focus on lunar surface applications</title>
-<link>https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</link>
-<guid isPermaLink="true">https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/</guid>
-<pubDate>Thu, 17 Dec 2026 12:37:31 +0000</pubDate>
-<description>MDA Space has revised its contract with the Canadian Space Agency to develop the Canadarm3 system, adapting technology intended for the Gateway for use on the lunar surface.</description>
 </item>
 </channel>
 </rss>
