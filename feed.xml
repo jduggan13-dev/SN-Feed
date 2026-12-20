@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Sun, 20 Dec 2026 16:48:43 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 20:26:45 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Decisions loom on ISS deorbit plans</title>
+<link>https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</link>
+<guid isPermaLink="true">https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</guid>
+<pubDate>Sun, 20 Dec 2026 17:11:51 +0000</pubDate>
+<description>NASA will soon need to decide whether to proceed with plans to deorbit the ISS in 2030 or take advantage of a two-year extension offered in recently passed legislation.</description>
+</item>
 <item>
 <title>LeoLabs detects two potential debris events in LEO</title>
 <link>https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</guid>
 <pubDate>Thu, 17 Dec 2026 15:05:13 +0000</pubDate>
 <description>Cerberus completes acquisition, taps defense industry veterans to lead Republic Space</description>
-</item>
-<item>
-<title>Rocket Lab closes Iridium deal months ahead of schedule</title>
-<link>https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</link>
-<guid isPermaLink="true">https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/</guid>
-<pubDate>Thu, 17 Dec 2026 14:23:37 +0000</pubDate>
-<description>Iridium will retain its name as Rocket Lab prepares to expand satellite navigation services and develop a new generation of communications satellites</description>
 </item>
 </channel>
 </rss>
