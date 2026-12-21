@@ -4,10 +4,31 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Mon, 21 Dec 2026 06:51:38 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:37:05 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Former NASA official to lead HEO’s U.S. office</title>
+<link>https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</link>
+<guid isPermaLink="true">https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</guid>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+<description>WASHINGTON — Australian orbital intelligence firm HEO Space announced Dec. 21 that Charity Weeden, NASA’s former head of NASA technology, policy and strategy, will oversee its United States business.</description>
+</item>
+<item>
+<title>The $1 billion cost of satellites that can’t talk to each other</title>
+<link>https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</link>
+<guid isPermaLink="true">https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<description>The United States Space Force could spend up to $1 billion to establish communications between several of its satellite constellations, according to a recent report. SpaceX is developing the backbone of the Space Data Network, through which the Pentagon intends to exchange data between military and commercial satellites. However, SpaceX and the suppliers of two Pentagon missile-tracking constellations use different and incompatible optical communications terminals; the Space Force is therefore considering deploying 12 or 13 additional satellites to translate between them. The case illustrates the financial as well as the military significance of interoperability in space.</description>
+</item>
+<item>
+<title>China hits 95 launches with Yellow Sea mission, highly retrograde launch and Guowang sats</title>
+<link>https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/</link>
+<guid isPermaLink="true">https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/</guid>
+<pubDate>Mon, 21 Dec 2026 10:20:06 +0000</pubDate>
+<description>HELSINKI — China moved to 95 launch attempts for 2026 with a trio of missions supported by inland and offshore launch infrastructure in recent days.</description>
+</item>
 <item>
 <title>Decisions loom on ISS deorbit plans</title>
 <link>https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</link>
@@ -196,27 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</guid>
 <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
 <description>ATLANTA – Vertical, a startup creating engineering AI tools for space and other deeptech sectors, has raised $15 million from a team of investors that includes Founders Fund and Creandum.</description>
-</item>
-<item>
-<title>Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem</title>
-<link>https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</link>
-<guid isPermaLink="true">https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</guid>
-<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-<description>PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission</title>
-<link>https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</link>
-<guid isPermaLink="true">https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</guid>
-<pubDate>Thu, 17 Dec 2026 15:52:56 +0000</pubDate>
-<description>East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […]</description>
-</item>
-<item>
-<title>Former Airbus U.S. satellite business debuts as Republic Space</title>
-<link>https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</link>
-<guid isPermaLink="true">https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/</guid>
-<pubDate>Thu, 17 Dec 2026 15:05:13 +0000</pubDate>
-<description>Cerberus completes acquisition, taps defense industry veterans to lead Republic Space</description>
 </item>
 </channel>
 </rss>
