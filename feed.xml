@@ -4,10 +4,31 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Mon, 21 Dec 2026 16:37:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:26:59 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Starship launches on Flight 16, catches booster</title>
+<link>https://spacenews.com/starship-launches-on-flight-16-catches-booster/</link>
+<guid isPermaLink="true">https://spacenews.com/starship-launches-on-flight-16-catches-booster/</guid>
+<pubDate>Mon, 21 Dec 2026 22:04:38 +0000</pubDate>
+<description>SpaceX launched Starship Dec. 21 on a flight that included successfully catching the booster at the launch site, a key step in its efforts to make the vehicle fully reusable.</description>
+</item>
+<item>
+<title>State Department eases ITAR rules on spacecraft parts, on-orbit servicing</title>
+<link>https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</link>
+<guid isPermaLink="true">https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</guid>
+<pubDate>Mon, 21 Dec 2026 20:40:49 +0000</pubDate>
+<description>ATLANTA – The U.S. State Department dropped more than a dozen spacecraft components and services from its International Traffic in Arms Regulations, easing export controls in a long-awaited bid to make U.S. companies more competitive.</description>
+</item>
+<item>
+<title>Senate confirms Miller to lead U.S. Space Command</title>
+<link>https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</link>
+<guid isPermaLink="true">https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</guid>
+<pubDate>Mon, 21 Dec 2026 20:32:15 +0000</pubDate>
+<description>Gen. David Miller will succeed Stephen Whiting and oversee the command’s relocation to Alabama</description>
+</item>
 <item>
 <title>Former NASA official to lead HEO’s U.S. office</title>
 <link>https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</link>
@@ -196,27 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/</guid>
 <pubDate>Thu, 17 Dec 2026 20:05:27 +0000</pubDate>
 <description>ATLANTA – Germany’s Armed Forces signed a contract with Airbus Defence and Space to build a pair of heat-sensing early warning satellites that will usher the country into a small circle of nations capable of detecting missiles from orbit.</description>
-</item>
-<item>
-<title>NOAA ‘confident’ it can avoid weather satellite coverage gap</title>
-<link>https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/</link>
-<guid isPermaLink="true">https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/</guid>
-<pubDate>Thu, 17 Dec 2026 19:55:38 +0000</pubDate>
-<description>WASHINGTON — A top National Oceanic and Atmospheric Administration official sought to allay concerns about a potential gap in the agency’s weather satellite coverage during a Dec. 16 congressional hearing.</description>
-</item>
-<item>
-<title>Using space to fix the weather forecast with Rei Goffer</title>
-<link>https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</link>
-<guid isPermaLink="true">https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</guid>
-<pubDate>Thu, 17 Dec 2026 18:31:12 +0000</pubDate>
-<description>In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Vertical raises $15 million to scale AI for deeptech engineering</title>
-<link>https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</link>
-<guid isPermaLink="true">https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/</guid>
-<pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-<description>ATLANTA – Vertical, a startup creating engineering AI tools for space and other deeptech sectors, has raised $15 million from a team of investors that includes Founders Fund and Creandum.</description>
 </item>
 </channel>
 </rss>
