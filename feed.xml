@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 22 Dec 2026 05:31:19 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:28:28 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NASA plans centralized mission control for Moon Base program</title>
+<link>https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</guid>
+<pubDate>Tue, 22 Dec 2026 13:17:40 +0000</pubDate>
+<description>NASA plans to centralize mission operations for its planned lunar base, consolidating control from various commercial providers.</description>
+</item>
 <item>
 <title>Starship launches on Flight 16, catches booster</title>
 <link>https://spacenews.com/starship-launches-on-flight-16-catches-booster/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/more-than-a-space-program-the-citizens-mandate-in-pursuit-of-a-european-future/</guid>
 <pubDate>Thu, 17 Dec 2026 20:56:37 +0000</pubDate>
 <description>More than a space program: the citizens’ mandate in pursuit of a European future</description>
-</item>
-<item>
-<title>Germany tasks Airbus, OHB with building GEO missile-warning satellites</title>
-<link>https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/</link>
-<guid isPermaLink="true">https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/</guid>
-<pubDate>Thu, 17 Dec 2026 20:05:27 +0000</pubDate>
-<description>ATLANTA – Germany’s Armed Forces signed a contract with Airbus Defence and Space to build a pair of heat-sensing early warning satellites that will usher the country into a small circle of nations capable of detecting missiles from orbit.</description>
 </item>
 </channel>
 </rss>
