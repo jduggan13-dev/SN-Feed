@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 22 Dec 2026 20:12:01 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:00:43 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>SpaceX catches Starship upper stage, demonstrating full vehicle recovery</title>
+<link>https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/</link>
+<guid isPermaLink="true">https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/</guid>
+<pubDate>Tue, 22 Dec 2026 20:16:46 +0000</pubDate>
+<description>SpaceX successfully returned the upper stage of its Starship vehicle on its latest flight Dec. 22, demonstrating the ability to recover both stages of the vehicle for potential reuse.</description>
+</item>
 <item>
 <title>Sn Media Kit</title>
 <link>https://spacenews.com/sn-media-kit/</link>
@@ -16,53 +23,11 @@
 <description>Sn Media Kit</description>
 </item>
 <item>
-<title>Italian Startup Space Industries Maps Growth Plans For New Factory</title>
-<link>https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/</link>
-<guid isPermaLink="true">https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .</description>
-</item>
-<item>
 <title>The Space Industry’s Next Giant Leap Starts at Purdue</title>
 <link>https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</link>
 <guid isPermaLink="true">https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</guid>
 <pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
 <description>For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Nasa Plans Centralized Mission Control For Moon Base Program</title>
-<link>https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>NASA plans to centralize mission operations for its planned lunar base, consolidating control from various commercial providers.</description>
-</item>
-<item>
-<title>Why Are Satellite Companies Missing A Million Ton Agricultural Market</title>
-<link>https://spacenews.com/why-are-satellite-companies-missing-a-million-ton-agricultural-market/</link>
-<guid isPermaLink="true">https://spacenews.com/why-are-satellite-companies-missing-a-million-ton-agricultural-market/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Why Are Satellite Companies Missing A Million Ton Agricultural Market</description>
-</item>
-<item>
-<title>Starship launches on Flight 16, catches booster</title>
-<link>https://spacenews.com/starship-launches-on-flight-16-catches-booster/</link>
-<guid isPermaLink="true">https://spacenews.com/starship-launches-on-flight-16-catches-booster/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>SpaceX launched Starship Dec. 21 on a flight that included successfully catching the booster at the launch site, a key step in its efforts to make the vehicle fully reusable.</description>
-</item>
-<item>
-<title>State Department eases ITAR rules on spacecraft parts, on-orbit servicing</title>
-<link>https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</link>
-<guid isPermaLink="true">https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>ATLANTA – The U.S. State Department dropped more than a dozen spacecraft components and services from its International Traffic in Arms Regulations, easing export controls in a long-awaited bid to make U.S. companies more competitive.</description>
-</item>
-<item>
-<title>Senate confirms Miller to lead U.S. Space Command</title>
-<link>https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</link>
-<guid isPermaLink="true">https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Gen. David Miller will succeed Stephen Whiting and oversee the command’s relocation to Alabama</description>
 </item>
 <item>
 <title>Advancing Indias Private Launch Sector</title>
@@ -93,13 +58,6 @@
 <description>Announcing The Finalists For The 2026 Spacenews Icon Awards</description>
 </item>
 <item>
-<title>Using Space To Fix The Weather Forecast With Rei Goffer</title>
-<link>https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</link>
-<guid isPermaLink="true">https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews .</description>
-</item>
-<item>
 <title>What Comes Next For The Space Development Agency</title>
 <link>https://spacenews.com/what-comes-next-for-the-space-development-agency/</link>
 <guid isPermaLink="true">https://spacenews.com/what-comes-next-for-the-space-development-agency/</guid>
@@ -114,109 +72,151 @@
 <description>In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .</description>
 </item>
 <item>
-<title>Japan Adds Counterspace Capabilities To National Defense Strategy</title>
+<title>Italian startup Space Industries maps growth plans for new factory</title>
+<link>https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/</link>
+<guid isPermaLink="true">https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/</guid>
+<pubDate>Tue, 22 Dec 2026 17:24:28 +0000</pubDate>
+<description>ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .</description>
+</item>
+<item>
+<title>Why are satellite companies missing a million-ton agricultural market?</title>
+<link>https://spacenews.com/why-are-satellite-companies-missing-a-million-ton-agricultural-market/</link>
+<guid isPermaLink="true">https://spacenews.com/why-are-satellite-companies-missing-a-million-ton-agricultural-market/</guid>
+<pubDate>Tue, 22 Dec 2026 16:48:31 +0000</pubDate>
+<description>Commercial methane-monitoring constellations have spent recent years competing for oil, gas and landfill contracts. In contrast, palm oil mill wastewater in Southeast Asia remains a largely unmonitored industrial source of methane.</description>
+</item>
+<item>
+<title>Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat</title>
+<link>https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/</link>
+<guid isPermaLink="true">https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/</guid>
+<pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+<description>Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews .</description>
+</item>
+<item>
+<title>NASA plans centralized mission control for Moon Base program</title>
+<link>https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</guid>
+<pubDate>Tue, 22 Dec 2026 13:17:40 +0000</pubDate>
+<description>NASA plans to centralize mission operations for its planned lunar base, consolidating control from various commercial providers.</description>
+</item>
+<item>
+<title>Starship launches on Flight 16, catches booster</title>
+<link>https://spacenews.com/starship-launches-on-flight-16-catches-booster/</link>
+<guid isPermaLink="true">https://spacenews.com/starship-launches-on-flight-16-catches-booster/</guid>
+<pubDate>Mon, 21 Dec 2026 22:04:38 +0000</pubDate>
+<description>SpaceX launched Starship Dec. 21 on a flight that included successfully catching the booster at the launch site, a key step in its efforts to make the vehicle fully reusable.</description>
+</item>
+<item>
+<title>State Department eases ITAR rules on spacecraft parts, on-orbit servicing</title>
+<link>https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</link>
+<guid isPermaLink="true">https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</guid>
+<pubDate>Mon, 21 Dec 2026 20:40:49 +0000</pubDate>
+<description>ATLANTA – The U.S. State Department dropped more than a dozen spacecraft components and services from its International Traffic in Arms Regulations, easing export controls in a long-awaited bid to make U.S. companies more competitive.</description>
+</item>
+<item>
+<title>Senate confirms Miller to lead U.S. Space Command</title>
+<link>https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</link>
+<guid isPermaLink="true">https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</guid>
+<pubDate>Mon, 21 Dec 2026 20:32:15 +0000</pubDate>
+<description>Gen. David Miller will succeed Stephen Whiting and oversee the command’s relocation to Alabama</description>
+</item>
+<item>
+<title>Former NASA official to lead HEO’s U.S. office</title>
+<link>https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</link>
+<guid isPermaLink="true">https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</guid>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+<description>WASHINGTON — Australian orbital intelligence firm HEO Space announced Dec. 21 that Charity Weeden, NASA’s former head of NASA technology, policy and strategy, will oversee its United States business.</description>
+</item>
+<item>
+<title>The $1 billion cost of satellites that can’t talk to each other</title>
+<link>https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</link>
+<guid isPermaLink="true">https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<description>The United States Space Force could spend up to $1 billion to establish communications between several of its satellite constellations, according to a recent report. SpaceX is developing the backbone of the Space Data Network, through which the Pentagon intends to exchange data between military and commercial satellites. However, SpaceX and the suppliers of two Pentagon missile-tracking constellations use different and incompatible optical communications terminals; the Space Force is therefore considering deploying 12 or 13 additional satellites to translate between them. The case illustrates the financial as well as the military significance of interoperability in space.</description>
+</item>
+<item>
+<title>China hits 95 launches with Yellow Sea mission, highly retrograde launch and Guowang sats</title>
+<link>https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/</link>
+<guid isPermaLink="true">https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/</guid>
+<pubDate>Mon, 21 Dec 2026 10:20:06 +0000</pubDate>
+<description>HELSINKI — China moved to 95 launch attempts for 2026 with a trio of missions supported by inland and offshore launch infrastructure in recent days.</description>
+</item>
+<item>
+<title>Decisions loom on ISS deorbit plans</title>
+<link>https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</link>
+<guid isPermaLink="true">https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</guid>
+<pubDate>Sun, 20 Dec 2026 17:11:51 +0000</pubDate>
+<description>NASA will soon need to decide whether to proceed with plans to deorbit the ISS in 2030 or take advantage of a two-year extension offered in recently passed legislation.</description>
+</item>
+<item>
+<title>LeoLabs detects two potential debris events in LEO</title>
+<link>https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</link>
+<guid isPermaLink="true">https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</guid>
+<pubDate>Sat, 19 Dec 2026 14:14:37 +0000</pubDate>
+<description>Commercial space situational awareness sensors detected two possible debris events in low Earth orbit this month, one involving a Chinese spacecraft.</description>
+</item>
+<item>
+<title>Amazon Leo finishes 2026 launch schedule with Falcon 9 mission</title>
+<link>https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</link>
+<guid isPermaLink="true">https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</guid>
+<pubDate>Sat, 19 Dec 2026 12:33:34 +0000</pubDate>
+<description>ATLANTA – Amazon Leo’s final launch of 2026 took place the morning of Dec. 19, expanding the broadband constellation to 456 satellites and capping a year pockmarked by rocket setbacks.</description>
+</item>
+<item>
+<title>Senate Passes Nasa Authorization Act 3</title>
+<link>https://spacenews.com/senate-passes-nasa-authorization-act-3/</link>
+<guid isPermaLink="true">https://spacenews.com/senate-passes-nasa-authorization-act-3/</guid>
+<pubDate>Sat, 19 Dec 2026 01:40:38 +0000</pubDate>
+<description>The Senate passed a NASA authorization act by unanimous consent Dec. 18, sending to the president the first standalone NASA authorization in nearly a decade.</description>
+</item>
+<item>
+<title>NASA architecture report outlines Moon Base goals</title>
+<link>https://spacenews.com/nasa-architecture-report-outlines-moon-base-goals/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-architecture-report-outlines-moon-base-goals/</guid>
+<pubDate>Fri, 18 Dec 2026 23:29:11 +0000</pubDate>
+<description>The latest update to NASA’s exploration architecture provides more details about its goals for a lunar base even as the agency faces delays implementing the initial elements.</description>
+</item>
+<item>
+<title>Japan adds counterspace capabilities to national defense strategy</title>
 <link>https://spacenews.com/japan-adds-counterspace-capabilities-to-national-defense-strategy/</link>
 <guid isPermaLink="true">https://spacenews.com/japan-adds-counterspace-capabilities-to-national-defense-strategy/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 19:01:56 +0000</pubDate>
 <description>ATLANTA – The Japanese government released a new national defense strategy Dec. 18 that calls for the ability to disrupt enemy use of space while protecting the country’s own satellites.</description>
 </item>
 <item>
 <title>Starlink, Starshield and the Space Data Network, explained</title>
 <link>https://spacenews.com/starlink-starshield-and-the-space-data-network-explained/</link>
 <guid isPermaLink="true">https://spacenews.com/starlink-starshield-and-the-space-data-network-explained/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
 <description>The Space Data Network Backbone, now nearing initial operational use, is intended to support U.S. military operations</description>
 </item>
 <item>
-<title>China hits 95 launches with Yellow Sea mission, highly retrograde launch and Guowang sats</title>
-<link>https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/</link>
-<guid isPermaLink="true">https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>HELSINKI — China moved to 95 launch attempts for 2026 with a trio of missions supported by inland and offshore launch infrastructure in recent days.</description>
+<title>ESA investigating failed separation of BepiColombo sunshield</title>
+<link>https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</link>
+<guid isPermaLink="true">https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</guid>
+<pubDate>Fri, 18 Dec 2026 15:44:47 +0000</pubDate>
+<description>A sunshield on a European spacecraft orbiting Mercury failed to separate as planned, potentially impairing the spacecraft’s science operations.</description>
 </item>
 <item>
-<title>Amazon Leo finishes 2026 launch schedule with Falcon 9 mission</title>
-<link>https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</link>
-<guid isPermaLink="true">https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>ATLANTA – Amazon Leo’s final launch of 2026 took place the morning of Dec. 19, expanding the broadband constellation to 456 satellites and capping a year pockmarked by rocket setbacks.</description>
-</item>
-<item>
-<title>Former NASA official to lead HEO’s U.S. office</title>
-<link>https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</link>
-<guid isPermaLink="true">https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>WASHINGTON — Australian orbital intelligence firm HEO Space announced Dec. 21 that Charity Weeden, NASA’s former head of NASA technology, policy and strategy, will oversee its United States business.</description>
-</item>
-<item>
-<title>LeoLabs detects two potential debris events in LEO</title>
-<link>https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</link>
-<guid isPermaLink="true">https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Commercial space situational awareness sensors detected two possible debris events in low Earth orbit this month, one involving a Chinese spacecraft.</description>
-</item>
-<item>
-<title>Senate Passes Nasa Authorization Act 3</title>
-<link>https://spacenews.com/senate-passes-nasa-authorization-act-3/</link>
-<guid isPermaLink="true">https://spacenews.com/senate-passes-nasa-authorization-act-3/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>The Senate passed a NASA authorization act by unanimous consent Dec. 18, sending to the president the first standalone NASA authorization in nearly a decade.</description>
+<title>Space Force again delays competition for maneuverable GEO satellite services</title>
+<link>https://spacenews.com/space-force-again-delays-competition-for-maneuverable-geo-satellite-services/</link>
+<guid isPermaLink="true">https://spacenews.com/space-force-again-delays-competition-for-maneuverable-geo-satellite-services/</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+<description>The latest contracting forecast extends a series of delays for the program targeting the small GEO satellite market</description>
 </item>
 <item>
 <title>ESA raises additional funding for dual-use Earth observation system</title>
 <link>https://spacenews.com/esa-raises-additional-funding-for-dual-use-earth-observation-system/</link>
 <guid isPermaLink="true">https://spacenews.com/esa-raises-additional-funding-for-dual-use-earth-observation-system/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 12:49:24 +0000</pubDate>
 <description>The European Space Agency has raised an additional 177 million euros ($190 million) for a dual-use Earth observation program.</description>
-</item>
-<item>
-<title>Decisions Loom On Iss Deorbit Plans</title>
-<link>https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</link>
-<guid isPermaLink="true">https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>NASA will soon need to decide whether to proceed with plans to deorbit the ISS in 2030 or take advantage of a two-year extension offered in recently passed legislation.</description>
-</item>
-<item>
-<title>NASA architecture report outlines Moon Base goals</title>
-<link>https://spacenews.com/nasa-architecture-report-outlines-moon-base-goals/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-architecture-report-outlines-moon-base-goals/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>The latest update to NASA’s exploration architecture provides more details about its goals for a lunar base even as the agency faces delays implementing the initial elements.</description>
-</item>
-<item>
-<title>The $1 billion cost of satellites that can’t talk to each other</title>
-<link>https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</link>
-<guid isPermaLink="true">https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>The United States Space Force could spend up to $1 billion to establish communications between several of its satellite constellations, according to a recent report. SpaceX is developing the backbone of the Space Data Network, through which the Pentagon intends to exchange data between military and commercial satellites. However, SpaceX and the suppliers of two Pentagon missile-tracking constellations use different and incompatible optical communications terminals; the Space Force is therefore considering deploying 12 or 13 additional satellites to translate between them. The case illustrates the financial as well as the military significance of interoperability in space.</description>
 </item>
 <item>
 <title>Sovereignty sells. Space diplomacy holds the keys.</title>
 <link>https://spacenews.com/sovereignty-sells-space-diplomacy-holds-the-keys/</link>
 <guid isPermaLink="true">https://spacenews.com/sovereignty-sells-space-diplomacy-holds-the-keys/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
 <description>“Sovereign” now appears on satellite offers ranging from dedicated capacity on another operator’s constellation to fully owned national systems. Our review of 50 satellite companies found that 59% of those assessed position sovereignty explicitly as part of their commercial offering. In November, Japan selected Rakuten AST , a joint venture of Rakuten and AST SpaceMobile, to build a Japanese-flagged direct-to-device constellation. Rakuten holds 51% of the voting shares, and the venture expects up to 148 billion yen (about $940 million) in government support over roughly three years. Much of that funding will go to satellites, launch support and software licenses bought from AST SpaceMobile , a U.S. company.</description>
-</item>
-<item>
-<title>Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat</title>
-<link>https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/</link>
-<guid isPermaLink="true">https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Spirit Electronics Aligns With Forwardedge Asic To Strengthen Its Domestic Semiconductor Ecosystem</title>
-<link>https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</link>
-<guid isPermaLink="true">https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission</title>
-<link>https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</link>
-<guid isPermaLink="true">https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews .</description>
 </item>
 </channel>
 </rss>
