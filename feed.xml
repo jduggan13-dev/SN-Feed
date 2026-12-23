@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Wed, 23 Dec 2026 01:00:43 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:18:51 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NASA schedules spacewalks to replace failed ISS coolant loop pump</title>
+<link>https://spacenews.com/nasa-schedules-spacewalks-to-replace-failed-iss-coolant-loop-pump/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-schedules-spacewalks-to-replace-failed-iss-coolant-loop-pump/</guid>
+<pubDate>Wed, 23 Dec 2026 05:38:03 +0000</pubDate>
+<description>NASA announced plans to conduct as many as three spacewalks outside the International Space Station in the next week to repair the station’s coolant system.</description>
+</item>
 <item>
 <title>SpaceX catches Starship upper stage, demonstrating full vehicle recovery</title>
 <link>https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/esa-raises-additional-funding-for-dual-use-earth-observation-system/</guid>
 <pubDate>Fri, 18 Dec 2026 12:49:24 +0000</pubDate>
 <description>The European Space Agency has raised an additional 177 million euros ($190 million) for a dual-use Earth observation program.</description>
-</item>
-<item>
-<title>Sovereignty sells. Space diplomacy holds the keys.</title>
-<link>https://spacenews.com/sovereignty-sells-space-diplomacy-holds-the-keys/</link>
-<guid isPermaLink="true">https://spacenews.com/sovereignty-sells-space-diplomacy-holds-the-keys/</guid>
-<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-<description>“Sovereign” now appears on satellite offers ranging from dedicated capacity on another operator’s constellation to fully owned national systems. Our review of 50 satellite companies found that 59% of those assessed position sovereignty explicitly as part of their commercial offering. In November, Japan selected Rakuten AST , a joint venture of Rakuten and AST SpaceMobile, to build a Japanese-flagged direct-to-device constellation. Rakuten holds 51% of the voting shares, and the venture expects up to 148 billion yen (about $940 million) in government support over roughly three years. Much of that funding will go to satellites, launch support and software licenses bought from AST SpaceMobile , a U.S. company.</description>
 </item>
 </channel>
 </rss>
