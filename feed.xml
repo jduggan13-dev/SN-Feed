@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Wed, 23 Dec 2026 16:16:40 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:48:53 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Iceye demonstrates space-based ISR for Finland F-35 program</title>
+<link>https://spacenews.com/iceye-demonstrates-space-based-isr-for-finland-f-35-program/</link>
+<guid isPermaLink="true">https://spacenews.com/iceye-demonstrates-space-based-isr-for-finland-f-35-program/</guid>
+<pubDate>Wed, 23 Dec 2026 18:21:27 +0000</pubDate>
+<description>Space intelligence firm Iceye and a Finnish F-35 team demonstrated how the company’s satellites and ground hardware can capture imagery, send it to users on the ground and produce a tactical report on rapid timelines.</description>
+</item>
 <item>
 <title>Rocket Lab launches NASA-funded mission to test cryogenic propellant management</title>
 <link>https://spacenews.com/rocket-lab-launches-nasa-funded-mission-to-test-cryogenic-propellant-management/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</guid>
 <pubDate>Fri, 18 Dec 2026 15:44:47 +0000</pubDate>
 <description>A sunshield on a European spacecraft orbiting Mercury failed to separate as planned, potentially impairing the spacecraft’s science operations.</description>
-</item>
-<item>
-<title>Space Force again delays competition for maneuverable GEO satellite services</title>
-<link>https://spacenews.com/space-force-again-delays-competition-for-maneuverable-geo-satellite-services/</link>
-<guid isPermaLink="true">https://spacenews.com/space-force-again-delays-competition-for-maneuverable-geo-satellite-services/</guid>
-<pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
-<description>The latest contracting forecast extends a series of delays for the program targeting the small GEO satellite market</description>
 </item>
 </channel>
 </rss>
