@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 24 Dec 2026 09:49:51 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:00:12 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Radio astronomy observatory disconnects systems from the internet, citing cybersecurity concerns</title>
+<link>https://spacenews.com/radio-astronomy-observatory-disconnects-systems-from-the-internet-citing-cybersecurity-concerns/</link>
+<guid isPermaLink="true">https://spacenews.com/radio-astronomy-observatory-disconnects-systems-from-the-internet-citing-cybersecurity-concerns/</guid>
+<pubDate>Thu, 24 Dec 2026 16:56:28 +0000</pubDate>
+<description>A major radio astronomy observatory has largely disconnected itself from the internet in a shutdown expected to last as long as 10 weeks, blaming cybersecurity concerns.</description>
+</item>
 <item>
 <title>Iceye demonstrates space-based ISR for Finland F-35 program</title>
 <link>https://spacenews.com/iceye-demonstrates-space-based-isr-for-finland-f-35-program/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/starlink-starshield-and-the-space-data-network-explained/</guid>
 <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
 <description>The Space Data Network Backbone, now nearing initial operational use, is intended to support U.S. military operations</description>
-</item>
-<item>
-<title>ESA investigating failed separation of BepiColombo sunshield</title>
-<link>https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</link>
-<guid isPermaLink="true">https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/</guid>
-<pubDate>Fri, 18 Dec 2026 15:44:47 +0000</pubDate>
-<description>A sunshield on a European spacecraft orbiting Mercury failed to separate as planned, potentially impairing the spacecraft’s science operations.</description>
 </item>
 </channel>
 </rss>
