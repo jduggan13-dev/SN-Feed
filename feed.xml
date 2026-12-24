@@ -4,10 +4,24 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 24 Dec 2026 17:00:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:56:11 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>China plans uncrewed lunar landing and ascent test in 2027</title>
+<link>https://spacenews.com/china-plans-uncrewed-lunar-landing-and-ascent-test-in-2027/</link>
+<guid isPermaLink="true">https://spacenews.com/china-plans-uncrewed-lunar-landing-and-ascent-test-in-2027/</guid>
+<pubDate>Thu, 24 Dec 2026 19:52:42 +0000</pubDate>
+<description>HELSINKI — China plans an uncrewed lunar landing mission in 2027, including a launch from the surface, in a crucial test for the country’s crewed moon ambitions.</description>
+</item>
+<item>
+<title>SpaceX cites ‘extraordinary efforts’ to accelerate Pentagon satellite network</title>
+<link>https://spacenews.com/spacex-cites-extraordinary-efforts-to-accelerate-pentagon-satellite-network/</link>
+<guid isPermaLink="true">https://spacenews.com/spacex-cites-extraordinary-efforts-to-accelerate-pentagon-satellite-network/</guid>
+<pubDate>Thu, 24 Dec 2026 18:23:15 +0000</pubDate>
+<description>Company says it has diverted resources from commercial Starlink launches and expects the military-owned Space Data Network Backbone to reach full capability in Ukraine by March</description>
+</item>
 <item>
 <title>Radio astronomy observatory disconnects systems from the internet, citing cybersecurity concerns</title>
 <link>https://spacenews.com/radio-astronomy-observatory-disconnects-systems-from-the-internet-citing-cybersecurity-concerns/</link>
@@ -203,20 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/nasa-architecture-report-outlines-moon-base-goals/</guid>
 <pubDate>Fri, 18 Dec 2026 23:29:11 +0000</pubDate>
 <description>The latest update to NASA’s exploration architecture provides more details about its goals for a lunar base even as the agency faces delays implementing the initial elements.</description>
-</item>
-<item>
-<title>Japan adds counterspace capabilities to national defense strategy</title>
-<link>https://spacenews.com/japan-adds-counterspace-capabilities-to-national-defense-strategy/</link>
-<guid isPermaLink="true">https://spacenews.com/japan-adds-counterspace-capabilities-to-national-defense-strategy/</guid>
-<pubDate>Fri, 18 Dec 2026 19:01:56 +0000</pubDate>
-<description>ATLANTA – The Japanese government released a new national defense strategy Dec. 18 that calls for the ability to disrupt enemy use of space while protecting the country’s own satellites.</description>
-</item>
-<item>
-<title>Starlink, Starshield and the Space Data Network, explained</title>
-<link>https://spacenews.com/starlink-starshield-and-the-space-data-network-explained/</link>
-<guid isPermaLink="true">https://spacenews.com/starlink-starshield-and-the-space-data-network-explained/</guid>
-<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-<description>The Space Data Network Backbone, now nearing initial operational use, is intended to support U.S. military operations</description>
 </item>
 </channel>
 </rss>
