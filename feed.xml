@@ -4,10 +4,38 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Mon, 28 Dec 2026 04:45:30 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:53:54 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Vega C launches Italian radar-imaging satellites</title>
+<link>https://spacenews.com/vega-c-launches-italian-radar-imaging-satellites/</link>
+<guid isPermaLink="true">https://spacenews.com/vega-c-launches-italian-radar-imaging-satellites/</guid>
+<pubDate>Mon, 28 Dec 2026 13:03:25 +0000</pubDate>
+<description>A Vega C rocket launched six radar-imaging satellites for an Italian constellation while the rocket’s developer continues to weigh a takeover offer.</description>
+</item>
+<item>
+<title>Joining forces in orbit: what states gain and give up in military space partnerships</title>
+<link>https://spacenews.com/joining-forces-in-orbit-what-states-gain-and-give-up-in-military-space-partnerships/</link>
+<guid isPermaLink="true">https://spacenews.com/joining-forces-in-orbit-what-states-gain-and-give-up-in-military-space-partnerships/</guid>
+<pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
+<description>United States Air Force Secretary Troy Meink disclosed in September that the U.S. had weapons in orbit. On Dec. 5, he went further and acknowledged that it had started testing weapons in space. Four days later, U.S. Space Command chief Gen. Stephen Whiting revealed Project Pericles . The plan outlines how Space Command would use these weapons in a conflict. Within three months, Washington went from acknowledging its space weapons to confirming that it was testing such weapons and revealing a plan for their use. This progression points to a shift from the militarization of space to its weaponization. The U.S. showed in the 1991 Gulf War how satellites could support operations on Earth, and other armed forces have since relied on them for the same purpose. Now the major space powers appear ready to test weapons in orbit and bring them into service.</description>
+</item>
+<item>
+<title>Mitsubishi Electric invests in Starlab Space</title>
+<link>https://spacenews.com/mitsubishi-electric-invests-in-starlab-space/</link>
+<guid isPermaLink="true">https://spacenews.com/mitsubishi-electric-invests-in-starlab-space/</guid>
+<pubDate>Mon, 28 Dec 2026 11:41:36 +0000</pubDate>
+<description>Mitsubishi Electric Corp. made a strategic investment of undisclosed size in Starlab Space, the joint venture seeking to develop a commercial space station.</description>
+</item>
+<item>
+<title>China closes out 2026 with record 99 orbital launch attempts</title>
+<link>https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts/</link>
+<guid isPermaLink="true">https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts/</guid>
+<pubDate>Mon, 28 Dec 2026 10:51:39 +0000</pubDate>
+<description>HELSINKI — China concluded its orbital launch activity for 2026 with a series of Long March and solid rocket missions, reaching a new national record of 99 launches.</description>
+</item>
 <item>
 <title>Rocket Lab wraps up 2026 with Electron launch for confidential customer</title>
 <link>https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/</link>
@@ -189,34 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/</guid>
 <pubDate>Mon, 21 Dec 2026 10:20:06 +0000</pubDate>
 <description>HELSINKI — China moved to 95 launch attempts for 2026 with a trio of missions supported by inland and offshore launch infrastructure in recent days.</description>
-</item>
-<item>
-<title>Decisions loom on ISS deorbit plans</title>
-<link>https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</link>
-<guid isPermaLink="true">https://spacenews.com/decisions-loom-on-iss-deorbit-plans/</guid>
-<pubDate>Sun, 20 Dec 2026 17:11:51 +0000</pubDate>
-<description>NASA will soon need to decide whether to proceed with plans to deorbit the ISS in 2030 or take advantage of a two-year extension offered in recently passed legislation.</description>
-</item>
-<item>
-<title>LeoLabs detects two potential debris events in LEO</title>
-<link>https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</link>
-<guid isPermaLink="true">https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/</guid>
-<pubDate>Sat, 19 Dec 2026 14:14:37 +0000</pubDate>
-<description>Commercial space situational awareness sensors detected two possible debris events in low Earth orbit this month, one involving a Chinese spacecraft.</description>
-</item>
-<item>
-<title>Amazon Leo finishes 2026 launch schedule with Falcon 9 mission</title>
-<link>https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</link>
-<guid isPermaLink="true">https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/</guid>
-<pubDate>Sat, 19 Dec 2026 12:33:34 +0000</pubDate>
-<description>ATLANTA – Amazon Leo’s final launch of 2026 took place the morning of Dec. 19, expanding the broadband constellation to 456 satellites and capping a year pockmarked by rocket setbacks.</description>
-</item>
-<item>
-<title>Senate Passes Nasa Authorization Act 3</title>
-<link>https://spacenews.com/senate-passes-nasa-authorization-act-3/</link>
-<guid isPermaLink="true">https://spacenews.com/senate-passes-nasa-authorization-act-3/</guid>
-<pubDate>Sat, 19 Dec 2026 01:40:38 +0000</pubDate>
-<description>The Senate passed a NASA authorization act by unanimous consent Dec. 18, sending to the president the first standalone NASA authorization in nearly a decade.</description>
 </item>
 </channel>
 </rss>
