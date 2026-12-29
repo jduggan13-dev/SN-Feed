@@ -4,10 +4,31 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 29 Dec 2026 05:53:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 14:31:19 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>NASA rolls out Artemis 3 SLS for fueling tests as schedule pressures grow</title>
+<link>https://spacenews.com/nasa-rolls-out-artemis-3-sls-for-fueling-tests-as-schedule-pressures-grow/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-rolls-out-artemis-3-sls-for-fueling-tests-as-schedule-pressures-grow/</guid>
+<pubDate>Tue, 29 Dec 2026 13:29:29 +0000</pubDate>
+<description>A slow crawl to the pad marked the start of NASA’s two-year sprint to return astronauts to the surface of the moon.</description>
+</item>
+<item>
+<title>Things to come: space exploration and Mars in 2027</title>
+<link>https://spacenews.com/things-to-come-space-exploration-and-mars-in-2027/</link>
+<guid isPermaLink="true">https://spacenews.com/things-to-come-space-exploration-and-mars-in-2027/</guid>
+<pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+<description>A year ago, we declared in SpaceNews Magazine that NASA was at an inflection point with leadership, funding, vision and priorities called into question. Fortunately, Administrator Jared Isaacman and a willing, bipartisan Congress have made positive steps in human spaceflight and staved off the worst outcomes in space science.</description>
+</item>
+<item>
+<title>NeuralSat orders first satellite from EnduroSat</title>
+<link>https://spacenews.com/neuralsat-orders-first-satellite-from-endurosat/</link>
+<guid isPermaLink="true">https://spacenews.com/neuralsat-orders-first-satellite-from-endurosat/</guid>
+<pubDate>Tue, 29 Dec 2026 12:02:32 +0000</pubDate>
+<description>NeuralSat, a European space computing startup, has selected EnduroSat to build its first spacecraft for launch in 2027.</description>
+</item>
 <item>
 <title>Saudi Arabia wants its own eyes in space to detect missile attacks</title>
 <link>https://spacenews.com/saudi-arabia-wants-its-own-eyes-in-space-to-detect-missile-attacks/</link>
@@ -196,27 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</guid>
 <pubDate>Mon, 21 Dec 2026 20:40:49 +0000</pubDate>
 <description>ATLANTA – The U.S. State Department dropped more than a dozen spacecraft components and services from its International Traffic in Arms Regulations, easing export controls in a long-awaited bid to make U.S. companies more competitive.</description>
-</item>
-<item>
-<title>Senate confirms Miller to lead U.S. Space Command</title>
-<link>https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</link>
-<guid isPermaLink="true">https://spacenews.com/senate-confirms-miller-to-lead-u-s-space-command/</guid>
-<pubDate>Mon, 21 Dec 2026 20:32:15 +0000</pubDate>
-<description>Gen. David Miller will succeed Stephen Whiting and oversee the command’s relocation to Alabama</description>
-</item>
-<item>
-<title>Former NASA official to lead HEO’s U.S. office</title>
-<link>https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</link>
-<guid isPermaLink="true">https://spacenews.com/former-nasa-official-to-lead-heos-u-s-office/</guid>
-<pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
-<description>WASHINGTON — Australian orbital intelligence firm HEO Space announced Dec. 21 that Charity Weeden, NASA’s former head of NASA technology, policy and strategy, will oversee its United States business.</description>
-</item>
-<item>
-<title>The $1 billion cost of satellites that can’t talk to each other</title>
-<link>https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</link>
-<guid isPermaLink="true">https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/</guid>
-<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-<description>The United States Space Force could spend up to $1 billion to establish communications between several of its satellite constellations, according to a recent report. SpaceX is developing the backbone of the Space Data Network, through which the Pentagon intends to exchange data between military and commercial satellites. However, SpaceX and the suppliers of two Pentagon missile-tracking constellations use different and incompatible optical communications terminals; the Space Force is therefore considering deploying 12 or 13 additional satellites to translate between them. The case illustrates the financial as well as the military significance of interoperability in space.</description>
 </item>
 </channel>
 </rss>
