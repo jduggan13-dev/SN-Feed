@@ -4,10 +4,38 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 29 Dec 2026 14:31:19 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:43:30 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>European Commission awards $26.7 million contract for quantum communications satellite</title>
+<link>https://spacenews.com/european-commission-awards-26-7-million-contract-for-quantum-communications-satellite/</link>
+<guid isPermaLink="true">https://spacenews.com/european-commission-awards-26-7-million-contract-for-quantum-communications-satellite/</guid>
+<pubDate>Tue, 29 Dec 2026 20:30:36 +0000</pubDate>
+<description>JOHANNESBURG — The European Commission has awarded a 25 million euro ($26.7 million) contract for the development, launch and operation of a quantum communications demonstrator as part of the European Union’s IRIS² secure connectivity program.</description>
+</item>
+<item>
+<title>White House calls for AI military network and U.S. presence near moon</title>
+<link>https://spacenews.com/white-house-calls-for-ai-military-network-and-u-s-presence-near-moon/</link>
+<guid isPermaLink="true">https://spacenews.com/white-house-calls-for-ai-military-network-and-u-s-presence-near-moon/</guid>
+<pubDate>Tue, 29 Dec 2026 18:58:28 +0000</pubDate>
+<description>New space security strategy directs agencies to integrate commercial capabilities more closely into military operations</description>
+</item>
+<item>
+<title>SpaceX planning 605-satellite lunar network</title>
+<link>https://spacenews.com/spacex-planning-605-satellite-lunar-network/</link>
+<guid isPermaLink="true">https://spacenews.com/spacex-planning-605-satellite-lunar-network/</guid>
+<pubDate>Tue, 29 Dec 2026 17:46:35 +0000</pubDate>
+<description>ATLANTA – SpaceX shared plans with regulators for a constellation called Lunarlink that would provide connectivity on the moon and in cislunar space.</description>
+</item>
+<item>
+<title>China’s space weapon test revives history of U.S. missile defense experiments</title>
+<link>https://spacenews.com/chinas-space-weapon-test-revives-history-of-u-s-missile-defense-experiments/</link>
+<guid isPermaLink="true">https://spacenews.com/chinas-space-weapon-test-revives-history-of-u-s-missile-defense-experiments/</guid>
+<pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+<description>New research revisits a once-controversial Pentagon project that Congress curtailed nearly two decades ago</description>
+</item>
 <item>
 <title>NASA rolls out Artemis 3 SLS for fueling tests as schedule pressures grow</title>
 <link>https://spacenews.com/nasa-rolls-out-artemis-3-sls-for-fueling-tests-as-schedule-pressures-grow/</link>
@@ -189,34 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/why-are-satellite-companies-missing-a-million-ton-agricultural-market/</guid>
 <pubDate>Tue, 22 Dec 2026 16:48:31 +0000</pubDate>
 <description>Commercial methane-monitoring constellations have spent recent years competing for oil, gas and landfill contracts. In contrast, palm oil mill wastewater in Southeast Asia remains a largely unmonitored industrial source of methane.</description>
-</item>
-<item>
-<title>Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat</title>
-<link>https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/</link>
-<guid isPermaLink="true">https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/</guid>
-<pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
-<description>Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment […] The post Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>NASA plans centralized mission control for Moon Base program</title>
-<link>https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</link>
-<guid isPermaLink="true">https://spacenews.com/nasa-plans-centralized-mission-control-for-moon-base-program/</guid>
-<pubDate>Tue, 22 Dec 2026 13:17:40 +0000</pubDate>
-<description>NASA plans to centralize mission operations for its planned lunar base, consolidating control from various commercial providers.</description>
-</item>
-<item>
-<title>Starship launches on Flight 16, catches booster</title>
-<link>https://spacenews.com/starship-launches-on-flight-16-catches-booster/</link>
-<guid isPermaLink="true">https://spacenews.com/starship-launches-on-flight-16-catches-booster/</guid>
-<pubDate>Mon, 21 Dec 2026 22:04:38 +0000</pubDate>
-<description>SpaceX launched Starship Dec. 21 on a flight that included successfully catching the booster at the launch site, a key step in its efforts to make the vehicle fully reusable.</description>
-</item>
-<item>
-<title>State Department eases ITAR rules on spacecraft parts, on-orbit servicing</title>
-<link>https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</link>
-<guid isPermaLink="true">https://spacenews.com/state-department-eases-itar-rules-on-spacecraft-parts-on-orbit-servicing/</guid>
-<pubDate>Mon, 21 Dec 2026 20:40:49 +0000</pubDate>
-<description>ATLANTA – The U.S. State Department dropped more than a dozen spacecraft components and services from its International Traffic in Arms Regulations, easing export controls in a long-awaited bid to make U.S. companies more competitive.</description>
 </item>
 </channel>
 </rss>
