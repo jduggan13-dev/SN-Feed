@@ -4,10 +4,31 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Wed, 30 Dec 2026 10:17:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 18:15:19 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Pentagon details China’s advances in orbital maneuvering and space networks</title>
+<link>https://spacenews.com/pentagon-details-chinas-advances-in-orbital-maneuvering-and-military-space-networks/</link>
+<guid isPermaLink="true">https://spacenews.com/pentagon-details-chinas-advances-in-orbital-maneuvering-and-military-space-networks/</guid>
+<pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
+<description>Annual assessment confirms a successful satellite refueling operation that U.S. officials had previously described in less definitive terms</description>
+</item>
+<item>
+<title>Spacewalking astronauts complete ISS pump replacement</title>
+<link>https://spacenews.com/spacewalking-astronauts-complete-iss-pump-replacement/</link>
+<guid isPermaLink="true">https://spacenews.com/spacewalking-astronauts-complete-iss-pump-replacement/</guid>
+<pubDate>Wed, 30 Dec 2026 13:15:42 +0000</pubDate>
+<description>Astronauts performed three spacewalks in six days to replace a pump on the International Space Station, restoring the station’s coolant loops to full operation.</description>
+</item>
+<item>
+<title>The next space race is to keep satellites working as ‘immortal’ spacecraft</title>
+<link>https://spacenews.com/the-next-space-race-is-to-keep-satellites-working-as-immortal-spacecraft/</link>
+<guid isPermaLink="true">https://spacenews.com/the-next-space-race-is-to-keep-satellites-working-as-immortal-spacecraft/</guid>
+<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+<description>In December 2027, the Space Force plans to demonstrate a refueling spacecraft and an orbital tug as part of its USSF-23 mission set. This year, I believe at least one experiment will succeed, and the milestone will trigger the next space race to make spacecraft “immortal,” or keep them working long enough so the mission can outlive its original design team, software baseline or first owner. Success won’t immediately resolve the inherent hardware challenges like launch, maneuvering and mating satellites, but it will shift the strategic advantage to whoever solves the sustainment challenge of integrating, servicing and upgrading systems over time. In 2027, the USSF-23 mission demonstrations will bring the solution to that sustainment challenge, digital engineering, to the forefront.</description>
+</item>
 <item>
 <title>New Chinese launch startups pursue spaceplanes, full reuse and advanced engines</title>
 <link>https://spacenews.com/new-chinese-launch-startups-pursue-spaceplanes-full-reuse-and-advanced-engines/</link>
@@ -196,27 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/launching-a-next-generation-observatory-that-brought-together-a-global-team-of-space-agencies-and-institutions-across-the-scientific-community/</guid>
 <pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
 <description>Launching A Next Generation Observatory That Brought Together A Global Team Of Space Agencies And Institutions Across The Scientific Community</description>
-</item>
-<item>
-<title>Overseeing The Growing Integration Of Commercial Capabilities At Nasa And Nro</title>
-<link>https://spacenews.com/overseeing-the-growing-integration-of-commercial-capabilities-at-nasa-and-nro/</link>
-<guid isPermaLink="true">https://spacenews.com/overseeing-the-growing-integration-of-commercial-capabilities-at-nasa-and-nro/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Overseeing The Growing Integration Of Commercial Capabilities At Nasa And Nro</description>
-</item>
-<item>
-<title>Announcing The Finalists For The 2026 Spacenews Icon Awards</title>
-<link>https://spacenews.com/announcing-the-finalists-for-the-2026-spacenews-icon-awards/</link>
-<guid isPermaLink="true">https://spacenews.com/announcing-the-finalists-for-the-2026-spacenews-icon-awards/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Announcing The Finalists For The 2026 Spacenews Icon Awards</description>
-</item>
-<item>
-<title>What Comes Next For The Space Development Agency</title>
-<link>https://spacenews.com/what-comes-next-for-the-space-development-agency/</link>
-<guid isPermaLink="true">https://spacenews.com/what-comes-next-for-the-space-development-agency/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .</description>
 </item>
 </channel>
 </rss>
