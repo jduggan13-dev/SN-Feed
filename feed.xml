@@ -4,10 +4,24 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Tue, 29 Dec 2026 21:43:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 02:25:18 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Space Forge claims partial victory with stuck heat shield, plans second demo</title>
+<link>https://spacenews.com/space-forge-claims-partial-victory-with-stuck-heat-shield-plans-second-demo/</link>
+<guid isPermaLink="true">https://spacenews.com/space-forge-claims-partial-victory-with-stuck-heat-shield-plans-second-demo/</guid>
+<pubDate>Wed, 30 Dec 2026 00:15:00 +0000</pubDate>
+<description>ATLANTA – Space Forge, a startup planning to manufacture semiconductors in space, has begun opening the heat shield on a demonstration satellite after a redundant system failed to detach.</description>
+</item>
+<item>
+<title>NASA and Rocket Lab remain silent about GAO protest denial</title>
+<link>https://spacenews.com/nasa-and-rocket-lab-remain-silent-about-gao-protest-denial/</link>
+<guid isPermaLink="true">https://spacenews.com/nasa-and-rocket-lab-remain-silent-about-gao-protest-denial/</guid>
+<pubDate>Tue, 29 Dec 2026 23:36:59 +0000</pubDate>
+<description>The Government Accountability Office has denied a Rocket Lab protest of a NASA contract for a Mars orbiter, but neither the agency nor the company wants to discuss the decision.</description>
+</item>
 <item>
 <title>European Commission awards $26.7 million contract for quantum communications satellite</title>
 <link>https://spacenews.com/european-commission-awards-26-7-million-contract-for-quantum-communications-satellite/</link>
@@ -203,20 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/a-new-test-for-space-force-acquisition/</guid>
 <pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
 <description>In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Italian startup Space Industries maps growth plans for new factory</title>
-<link>https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/</link>
-<guid isPermaLink="true">https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/</guid>
-<pubDate>Tue, 22 Dec 2026 17:24:28 +0000</pubDate>
-<description>ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Why are satellite companies missing a million-ton agricultural market?</title>
-<link>https://spacenews.com/why-are-satellite-companies-missing-a-million-ton-agricultural-market/</link>
-<guid isPermaLink="true">https://spacenews.com/why-are-satellite-companies-missing-a-million-ton-agricultural-market/</guid>
-<pubDate>Tue, 22 Dec 2026 16:48:31 +0000</pubDate>
-<description>Commercial methane-monitoring constellations have spent recent years competing for oil, gas and landfill contracts. In contrast, palm oil mill wastewater in Southeast Asia remains a largely unmonitored industrial source of methane.</description>
 </item>
 </channel>
 </rss>
