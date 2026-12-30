@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Wed, 30 Dec 2026 02:25:18 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:17:06 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>New Chinese launch startups pursue spaceplanes, full reuse and advanced engines</title>
+<link>https://spacenews.com/new-chinese-launch-startups-pursue-spaceplanes-full-reuse-and-advanced-engines/</link>
+<guid isPermaLink="true">https://spacenews.com/new-chinese-launch-startups-pursue-spaceplanes-full-reuse-and-advanced-engines/</guid>
+<pubDate>Wed, 30 Dec 2026 09:11:39 +0000</pubDate>
+<description>HELSINKI — A new crop of launch startups has emerged in China, with plans spanning spaceplanes, fully reusable rockets and advanced engines in an increasingly crowded market.</description>
+</item>
 <item>
 <title>Space Forge claims partial victory with stuck heat shield, plans second demo</title>
 <link>https://spacenews.com/space-forge-claims-partial-victory-with-stuck-heat-shield-plans-second-demo/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/what-comes-next-for-the-space-development-agency/</guid>
 <pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
 <description>In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>A New Test For Space Force Acquisition</title>
-<link>https://spacenews.com/a-new-test-for-space-force-acquisition/</link>
-<guid isPermaLink="true">https://spacenews.com/a-new-test-for-space-force-acquisition/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews .</description>
 </item>
 </channel>
 </rss>
