@@ -4,10 +4,24 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 31 Dec 2026 07:40:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 15:58:07 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>China’s Shiyan-32 spacecraft rendezvous in orbit, appear to release subsatellite</title>
+<link>https://spacenews.com/chinas-shiyan-32-spacecraft-rendezvous-in-orbit-appear-to-release-subsatellite/</link>
+<guid isPermaLink="true">https://spacenews.com/chinas-shiyan-32-spacecraft-rendezvous-in-orbit-appear-to-release-subsatellite/</guid>
+<pubDate>Thu, 31 Dec 2026 15:56:11 +0000</pubDate>
+<description>HELSINKI — Two of China’s experimental Shiyan-32 spacecraft have been conducting rendezvous and proximity operations and appear to have deployed a satellite, according to analysts.</description>
+</item>
+<item>
+<title>In 2027, the Space Force will need agile and dynamic ground capacity</title>
+<link>https://spacenews.com/in-2027-the-space-force-will-need-agile-and-dynamic-ground-capacity/</link>
+<guid isPermaLink="true">https://spacenews.com/in-2027-the-space-force-will-need-agile-and-dynamic-ground-capacity/</guid>
+<pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
+<description>Over the past few decades, we’ve gotten awfully good at building satellites and launching them into orbit. But we are now facing the consequences of our success. Every satellite in orbit depends on antennas, equipment shelters, software and network control centers. Without them, satellites would just be expensive space debris. With satellites outpacing the ground systems that serve them, I expect the Space Force to award new contracts for commercial antenna capacity in 2027.</description>
+</item>
 <item>
 <title>Pentagon details China’s advances in orbital maneuvering and space networks</title>
 <link>https://spacenews.com/pentagon-details-chinas-advances-in-orbital-maneuvering-and-military-space-networks/</link>
@@ -203,20 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</guid>
 <pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
 <description>For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .</description>
-</item>
-<item>
-<title>Advancing Indias Private Launch Sector</title>
-<link>https://spacenews.com/advancing-indias-private-launch-sector/</link>
-<guid isPermaLink="true">https://spacenews.com/advancing-indias-private-launch-sector/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Advancing Indias Private Launch Sector</description>
-</item>
-<item>
-<title>Launching A Next Generation Observatory That Brought Together A Global Team Of Space Agencies And Institutions Across The Scientific Community</title>
-<link>https://spacenews.com/launching-a-next-generation-observatory-that-brought-together-a-global-team-of-space-agencies-and-institutions-across-the-scientific-community/</link>
-<guid isPermaLink="true">https://spacenews.com/launching-a-next-generation-observatory-that-brought-together-a-global-team-of-space-agencies-and-institutions-across-the-scientific-community/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>Launching A Next Generation Observatory That Brought Together A Global Team Of Space Agencies And Institutions Across The Scientific Community</description>
 </item>
 </channel>
 </rss>
