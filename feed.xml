@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Thu, 31 Dec 2026 15:58:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:46:13 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>FCC approves Starcloud’s orbital data center constellation</title>
+<link>https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation/</link>
+<guid isPermaLink="true">https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation/</guid>
+<pubDate>Thu, 31 Dec 2026 17:31:06 +0000</pubDate>
+<description>The Federal Communications Commission has approved a proposed constellation of 88,000 orbital data center satellites by startup Starcloud, the second such constellation the FCC has authorized.</description>
+</item>
 <item>
 <title>China’s Shiyan-32 spacecraft rendezvous in orbit, appear to release subsatellite</title>
 <link>https://spacenews.com/chinas-shiyan-32-spacecraft-rendezvous-in-orbit-appear-to-release-subsatellite/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/sn-media-kit/</guid>
 <pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
 <description>Sn Media Kit</description>
-</item>
-<item>
-<title>The Space Industry’s Next Giant Leap Starts at Purdue</title>
-<link>https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</link>
-<guid isPermaLink="true">https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/</guid>
-<pubDate>Tue, 22 Dec 2026 20:12:01 +0000</pubDate>
-<description>For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .</description>
 </item>
 </channel>
 </rss>
