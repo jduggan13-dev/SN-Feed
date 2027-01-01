@@ -4,10 +4,17 @@
 <title>SpaceNews (current articles)</title>
 <link>https://spacenews.com/</link>
 <description>Current SpaceNews articles rebuilt from the WordPress REST API for Protopage.</description>
-<lastBuildDate>Fri, 01 Jan 2027 10:40:41 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 18:43:12 +0000</lastBuildDate>
 <language>en-US</language>
 <ttl>60</ttl>
 <atom:link href="https://jduggan13-dev.github.io/SN-Feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cyberattacks will push the Space Force to demand recoverable satellites in 2027</title>
+<link>https://spacenews.com/cyberattacks-will-push-the-space-force-to-demand-recoverable-satellites-in-2027/</link>
+<guid isPermaLink="true">https://spacenews.com/cyberattacks-will-push-the-space-force-to-demand-recoverable-satellites-in-2027/</guid>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<description>In 2022, at the onset of Russia’s invasion of Ukraine, attackers breached the ground network that manages Viasat’s KA-SAT service, demonstrating the operational consequences of an interdependent space infrastructure. The cyberattack disrupted broadband service for thousands of customers in Ukraine and tens of thousands of customers across Europe, many of whom needed new equipment to restore service. In 2027, similar cyberattacks on space systems will push the U.S. Space Force to make cyber resilience and recovery a stronger contract requirement.</description>
+</item>
 <item>
 <title>NASA completes report on proposed Space Academy</title>
 <link>https://spacenews.com/nasa-completes-report-on-proposed-space-academy/</link>
@@ -210,13 +217,6 @@
 <guid isPermaLink="true">https://spacenews.com/nasa-schedules-spacewalks-to-replace-failed-iss-coolant-loop-pump/</guid>
 <pubDate>Wed, 23 Dec 2026 05:38:03 +0000</pubDate>
 <description>NASA announced plans to conduct as many as three spacewalks outside the International Space Station in the next week to repair the station’s coolant system.</description>
-</item>
-<item>
-<title>SpaceX catches Starship upper stage, demonstrating full vehicle recovery</title>
-<link>https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/</link>
-<guid isPermaLink="true">https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/</guid>
-<pubDate>Tue, 22 Dec 2026 20:16:46 +0000</pubDate>
-<description>SpaceX successfully returned the upper stage of its Starship vehicle on its latest flight Dec. 22, demonstrating the ability to recover both stages of the vehicle for potential reuse.</description>
 </item>
 </channel>
 </rss>
